@@ -1,285 +1,5 @@
 [
   {
-    "@id": "https://www.porttheatre.com/events/mood-swings-big-band-dance-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Mood Swings Big Band Dance"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/mood-swings-big-band-dance-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/mood-swings-big-band-dance-2026/#performance-100601AKMQPBDJCPBTJJVBBTMMNBQNLTB",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/mood-swings-big-band-dance-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://www.porttheatre.com/events/mood-swings-big-band-dance-2026/port1343"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/25bdeea93d1423f1"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-27T19:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/cf87e377e9deb549"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/mood-swings-big-band-dance-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Mood Swings Big Band Dance"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Come join the Mood Swings Big Band conducted by Rick Becker for a fall dance! Doors Open at 7:00PM 7:30PM – 8:00PM: Swing Dance Lesson conducted by Vicki Linfit, instructor with Nanaimo Ball Room Dance Society 8:00PM: Bring your best swing dancing"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/mood-swings-big-band-dance-2026/port1343",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://www.porttheatre.com/genid/6582ac31cc276a22"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Bowen Park Complex"
-      }
-    ]
-  },
-  {
-    "@id": "https://kg.artsdata.ca/resource/K14-116",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/"
-      }
-    ],
-    "http://schema.org/logo": [
-      {
-        "@id": "https://www.porttheatre.com/genid/19493c49c9026af9"
-      }
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "https://www.wikidata.org/entity/Q113488561"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/25bdeea93d1423f1",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/4263/7c2e1b9e-426a-48f3-b7c3-16e42d58ee8d.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/cf87e377e9deb549",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=100601"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*General Admission — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "27.50"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/6582ac31cc276a22",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@language": "en",
-        "@value": "500 Bowen Road"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@language": "en",
-        "@value": "Nanaimo"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@language": "en",
-        "@value": "BC"
-      }
-    ],
-    "http://schema.org/postalCode": [
-      {
-        "@language": "en",
-        "@value": "V9R 1Z7"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@language": "en",
-        "@value": "CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/19493c49c9026af9",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/templates/assets/images/port_theatre_2025_logo_blue.png"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "600"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "392"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/#ticket-seller",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
     "@id": "https://www.porttheatre.com/events/pops-our-family-friends-christmas-with-fraser-kel-2026/",
     "http://ogp.me/ns#title": [
       {
@@ -343,20 +63,6 @@
         "@value": "2026-11-27T19:30:00-08:00"
       }
     ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/81d945776711fdfa"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/f1f6c232dff58f5b"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/b121aef2aad4453c"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/3338fcb060337f0a"
-      }
-    ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
         "@id": "https://www.porttheatre.com/events/pops-our-family-friends-christmas-with-fraser-kel-2026/"
@@ -417,6 +123,33 @@
     ]
   },
   {
+    "@id": "https://kg.artsdata.ca/resource/K14-116",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/"
+      }
+    ],
+    "http://schema.org/logo": [
+      {
+        "@id": "https://www.porttheatre.com/genid/19493c49c9026af9"
+      }
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://www.wikidata.org/entity/Q113488561"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Port Theatre"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/genid/518bf2368f7aadd4",
     "@type": [
       "http://schema.org/ImageObject"
@@ -436,166 +169,6 @@
       {
         "@type": "http://www.w3.org/2001/XMLSchema#integer",
         "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/81d945776711fdfa",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=66801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-28T10:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "74.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/f1f6c232dff58f5b",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=66801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-28T10:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 2"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "68.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/b121aef2aad4453c",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=66801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-28T10:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 3"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "59.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/3338fcb060337f0a",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=66801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-28T10:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 4"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "46.00"
       }
     ]
   },
@@ -636,6 +209,29 @@
     ]
   },
   {
+    "@id": "https://www.porttheatre.com/genid/19493c49c9026af9",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/templates/assets/images/port_theatre_2025_logo_blue.png"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "600"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "392"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/events/pops-our-family-friends-christmas-with-fraser-kel-2026/#performance-66802ALTBGLDQGCMRJNMSJMTRHHLCHHCQ",
     "@type": [
       "http://schema.org/Event"
@@ -664,20 +260,6 @@
       {
         "@type": "http://schema.org/Date",
         "@value": "2026-11-28T14:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/15cd66aab5dbbd5d"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/9f21e240b27f970b"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/5d9d1fe2c806d908"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/b15ef4560931c3cc"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
@@ -711,166 +293,6 @@
     "http://schema.org/eventAttendanceMode": [
       {
         "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/15cd66aab5dbbd5d",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=66802"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-28T10:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "74.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/9f21e240b27f970b",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=66802"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-28T10:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 2"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "68.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/5d9d1fe2c806d908",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=66802"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-28T10:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 3"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "59.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/b15ef4560931c3cc",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=66802"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-28T10:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 4"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "46.00"
       }
     ]
   },
@@ -1114,6 +536,23 @@
     ]
   },
   {
+    "@id": "https://www.porttheatre.com/#ticket-seller",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/events/luminous-music-of-the-soul-2026/",
     "http://ogp.me/ns#title": [
       {
@@ -1175,17 +614,6 @@
       {
         "@type": "http://schema.org/Date",
         "@value": "2026-11-28T14:30:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/94d305c1ed2299ee"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/986a98bddabbe016"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/a54513daa9a2c970"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
@@ -1263,108 +691,6 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/genid/94d305c1ed2299ee",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=99601"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Adult — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "30.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/986a98bddabbe016",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=99601"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Student — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "5.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/a54513daa9a2c970",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=99601"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Child 12 & Under — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "0.00"
-      }
-    ]
-  },
-  {
     "@id": "https://www.porttheatre.com/genid/4e86535f20d2b806",
     "@type": [
       "http://schema.org/PostalAddress"
@@ -1401,11 +727,11 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-2026/",
+    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-tickets-available-at-door-2026/",
     "http://ogp.me/ns#title": [
       {
         "@language": "en",
-        "@value": "The Light of Hope Returning"
+        "@value": "The Light of Hope Returning - Tickets Available at Door"
       }
     ],
     "http://ogp.me/ns#description": [
@@ -1417,7 +743,7 @@
     "http://ogp.me/ns#url": [
       {
         "@language": "en",
-        "@value": "https://www.porttheatre.com/events/the-light-of-hope-returning-2026/"
+        "@value": "https://www.porttheatre.com/events/the-light-of-hope-returning-tickets-available-at-door-2026/"
       }
     ],
     "http://ogp.me/ns#type": [
@@ -1434,18 +760,18 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-2026/#performance-101001ASRCJQGCSBLJCPNPQQRRGSLJCLH",
+    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-tickets-available-at-door-2026/#performance-101001ASRCJQGCSBLJCPNPQQRRGSLJCLH",
     "@type": [
       "http://schema.org/Event"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-2026/"
+        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-tickets-available-at-door-2026/"
       }
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-2026/port2390"
+        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-tickets-available-at-door-2026/port2390"
       }
     ],
     "http://schema.org/organizer": [
@@ -1464,32 +790,21 @@
         "@value": "2026-11-28T19:30:00-08:00"
       }
     ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/a77c94f22c55ebb7"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/faff26a8debf1776"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/ba7496b6d01e4484"
-      }
-    ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
-        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-2026/"
+        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-tickets-available-at-door-2026/"
       }
     ],
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "The Light of Hope Returning"
+        "@value": "The Light of Hope Returning - Tickets Available at Door"
       }
     ],
     "http://schema.org/description": [
       {
         "@language": "en",
-        "@value": "The Light of Hope Returning: A Folk Oratorio for Winter Solstice is a concert-length work combining familiar folk and traditional carols, such as Lo, How a Rose in a gospel rendition and a bluegrass treatment of Angels We Have on High, with new"
+        "@value": "Tickets Available at Door The Light of Hope Returning: A Folk Oratorio for Winter Solstice is a concert-length work combining familiar folk and traditional carols, such as Lo, How a Rose in a gospel rendition and a bluegrass treatment of Angels We"
       }
     ],
     "http://schema.org/inLanguage": [
@@ -1510,7 +825,7 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-2026/port2390",
+    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-tickets-available-at-door-2026/port2390",
     "@type": [
       "http://schema.org/Place"
     ],
@@ -1546,108 +861,6 @@
       {
         "@type": "http://www.w3.org/2001/XMLSchema#integer",
         "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/a77c94f22c55ebb7",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=101001"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Adult — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "30.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/faff26a8debf1776",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=101001"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Child Under 12 — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "0.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/ba7496b6d01e4484",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=101001"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Youth Under 25 — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "15.00"
       }
     ]
   },
@@ -6893,7 +6106,7 @@
     ],
     "http://schema.org/image": [
       {
-        "@id": "https://www.porttheatre.com/genid/c218fa900843152b"
+        "@id": "https://www.porttheatre.com/genid/3f2ecc27587922be"
       }
     ],
     "http://schema.org/startDate": [
@@ -6945,13 +6158,13 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/genid/c218fa900843152b",
+    "@id": "https://www.porttheatre.com/genid/3f2ecc27587922be",
     "@type": [
       "http://schema.org/ImageObject"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.porttheatre.com/site/assets/files/4231/bf29b08a-5573-4269-a5d6-5acbe2452cb1-1.jpg"
+        "@id": "https://www.porttheatre.com/site/assets/files/4231/bf29b08a-5573-4269-a5d6-5acbe2452cb1-2.jpg"
       }
     ],
     "http://schema.org/width": [
@@ -9529,7 +8742,7 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-02-21T14:00:00-08:00"
+        "@value": "2027-02-21T15:00:00-08:00"
       }
     ],
     "http://schema.org/offers": [
