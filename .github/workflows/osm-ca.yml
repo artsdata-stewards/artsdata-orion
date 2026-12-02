@@ -16,6 +16,6 @@ jobs:
           artifact: "osm-ca"
           publisher: "https://github.com/morganpann#this"
           page-url: "https://osm.ca/concert-sitemap1.xml,https://osm.ca/concert-sitemap2.xml"
-          entity-identifier: "#osm-concert-grid a.card-concert__link"
+          entity-identifier: "loc"
           token: ${{ secrets.GITHUB_TOKEN }}
           cloudflare-private-key: ${{ secrets.CLOUDFLARE_PRIVATE_KEY }}
