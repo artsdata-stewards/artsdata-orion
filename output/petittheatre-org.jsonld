@@ -78,24 +78,24 @@
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/FAF_DILATE_SITE_WEB-scaled.webp"
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
       }
     ],
     "http://schema.org/contentUrl": [
       {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/FAF_DILATE_SITE_WEB-scaled.webp"
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
       }
     ],
     "http://schema.org/width": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "2560"
+        "@value": "2048"
       }
     ],
     "http://schema.org/height": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1440"
+        "@value": "1365"
       }
     ],
     "http://schema.org/inLanguage": [
@@ -386,11 +386,11 @@
     "article:modified_time": [
       {
         "@language": "fr-ca",
-        "@value": "2026-11-13T17:59:01+00:00"
+        "@value": "2026-12-01T08:39:45+00:00"
       },
       {
         "@language": "fr-ca",
-        "@value": "2026-11-13T17:59:01-05:00"
+        "@value": "2026-12-01T08:39:45-05:00"
       }
     ],
     "http://ogp.me/ns#image": [
@@ -454,7 +454,7 @@
     "http://schema.org/dateModified": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-11-13T17:59:01+00:00"
+        "@value": "2026-12-01T08:39:45+00:00"
       }
     ],
     "http://schema.org/potentialAction": [
@@ -507,6 +507,1112 @@
       {
         "@language": "fr",
         "@value": ""
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/b184cb9daaf52d87",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "10"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Improvisatorium | Janvier 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Préparez-vous à une soirée d’improvisation comme vous n’en avez JAMAIS vue !\n\nL’Improvisatorium, c’est le rendez-vous mensuel qui bouscule les règles du jeu et pousse les improvisateur·trice·s de Rouyn-Noranda et de l’Abitibi-Témiscamingue au bout de leurs limites !"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:31:40+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:31:40-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/Improvisatorium_Laurence_Beaudoin_septembre_2025-26-1-copie-1-scaled.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2560"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1614"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/Improvisatorium_Laurence_Beaudoin_septembre_2025-26-1-copie-1-scaled.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:24:58+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:31:40+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/5d53e11b72260d04"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Janvier 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/7e9d9d5e1d246969",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "35"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/future-dance-2027/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Future Dance | 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "La soirée FUTUR DANSE convie le public à plonger dans deux univers vibrants où le mouvement devient révélateur d’identités, invitant à découvrir de nouvelles signatures chorégraphiques audacieuses."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "La soirée FUTUR DANSE convie le public à découvrir les jeunes"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/future-dance-2027/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:25:43+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:25:43-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/FUTUR-DANSE-2027-1.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "1920"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1080"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/FUTUR-DANSE-2027-1.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-10-09T16:32:58+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:25:43+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/d949cd6421f1986d"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Future Dance | 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/b9a5b1e932330c6b",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "10"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Improvisatorium | Février 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Préparez-vous à une soirée d’improvisation comme vous n’en avez JAMAIS vue !\n\nL’Improvisatorium, c’est le rendez-vous mensuel qui bouscule les règles du jeu et pousse les improvisateur·trice·s de Rouyn-Noranda et de l’Abitibi-Témiscamingue au bout de leurs limites !"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:32:19+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:32:19-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3482-1-copie-1.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2048"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1365"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3482-1-copie-1.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-10-09T14:40:00+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:32:19+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/a93d287d29b84942"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Février 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/5579dd0b38e63713",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "35"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Les Volubiles | L'antidote à la déprime de février - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Assistez à un spectacle d’improvisation-performance de haute voltige avec Les Volubiles ! Retrouvez la troupe Rouyn-Norandienne pour une soirée unique, sans filtre et remplie d'humour."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Les Volubiles – Humour spontané\n\nDevant l'accueil enthousiaste et les deux salles combles de cet automne au Petit Théâtre du Vieux Noranda, Les Volubiles sont de retour pour deux autres représentations cette saison !\n\nAux commandes de ces nouvelles soirées, Pascal Binette soumettra une série d’épreuves théâtrales complètement déjantées à son fidèle escadron"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2560"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1707"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:25:21+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:25:21+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/a8d746b260cc259a"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Les Volubiles | L'antidote à la déprime de février - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/3654818c22e34d2f",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "35"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Dans le bras de Morphée - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Dans les brumes du sommeil, le rêveur s’aventure. Il cette chorégraphie ludique mêle jeux de masques, lumières, mythologie grecque et jeux vidéo, incarnant le fantastique pour enchanter petits et grands (dès 8 ans)."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Dans les bras de Morphée, dans les brumes du sommeil, surgissent des images. Le rêveur s’aventure. Il voyage. Ses songes l’amènent à croiser des éclats de folies, un bestiaire fabuleux fait de jeux de masques et de lumières, des références ingénieuses à"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T14:51:05+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T14:51:05-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/11/DLBDM-45-of-172-copie-scaled.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2560"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1707"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/11/DLBDM-45-of-172-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:25:08+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T14:51:05+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/db9707cefeae554c"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Dans le bras de Morphée - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/4b37efaca5e03a1a",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "35"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "18 P.R.A.T.I.C.E.S - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Entre performance physique et humour absurde, Andrew Turner dépoussière L’Odyssée d’Homère au travers de la traduction d'Emily Wilson. Un spectacle captivant qui mêle danse contemporaine et culture pop pour questionner les modèles de la virilité."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Dans ce solo physique à la fois drôle et percutant, l'artiste Andrew Turner s'attaque aux mythes de la virilité et du héros traditionnel. Librement inspirée de L’Odyssée d’Homère"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:27:14+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:27:14-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/PROG_2026-2027_EVENT_18-PRATICES_EVENT_credit-photo_Julie-Artacho--e1791564429859.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "989"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "626"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/PROG_2026-2027_EVENT_18-PRATICES_EVENT_credit-photo_Julie-Artacho--e1791564429859.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-19T20:49:31+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:27:14+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/5dc1b5a4b600b873"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "18 P.R.A.T.I.C.E.S - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
       }
     ]
   },
@@ -2853,11 +3959,11 @@
     "article:modified_time": [
       {
         "@language": "fr-ca",
-        "@value": "2026-10-14T20:51:47+00:00"
+        "@value": "2026-12-01T15:20:09+00:00"
       },
       {
         "@language": "fr-ca",
-        "@value": "2026-10-14T20:51:47-05:00"
+        "@value": "2026-12-01T15:20:09-05:00"
       }
     ],
     "http://ogp.me/ns#image": [
@@ -2933,7 +4039,7 @@
     "http://schema.org/dateModified": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-14T20:51:47+00:00"
+        "@value": "2026-12-01T15:20:09+00:00"
       }
     ],
     "http://schema.org/potentialAction": [
@@ -29831,289 +30937,6 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/evenement/mimi-obonsawin/",
-    "http://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "Mimi O'Bonsawin - Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "À travers ses performances intimes et vibrantes, l'autrice-compositrice-interprète abénakise et franco-ontarienne Mimi O’Bonsawin propose, avec le batteur Ryan Schurman, un moment mêlant poésie, rythmes organiques et connexion à la nature."
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "Cette autrice-compositrice-interprète abénakise (W8banaki) et franco-ontarienne vous plonge dans un univers musical unique, au croisement de ses origines autochtones et de la pop acoustique. Portée par des textes sensibles et des rythmes organiques, elle vous invite à vivre une profonde connexion à la nature et un moment suspendu en sa compagnie.\n\nSur scène, accompagnée du batteur"
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://petittheatre.org/evenement/mimi-obonsawin/"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
-      }
-    ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-10-14T13:31:05+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2026-10-14T13:31:05-05:00"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
-      }
-    ],
-    "http://ogp.me/ns#image:width": [
-      {
-        "@language": "fr-ca",
-        "@value": "2560"
-      }
-    ],
-    "http://ogp.me/ns#image:height": [
-      {
-        "@language": "fr-ca",
-        "@value": "1706"
-      }
-    ],
-    "http://ogp.me/ns#image:type": [
-      {
-        "@language": "fr-ca",
-        "@value": "image/webp"
-      }
-    ],
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
-      }
-    ],
-    "http://schema.org/isPartOf": [
-      {
-        "@id": "https://petittheatre.org/#website"
-      }
-    ],
-    "http://schema.org/primaryImageOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#primaryimage"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#primaryimage"
-      }
-    ],
-    "http://schema.org/thumbnailUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
-      }
-    ],
-    "http://schema.org/datePublished": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T21:03:36+00:00"
-      }
-    ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-10-14T13:31:05+00:00"
-      }
-    ],
-    "http://schema.org/potentialAction": [
-      {
-        "@id": "https://petittheatre.org/genid/e6bd51ddfa6fa053"
-      }
-    ],
-    "https://api.w.org/": [
-      {
-        "@id": "https://petittheatre.org/wp-json/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Mimi O'Bonsawin - Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#primaryimage",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
-      }
-    ],
-    "http://schema.org/contentUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "2560"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1706"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/genid/e6bd51ddfa6fa053",
-    "@type": [
-      "http://schema.org/ReadAction"
-    ],
-    "http://schema.org/target": [
-      {
-        "@language": "fr",
-        "@value": "https://petittheatre.org/evenement/mimi-obonsawin/"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#event",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#primaryimage"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-05T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-05T21:00:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://petittheatre.org/genid/f10a331afa486826"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
-      }
-    ],
-    "http://schema.org/mainEntityOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Mimi O&rsquo;Bonsawin"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "À travers ses performances intimes et vibrantes, l'autrice-compositrice-interprète abénakise et franco-ontarienne Mimi O’Bonsawin propose, avec le batteur Ryan Schurman, un moment mêlant poésie, rythmes organiques et connexion à la nature."
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#webpage",
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Mimi O&rsquo;Bonsawin"
-      }
-    ]
-  },
-  {
     "@id": "https://petittheatre.org/evenement/les-charbonniers-de-lenfer/",
     "http://ogp.me/ns#locale": [
       {
@@ -30393,144 +31216,6 @@
       {
         "@language": "fr",
         "@value": "Les Charbonniers de l&rsquo;enfer | F-I FI, N-I NI ! La tournée d&rsquo;adieu"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/festival-banff-2027/#primaryimage",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/JLJ9131_CLEAN_adj_RGB_LOW-copie.webp"
-      }
-    ],
-    "http://schema.org/contentUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/JLJ9131_CLEAN_adj_RGB_LOW-copie.webp"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "7952"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "5304"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/genid/cd778e2c90ef382a",
-    "@type": [
-      "http://schema.org/ReadAction"
-    ],
-    "http://schema.org/target": [
-      {
-        "@language": "fr",
-        "@value": "https://petittheatre.org/evenement/festival-banff-2027/"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/festival-banff-2027/#event",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/festival-banff-2027/#primaryimage"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/festival-banff-2027/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-11T19:00:00-04:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-11T22:00:00-04:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://petittheatre.org/genid/f10a331afa486826"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://petittheatre.org/genid/d2ad3d04ddc8a485"
-      }
-    ],
-    "http://schema.org/mainEntityOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/festival-banff-2027/"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://petittheatre.org/evenement/festival-banff-2027/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "La tournée mondiale du Festival du Film de Montagne de Banff au Québec"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Préparez-vous à être ébloui·es par des images spectaculaires d’expéditions à travers des paysages extraordinaires."
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/festival-banff-2027/#webpage",
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/festival-banff-2027/"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/JLJ9131_CLEAN_adj_RGB_LOW-copie.webp"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "La tournée mondiale du Festival du Film de Montagne de Banff au Québec"
       }
     ]
   },
@@ -31101,721 +31786,6 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/",
-    "http://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "Chic Shack - Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le Petit Théâtre du Vieux Noranda est fier de recevoir le duo de drag queens le plus adoré de la région!"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "Le Petit Théâtre du Vieux Noranda est extrêmement fier d’accueillir le duo de drag queens le plus adoré de la région : Les Bitches de bois !\nPréparez-vous pour une soirée éclatée, haute"
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
-      }
-    ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-12T22:07:14+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-12T22:07:14-05:00"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
-      }
-    ],
-    "http://ogp.me/ns#image:width": [
-      {
-        "@language": "fr-ca",
-        "@value": "2048"
-      }
-    ],
-    "http://ogp.me/ns#image:height": [
-      {
-        "@language": "fr-ca",
-        "@value": "1365"
-      }
-    ],
-    "http://ogp.me/ns#image:type": [
-      {
-        "@language": "fr-ca",
-        "@value": "image/webp"
-      }
-    ],
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
-      }
-    ],
-    "http://schema.org/isPartOf": [
-      {
-        "@id": "https://petittheatre.org/#website"
-      }
-    ],
-    "http://schema.org/primaryImageOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#primaryimage"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#primaryimage"
-      }
-    ],
-    "http://schema.org/thumbnailUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
-      }
-    ],
-    "http://schema.org/datePublished": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-08-31T18:44:36+00:00"
-      }
-    ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-12T22:07:14+00:00"
-      }
-    ],
-    "http://schema.org/potentialAction": [
-      {
-        "@id": "https://petittheatre.org/genid/8b700bac9a9fde87"
-      }
-    ],
-    "https://api.w.org/": [
-      {
-        "@id": "https://petittheatre.org/wp-json/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Chic Shack - Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#primaryimage",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
-      }
-    ],
-    "http://schema.org/contentUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "2048"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1365"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/genid/8b700bac9a9fde87",
-    "@type": [
-      "http://schema.org/ReadAction"
-    ],
-    "http://schema.org/target": [
-      {
-        "@language": "fr",
-        "@value": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#event",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#primaryimage"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-10T20:00:00-04:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-10T22:00:00-04:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://petittheatre.org/genid/f10a331afa486826"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
-      }
-    ],
-    "http://schema.org/mainEntityOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Chic Shack"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Le Petit Théâtre du Vieux Noranda est fier de recevoir le duo de drag queens le plus adoré de la région!"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#webpage",
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Chic Shack"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#primaryimage",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
-      }
-    ],
-    "http://schema.org/contentUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1367"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1050"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/genid/688a5ae54476033c",
-    "@type": [
-      "http://schema.org/ReadAction"
-    ],
-    "http://schema.org/target": [
-      {
-        "@language": "fr",
-        "@value": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#event",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#primaryimage"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-17T19:00:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-17T21:00:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://petittheatre.org/genid/f10a331afa486826"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://petittheatre.org/genid/88bbdffedeaacd18"
-      }
-    ],
-    "http://schema.org/mainEntityOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "L&rsquo;Improvisatorium"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#webpage",
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "L&rsquo;Improvisatorium"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/diane-tell/",
-    "http://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "Diane Tell | 50 i'aime anniversaire - Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le Petit Théâtre du Vieux Noranda vous présente Diane Tell : Ma Tournée 50 i’aime anniversaire."
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "Originaire de Val-d’Or, l’autrice-compositrice-interprète Diane Tell, tout juste couronnée du tout premier Félix Reconnaissance au Gala de l’ADISQ 2026 pour l’ensemble de son œuvre marquante, célèbre en grand ses 50 ans de carrière avec sa tournée 50 i’aime anniversaire.\n\nEntourée d’un groupe de musicien cinq étoiles dirigé par"
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://petittheatre.org/evenement/diane-tell/"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
-      }
-    ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-13T20:58:21+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-13T20:58:21-05:00"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
-      }
-    ],
-    "http://ogp.me/ns#image:width": [
-      {
-        "@language": "fr-ca",
-        "@value": "2446"
-      }
-    ],
-    "http://ogp.me/ns#image:height": [
-      {
-        "@language": "fr-ca",
-        "@value": "2400"
-      }
-    ],
-    "http://ogp.me/ns#image:type": [
-      {
-        "@language": "fr-ca",
-        "@value": "image/jpeg"
-      }
-    ],
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/diane-tell/"
-      }
-    ],
-    "http://schema.org/isPartOf": [
-      {
-        "@id": "https://petittheatre.org/#website"
-      }
-    ],
-    "http://schema.org/primaryImageOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/diane-tell/#primaryimage"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/diane-tell/#primaryimage"
-      }
-    ],
-    "http://schema.org/thumbnailUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
-      }
-    ],
-    "http://schema.org/datePublished": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-09-17T16:34:56+00:00"
-      }
-    ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-13T20:58:21+00:00"
-      }
-    ],
-    "http://schema.org/potentialAction": [
-      {
-        "@id": "https://petittheatre.org/genid/2fd395336b432df8"
-      }
-    ],
-    "https://api.w.org/": [
-      {
-        "@id": "https://petittheatre.org/wp-json/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Diane Tell | 50 i'aime anniversaire - Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Le Petit Théâtre du Vieux Noranda vous présente Diane Tell : Ma Tournée 50 i’aime anniversaire."
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/diane-tell/#primaryimage",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
-      }
-    ],
-    "http://schema.org/contentUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "2446"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "2400"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/genid/2fd395336b432df8",
-    "@type": [
-      "http://schema.org/ReadAction"
-    ],
-    "http://schema.org/target": [
-      {
-        "@language": "fr",
-        "@value": "https://petittheatre.org/evenement/diane-tell/"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/diane-tell/#event",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/diane-tell/#primaryimage"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/diane-tell/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-04-06T19:00:00-04:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-04-06T20:30:00-04:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://petittheatre.org/genid/f10a331afa486826"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
-      }
-    ],
-    "http://schema.org/mainEntityOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/diane-tell/"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://petittheatre.org/evenement/diane-tell/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Diane Tell | 50 i&rsquo;aime anniversaire"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Pour sa tournée \"50 i’aime anniversaire\", Diane Tell célèbre 50 ans de musique, de chansons et de rencontres. Un extraordinaire band québécois l'accompagnera pour fêter cet événement grandiose."
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/diane-tell/#webpage",
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/diane-tell/"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Diane Tell | 50 i&rsquo;aime anniversaire"
-      }
-    ]
-  },
-  {
     "@id": "https://petittheatre.org/evenement/jerry-tremblay-searching-for-love/",
     "http://ogp.me/ns#locale": [
       {
@@ -32099,6 +32069,4498 @@
     ]
   },
   {
+    "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Chic Shack | Février 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "« Le Petit Théâtre du Vieux Noranda est extrêmement fier d’accueillir le duo de drag queens le plus adoré de la région : Les Bitches de bois ! Préparez-vous pour une soirée éclatée… »"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda est extrêmement fier d’accueillir le duo de drag queens le plus adoré de la région : Les Bitches de bois !"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/DSF3618-copie-1024x683.webp"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/DSF3618-copie.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "1024"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "7728"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "683"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "5152"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSF3618-copie.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:24:02+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:24:02+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/893a95b5c182caa0"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack | Février 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSF3618-copie.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSF3618-copie.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "7728"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "5152"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/caption": [
+      {
+        "@language": "fr",
+        "@value": "C"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/893a95b5c182caa0",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-12T20:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-12T22:00:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack | Février 2027"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "« Le Petit Théâtre du Vieux Noranda est extrêmement fier d’accueillir le duo de drag queens le plus adoré de la région : Les Bitches de bois ! Préparez-vous pour une soirée éclatée… »\r\n"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSF3618-copie.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack | Février 2027"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2560"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1707"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/a8d746b260cc259a",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-26T20:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-26T22:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/5579dd0b38e63713"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Les Volubiles | L&rsquo;antidote à la déprime de février"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Assistez à un spectacle d’improvisation-performance de haute voltige avec Les Volubiles ! Retrouvez la troupe Rouyn-Norandienne pour une soirée unique, sans filtre et remplie d'humour."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-volubiles-lantidote-a-la-deprime-de-fevrier/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Les Volubiles | L&rsquo;antidote à la déprime de février"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/future-dance-2027/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/FUTUR-DANSE-2027-1.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/FUTUR-DANSE-2027-1.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1920"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1080"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/d949cd6421f1986d",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/future-dance-2027/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/future-dance-2027/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-11T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-11T20:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/7e9d9d5e1d246969"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Future Dance | 2027"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "La soirée FUTUR DANSE convie le public à plonger dans deux univers vibrants où le mouvement devient révélateur d’identités, invitant à découvrir de nouvelles signatures chorégraphiques audacieuses."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/future-dance-2027/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/future-dance-2027/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/FUTUR-DANSE-2027-1.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Future Dance | 2027"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Chine du sud-ouest : au cœur des minorités | Les Petits Explorateurs - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Partez en Chine avec François Ruph à la découverte de huit minorités ethniques. Ce photographe, retraité de l’UQAT, partage une moisson d’images combinant traditions uniques et paysages à couper le souffle."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Un voyage immersif signé François Ruph\n \n\nPartez à la rencontre d’un peuple aux multiples visages. Sur les 56 minorités ethniques qui forment la richesse culturelle de la Chine, venez découvrir le quotidien, l'histoire et les traditions de huit d'entre elles : les Qiang, Miaos, Dong, Zhuang,"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/chine-du-sud-ouest/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:25:56+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:25:56-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/150430-3192-Zhaoxing-Dong-copie-1-scaled.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2560"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1919"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/150430-3192-Zhaoxing-Dong-copie-1-scaled.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-04T19:37:56+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:25:56+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/44fbd0a3ec2be967"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chine du sud-ouest : au cœur des minorités | Les Petits Explorateurs - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/150430-3192-Zhaoxing-Dong-copie-1-scaled.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/150430-3192-Zhaoxing-Dong-copie-1-scaled.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2560"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1919"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/44fbd0a3ec2be967",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/chine-du-sud-ouest/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-01T19:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-01T21:00:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chine du sud-ouest : au cœur des minorités | Les Petits Explorateurs"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Partez en Chine avec François Ruph à la découverte de huit minorités ethniques. Ce photographe, retraité de l’UQAT, partage une moisson d’images combinant traditions uniques et paysages à couper le souffle.\r\n"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chine-du-sud-ouest/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/150430-3192-Zhaoxing-Dong-copie-1-scaled.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chine du sud-ouest : au cœur des minorités | Les Petits Explorateurs"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Chic Shack | Mai 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "« Le Petit Théâtre du Vieux Noranda est extrêmement fier d’accueillir le duo de drag queens le plus adoré de la région : Les Bitches de bois ! Préparez-vous pour une soirée éclatée… »"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda est extrêmement fier d’accueillir le duo de drag queens le plus adoré de la région : Les Bitches de bois !"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/chic-shack-mai-2027/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2048"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1365"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:26:56+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:26:56+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/59a6e5deb71dec23"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack | Mai 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2048"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1365"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/59a6e5deb71dec23",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/chic-shack-mai-2027/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-05-14T20:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-05-14T22:00:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack | Mai 2027"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "« Le Petit Théâtre du Vieux Noranda est extrêmement fier d’accueillir le duo de drag queens le plus adoré de la région : Les Bitches de bois ! Préparez-vous pour une soirée éclatée… »\r\n"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-mai-2027/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack | Mai 2027"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/PROG_2026-2027_EVENT_18-PRATICES_EVENT_credit-photo_Julie-Artacho--e1791564429859.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/PROG_2026-2027_EVENT_18-PRATICES_EVENT_credit-photo_Julie-Artacho--e1791564429859.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "989"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "626"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/5dc1b5a4b600b873",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-18T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-18T20:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/4b37efaca5e03a1a"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "18 P.R.A.T.I.C.E.S"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Entre performance physique et humour absurde, Andrew Turner dépoussière L’Odyssée d’Homère au travers de la traduction d'Emily Wilson. Un spectacle captivant qui mêle danse contemporaine et culture pop pour questionner les modèles de la virilité.\r\n\r\n"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/18-p-r-a-t-i-c-e-s/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/PROG_2026-2027_EVENT_18-PRATICES_EVENT_credit-photo_Julie-Artacho--e1791564429859.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "18 P.R.A.T.I.C.E.S"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Improvisatorium | Avril 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Préparez-vous à une soirée d’improvisation comme vous n’en avez JAMAIS vue !\n\nL’Improvisatorium, c’est le rendez-vous mensuel qui bouscule les règles du jeu et pousse les improvisateur·trice·s de Rouyn-Noranda et de l’Abitibi-Témiscamingue au bout de leurs limites !"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-avril-2027/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:29:54+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:29:54-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3502-copie-1.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2048"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1365"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3502-copie-1.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:26:16+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:29:54+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/8ecfeab9365829ef"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Avril 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3502-copie-1.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3502-copie-1.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2048"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1365"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/8ecfeab9365829ef",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-avril-2027/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-15T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-15T21:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/26b2241d46a83bbf"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Avril 2027"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/26b2241d46a83bbf",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "10"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-avril-2027/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3502-copie-1.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Avril 2027"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/Improvisatorium_Laurence_Beaudoin_septembre_2025-26-1-copie-1-scaled.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/Improvisatorium_Laurence_Beaudoin_septembre_2025-26-1-copie-1-scaled.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2560"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1614"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/5d53e11b72260d04",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-14T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-14T21:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/b184cb9daaf52d87"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Janvier 2027"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-janvier-2027/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/Improvisatorium_Laurence_Beaudoin_septembre_2025-26-1-copie-1-scaled.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Janvier 2027"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3482-1-copie-1.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3482-1-copie-1.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2048"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1365"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/a93d287d29b84942",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-18T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-18T21:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/b9a5b1e932330c6b"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Février 2027"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-fevrier-2027/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3482-1-copie-1.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Février 2027"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1367"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1050"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/688a5ae54476033c",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-17T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-17T21:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/88bbdffedeaacd18"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L&rsquo;Improvisatorium"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L&rsquo;Improvisatorium"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/mimi-obonsawin/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Mimi O'Bonsawin - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "À travers ses performances intimes et vibrantes, l'autrice-compositrice-interprète abénakise et franco-ontarienne Mimi O’Bonsawin propose, avec le batteur Ryan Schurman, un moment mêlant poésie, rythmes organiques et connexion à la nature."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Cette autrice-compositrice-interprète abénakise (W8banaki) et franco-ontarienne vous plonge dans un univers musical unique, au croisement de ses origines autochtones et de la pop acoustique. Portée par des textes sensibles et des rythmes organiques, elle vous invite à vivre une profonde connexion à la nature et un moment suspendu en sa compagnie.\n\nSur scène, accompagnée du batteur"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/mimi-obonsawin/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:40:31+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:40:31-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2560"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1706"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-08-28T21:03:36+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:40:31+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/e6bd51ddfa6fa053"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Mimi O'Bonsawin - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2560"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1706"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/e6bd51ddfa6fa053",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/mimi-obonsawin/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-05T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-05T21:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Mimi O&rsquo;Bonsawin"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "À travers ses performances intimes et vibrantes, l'autrice-compositrice-interprète abénakise et franco-ontarienne Mimi O’Bonsawin propose, avec le batteur Ryan Schurman, un moment mêlant poésie, rythmes organiques et connexion à la nature."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/mimi-obonsawin/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/mimi-obonsawin/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Mimi2025_006-Photo-Credit-Jen-Squires-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Mimi O&rsquo;Bonsawin"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/diane-tell/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Diane Tell | 50 i'aime anniversaire - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda vous présente Diane Tell : Ma Tournée 50 i’aime anniversaire."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Originaire de Val-d’Or, l’autrice-compositrice-interprète Diane Tell, tout juste couronnée du tout premier Félix Reconnaissance au Gala de l’ADISQ 2026 pour l’ensemble de son œuvre marquante, célèbre en grand ses 50 ans de carrière avec sa tournée 50 i’aime anniversaire.\n\nEntourée d’un groupe de musicien cinq étoiles dirigé par"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/diane-tell/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:41:32+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:41:32-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2446"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "2400"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/jpeg"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/diane-tell/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/diane-tell/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/diane-tell/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2025-09-17T16:34:56+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:41:32+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/2fd395336b432df8"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Diane Tell | 50 i'aime anniversaire - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Le Petit Théâtre du Vieux Noranda vous présente Diane Tell : Ma Tournée 50 i’aime anniversaire."
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/diane-tell/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2446"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2400"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/2fd395336b432df8",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/diane-tell/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/diane-tell/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/diane-tell/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/diane-tell/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-06T19:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-06T20:30:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/diane-tell/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/diane-tell/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Diane Tell | 50 i&rsquo;aime anniversaire"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Pour sa tournée \"50 i’aime anniversaire\", Diane Tell célèbre 50 ans de musique, de chansons et de rencontres. Un extraordinaire band québécois l'accompagnera pour fêter cet événement grandiose."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/diane-tell/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/diane-tell/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2025/09/Visuel_Officiel_Tournee-50-iaime.jpg"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Diane Tell | 50 i&rsquo;aime anniversaire"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Improvisatorium | Mai 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Préparez-vous à une soirée d’improvisation comme vous n’en avez JAMAIS vue !\n\nL’Improvisatorium, c’est le rendez-vous mensuel qui bouscule les règles du jeu et pousse les improvisateur·trice·s de Rouyn-Noranda et de l’Abitibi-Témiscamingue au bout de leurs limites !"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-mai-2027/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:42:35+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:42:35-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3332-1.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2048"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1365"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3332-1.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-30T21:45:04+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:42:35+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/58f839507cf4a418"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Mai 2027 - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3332-1.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3332-1.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2048"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1365"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/58f839507cf4a418",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-mai-2027/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-05-20T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-05-20T21:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/b036abef2793fb94"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Mai 2027"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/b036abef2793fb94",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "10"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-mai-2027/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/DSCF3332-1.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Improvisatorium | Mai 2027"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Printemps des Volubiles - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Assistez à un spectacle d’improvisation-performance de haute voltige avec Les Volubiles ! Retrouvez la troupe Rouyn-Norandienne pour une soirée unique, sans filtre et remplie d'humour."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Devant l'accueil enthousiaste et les deux salles combles de cet automne au Petit Théâtre du Vieux Noranda, Les Volubiles sont de retour pour deux autres représentations cette saison !\n\nAux commandes de ces nouvelles soirées, Pascal Binette soumettra une série d’épreuves théâtrales complètement déjantées à son fidèle escadron du rire : Luc"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/le-printemps-des-volubiles/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:43:26+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:43:26-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2560"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1707"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-10-09T15:43:31+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:43:26+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/824b18abfdc0d164"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Le Printemps des Volubiles - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2560"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1707"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/824b18abfdc0d164",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/le-printemps-des-volubiles/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-09T20:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-09T22:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/cbe3380ab119ab3a"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Le Printemps des Volubiles"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Assistez à un spectacle d’improvisation-performance de haute voltige avec Les Volubiles ! Retrouvez la troupe Rouyn-Norandienne pour une soirée unique, sans filtre et remplie d'humour."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/cbe3380ab119ab3a",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "35"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/le-printemps-des-volubiles/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/Les-Volubiles-photo-officielle-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Le Printemps des Volubiles"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Les Beaux Niaiseux - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Plongez dans l’univers éclaté du duo Les Beaux Niaiseux avec Samantha Bérubé et Guillaume Vermette ! Un spectacle comique où ces comédiens clownesques promettent une explosion de rire en famille."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Une explosion de rire, de folie et de liberté pour toute la famille !\nLes Beaux Niaiseux, ce sont deux énergumènes à la complicité contagieuse qui vous plongent sans détours dans leur univers éclaté. Adorablement excentriques, les comédiens clownesques Samantha Bérubé et Guillaume Vermette maîtrisent l’art de l'improvisation et du rire comme personne."
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/les-beaux-niaiseux/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:44:34+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:44:34-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/10/LES_BEAUX_NIAISEUX_Guillaume-Samantha-05055-copie-scaled.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2560"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1710"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/LES_BEAUX_NIAISEUX_Guillaume-Samantha-05055-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:26:26+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:44:34+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/253705ea77194491"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Les Beaux Niaiseux - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/LES_BEAUX_NIAISEUX_Guillaume-Samantha-05055-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/LES_BEAUX_NIAISEUX_Guillaume-Samantha-05055-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2560"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1710"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/253705ea77194491",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/les-beaux-niaiseux/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-18T15:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-18T16:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/d98835e6b245ccfa"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Les Beaux Niaiseux"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Plongez dans l’univers éclaté du duo Les Beaux Niaiseux avec Samantha Bérubé et Guillaume Vermette ! Un spectacle comique où ces comédiens clownesques promettent une explosion de rire en famille."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/d98835e6b245ccfa",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "35"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/les-beaux-niaiseux/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/10/LES_BEAUX_NIAISEUX_Guillaume-Samantha-05055-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Les Beaux Niaiseux"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Chic Shack - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda est fier de recevoir le duo de drag queens le plus adoré de la région!"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda est extrêmement fier d’accueillir le duo de drag queens le plus adoré de la région : Les Bitches de bois !\nPréparez-vous pour une soirée éclatée, haute"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T14:50:05+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T14:50:05-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2048"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1365"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-08-31T18:44:36+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T14:50:05+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/8b700bac9a9fde87"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2048"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1365"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/8b700bac9a9fde87",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-10T20:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-10T22:00:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Le Petit Théâtre du Vieux Noranda est fier de recevoir le duo de drag queens le plus adoré de la région!"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/chic-shack-decembre-2026/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/mai20263-copie.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chic Shack"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/11/DLBDM-45-of-172-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/11/DLBDM-45-of-172-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2560"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1707"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/db9707cefeae554c",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-27T14:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-27T15:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/3654818c22e34d2f"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Dans le bras de Morphée"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Dans les brumes du sommeil, le rêveur s’aventure. Il  cette chorégraphie ludique mêle jeux de masques, lumières, mythologie grecque et jeux vidéo, incarnant le fantastique pour enchanter petits et grands (dès 8 ans). "
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/dans-le-bras-de-morphee/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/11/DLBDM-45-of-172-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Dans le bras de Morphée"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/de-diaboli/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "de dIAboli - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Satyres et sabbat, sabots et robot... Entre inspiration médiévale et folklore dystopique, Christine Armanger invente un rituel incandescent. Danse, transe et intelligence artificielle s’enlacent en un théâtre halluciné autour d’une allégorie futuriste du diable sous forme de chien robot piloté par IA."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Du grec διάβολος (diàbolos), le « Diable » est celui qui désunit, qui fracture. \n\nChristine Armanger soulève ici la question des nouveaux visages du Diable, cet emblème de la possession, de la métamorphose et de la manipulation."
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/de-diaboli/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T14:52:38+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T14:52:38-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/12/260205_RdL_0819-Christophe-Raynaud-de-Lage-copie-scaled.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2560"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1708"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/12/260205_RdL_0819-Christophe-Raynaud-de-Lage-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:26:06+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T14:52:38+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/d88b65bc34d23210"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "de dIAboli - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/de-diaboli/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/12/260205_RdL_0819-Christophe-Raynaud-de-Lage-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/12/260205_RdL_0819-Christophe-Raynaud-de-Lage-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2560"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1708"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/caption": [
+      {
+        "@language": "fr",
+        "@value": "Crédit : Christophe Raynaud De Lage"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/d88b65bc34d23210",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/de-diaboli/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/de-diaboli/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-11T16:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-11T17:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://petittheatre.org/genid/3b933117fe9b7750"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "de dIAboli"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Satyres et sabbat, sabots et robot... Entre inspiration médiévale et folklore dystopique, Christine Armanger invente un rituel incandescent. Danse, transe et intelligence artificielle s’enlacent en un théâtre halluciné autour d’une allégorie futuriste du diable sous forme de chien robot piloté par IA."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/3b933117fe9b7750",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "35"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/de-diaboli/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/de-diaboli/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/12/260205_RdL_0819-Christophe-Raynaud-de-Lage-copie-scaled.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "de dIAboli"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/festival-banff-2027/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/JLJ9131_CLEAN_adj_RGB_LOW-copie.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/JLJ9131_CLEAN_adj_RGB_LOW-copie.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "7952"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "5304"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/cd778e2c90ef382a",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/festival-banff-2027/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/festival-banff-2027/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/festival-banff-2027/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/festival-banff-2027/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-11T19:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-11T22:00:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/d2ad3d04ddc8a485"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/festival-banff-2027/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/festival-banff-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "La tournée mondiale du Festival du Film de Montagne de Banff au Québec"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Préparez-vous à être ébloui·es par des images spectaculaires d’expéditions à travers des paysages extraordinaires."
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/festival-banff-2027/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/festival-banff-2027/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/JLJ9131_CLEAN_adj_RGB_LOW-copie.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "La tournée mondiale du Festival du Film de Montagne de Banff au Québec"
+      }
+    ]
+  },
+  {
     "@id": "https://petittheatre.org/evenement/faf-dilate/",
     "http://ogp.me/ns#locale": [
       {
@@ -32149,11 +36611,11 @@
     "article:modified_time": [
       {
         "@language": "fr-ca",
-        "@value": "2026-11-24T20:50:07+00:00"
+        "@value": "2026-12-01T16:17:58+00:00"
       },
       {
         "@language": "fr-ca",
-        "@value": "2026-11-24T20:50:07-05:00"
+        "@value": "2026-12-01T16:17:58-05:00"
       }
     ],
     "http://ogp.me/ns#image": [
@@ -32217,7 +36679,7 @@
     "http://schema.org/dateModified": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-11-24T20:50:07+00:00"
+        "@value": "2026-12-01T16:17:58+00:00"
       }
     ],
     "http://schema.org/potentialAction": [
@@ -32378,6 +36840,289 @@
       {
         "@language": "fr",
         "@value": "FAF | Dilaté"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/lexpedition/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "L'Expédition | Hommage au Cowboys Fringants - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Revivez l'héritage musical unique des Cowboys Fringants avec L'Expédition. Retrouvez toute la nostalgie, la poésie et l'énergie festive de ce groupe mythique, en spectacle au Petit Théâtre."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Bienvenue dans l'univers festif, engagé et vibrant de L'Expédition. Retrouvez toute l'énergie et l'héritage musical unique des Cowboys Fringants lors d'une performance mémorable, spécialement conçue pour illuminer la scène du Petit Théâtre.\n\nPortée par une équipe de musiciens"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/lexpedition/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-02T13:46:09+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-02T13:46:09-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/11/Hommage_Cowboys-1-copie.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "2048"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1365"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/lexpedition/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/lexpedition/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/lexpedition/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/11/Hommage_Cowboys-1-copie.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:26:36+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-02T13:46:09+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/c5f5a979dd5dd99d"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L'Expédition | Hommage au Cowboys Fringants - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/lexpedition/#primaryimage",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/11/Hommage_Cowboys-1-copie.webp"
+      }
+    ],
+    "http://schema.org/contentUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/11/Hommage_Cowboys-1-copie.webp"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "2048"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1365"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/c5f5a979dd5dd99d",
+    "@type": [
+      "http://schema.org/ReadAction"
+    ],
+    "http://schema.org/target": [
+      {
+        "@language": "fr",
+        "@value": "https://petittheatre.org/evenement/lexpedition/"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/lexpedition/#event",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/lexpedition/#primaryimage"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/lexpedition/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-17T20:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-17T23:00:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://petittheatre.org/genid/f10a331afa486826"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://petittheatre.org/genid/e7233ad31487cb48"
+      }
+    ],
+    "http://schema.org/mainEntityOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/lexpedition/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://petittheatre.org/evenement/lexpedition/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L&rsquo;Expédition | Hommage au Cowboys Fringants"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Revivez l'héritage musical unique des Cowboys Fringants avec L'Expédition. Retrouvez toute la nostalgie, la poésie et l'énergie festive de ce groupe mythique, en spectacle au Petit Théâtre.\r\n"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/lexpedition/#webpage",
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/lexpedition/"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/11/Hommage_Cowboys-1-copie.webp"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L&rsquo;Expédition | Hommage au Cowboys Fringants"
       }
     ]
   }
