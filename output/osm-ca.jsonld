@@ -1,5 +1,3431 @@
 [
   {
+    "@id": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "en-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "en-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "Richard Strauss: Symphonic Imagination | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "Between brilliance and fantasy, this program immerses us in the heart of Richard Strauss’s heroic world. Don Juan unfolds with passionate sweep and virtuosic"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "en-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-04T15:59:01-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "en-ca",
+        "@value": "richard strauss: symphonic imagination"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Richard Strauss: Symphonic Imagination"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/#event-61354",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-05-19T19:30:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-05-19T21:00:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/0495c3248015d86a"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
+      },
+      {
+        "@id": "https://osm.ca/genid/e8359ae4b175c213"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Richard Strauss: Symphonic Imagination"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Between brilliance and fantasy, this program immerses us in the heart of Richard Strauss’s heroic world. Don Juan unfolds with passionate sweep and virtuosic brilliance, soon joined by the mischievous antics of Till Eulenspiegel, where Strauss paints the escapades of his infamous trickster with h…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/3d8f77250eff4cf6",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://osm.ca/genid/df6dfcdae328c9a0"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Maison symphonique de Montréal"
+      },
+      {
+        "@language": "fr",
+        "@value": "Maison symphonique de Montréal"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/0495c3248015d86a",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://my.osm.ca/overview/4007"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/df4bc855b769fa0f",
+    "@type": [
+      "http://schema.org/MusicGroup"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Orchestre symphonique de Montréal"
+      },
+      {
+        "@language": "fr",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/60c1e8335ae1054c",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Rafael Payare"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "conductor"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/e8359ae4b175c213",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Alisa Weilerstein"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "cello"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/29a3f356bb563f74",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Orchestre symphonique de Montréal"
+      },
+      {
+        "@language": "fr",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/df6dfcdae328c9a0",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@language": "en",
+        "@value": "1600, rue Saint-Urbain"
+      },
+      {
+        "@language": "fr",
+        "@value": "1600, rue Saint-Urbain"
+      }
+    ],
+    "http://schema.org/addressLocality": [
+      {
+        "@language": "en",
+        "@value": "Montréal"
+      },
+      {
+        "@language": "fr",
+        "@value": "Montréal"
+      }
+    ],
+    "http://schema.org/addressRegion": [
+      {
+        "@language": "en",
+        "@value": "QC"
+      },
+      {
+        "@language": "fr",
+        "@value": "QC"
+      }
+    ],
+    "http://schema.org/postalCode": [
+      {
+        "@language": "en",
+        "@value": "H2X 0S1"
+      },
+      {
+        "@language": "fr",
+        "@value": "H2X 0S1"
+      }
+    ],
+    "http://schema.org/addressCountry": [
+      {
+        "@language": "en",
+        "@value": "CA"
+      },
+      {
+        "@language": "fr",
+        "@value": "CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/",
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Home"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "fr-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "L’imaginaire symphonique de Richard Strauss | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Entre éclats et fantaisie, ce programme nous plonge au cœur du monde héroïque de Richard Strauss. Don Juan déploie son souffle passionné et son éclat"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-04T15:58:47-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "fr-ca",
+        "@value": "l’imaginaire symphonique de richard strauss"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L’imaginaire symphonique de Richard Strauss"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/#event-61404",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-05-19T19:30:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-05-19T21:00:00-04:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/5b0b83a3c9790c9e"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/1a4c52fec523295f"
+      },
+      {
+        "@id": "https://osm.ca/genid/eb4e5dfa3ed6d030"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L’imaginaire symphonique de Richard Strauss"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Entre éclats et fantaisie, ce programme nous plonge au cœur du monde héroïque de Richard Strauss. Don Juan déploie son souffle passionné et son éclat virtuose, bientôt rejoint par les espiègleries de Till l’Espiègle, où le compositeur peint avec humour et panache les frasques du célèbre farceur.…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/5b0b83a3c9790c9e",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://mon.osm.ca/overview/4007"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/1a4c52fec523295f",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Rafael Payare"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "chef"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/eb4e5dfa3ed6d030",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Alisa Weilerstein"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "violoncelle"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/",
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Accueil"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "en-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "en-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "The Legacy of Devaux, Bonds and Fauré | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "Fauré’s Requiem rises like a breath of serenity in music history: far from terrifying visions of death, the composer offers a gentle, luminous, almost"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "en-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-03T16:31:12-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-en-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-en-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "en-ca",
+        "@value": "the legacy of devaux"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Legacy of Devaux, Bonds and Fauré"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/#event-61376",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-07T14:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-07T15:45:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-en-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/d5550d87ca1d534e"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/993c5830ca693b5f"
+      },
+      {
+        "@id": "https://osm.ca/genid/6fb4983082ba5c30"
+      },
+      {
+        "@id": "https://osm.ca/genid/308e0847d040d148"
+      },
+      {
+        "@id": "https://osm.ca/genid/f42dd15e645a7a53"
+      },
+      {
+        "@id": "https://osm.ca/genid/d0becf454d0dc262"
+      },
+      {
+        "@id": "https://osm.ca/genid/19b862e8f3909ef9"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Legacy of Devaux, Bonds and Fauré"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Fauré’s Requiem rises like a breath of serenity in music history: far from terrifying visions of death, the composer offers a gentle, luminous, almost fraternal passage. His discreet temperament, modest sensitivity, and quest for clarity resonate on every page—from the introspection of the Introi…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/d5550d87ca1d534e",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://my.osm.ca/overview/3967"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/993c5830ca693b5f",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Bridget Esler"
+      },
+      {
+        "@language": "fr",
+        "@value": "Bridget Esler"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "soprano"
+      },
+      {
+        "@language": "fr",
+        "@value": "soprano"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/6fb4983082ba5c30",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Jonelle Sills"
+      },
+      {
+        "@language": "fr",
+        "@value": "Jonelle Sills"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "soprano"
+      },
+      {
+        "@language": "fr",
+        "@value": "soprano"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/308e0847d040d148",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Korin Thomas-Smith"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "baritone"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/f42dd15e645a7a53",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Mária Budáčová"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "organ"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/d0becf454d0dc262",
+    "@type": [
+      "http://schema.org/MusicGroup"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "OSM Chorus"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/19b862e8f3909ef9",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Andrew Megill"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "chorusmaster"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "fr-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "L’héritage de Devaux, Bonds et Fauré | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Requiem de Fauré s’élève comme un souffle d’apaisement dans l’histoire de la musique : loin des visions terrifiantes de la mort, le compositeur y propose"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-03T16:30:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "fr-ca",
+        "@value": "l’héritage de devaux"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L’héritage de Devaux, Bonds et Fauré"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/#event-61417",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-07T14:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-07T15:45:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/2cc1bd65ed1898e3"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/993c5830ca693b5f"
+      },
+      {
+        "@id": "https://osm.ca/genid/6fb4983082ba5c30"
+      },
+      {
+        "@id": "https://osm.ca/genid/d2cb0587455e9522"
+      },
+      {
+        "@id": "https://osm.ca/genid/b7a99f062b29ea85"
+      },
+      {
+        "@id": "https://osm.ca/genid/0b6d523492d596ad"
+      },
+      {
+        "@id": "https://osm.ca/genid/55022eb5073b2e61"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L’héritage de Devaux, Bonds et Fauré"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Le Requiem de Fauré s’élève comme un souffle d’apaisement dans l’histoire de la musique : loin des visions terrifiantes de la mort, le compositeur y propose une traversée douce, lumineuse, presque fraternelle. Son tempérament discret, sa sensibilité pudique, sa quête de clarté y résonnent à chaqu…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/2cc1bd65ed1898e3",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://mon.osm.ca/overview/3967"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/d2cb0587455e9522",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Korin Thomas-Smith"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "baryton"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/b7a99f062b29ea85",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Mária Budáčová"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "orgue"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/0b6d523492d596ad",
+    "@type": [
+      "http://schema.org/MusicGroup"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Chœur de l’OSM"
+      },
+      {
+        "@language": "en",
+        "@value": "Chœur de l’OSM"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/55022eb5073b2e61",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Andrew Megill"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "chef de chœur"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "en-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "en-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "The Sibelius Concerto & Swan Lake - Matinee | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "en-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "en-ca",
+        "@value": "the sibelius concerto & swan lake - matinee"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Sibelius Concerto & Swan Lake – Matinee"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/#event-61388",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-19T10:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-19T11:40:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/14fe70be43689501"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/9991a6c4d53846d4"
+      },
+      {
+        "@id": "https://osm.ca/genid/586bcdc8cb75e380"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Sibelius Concerto & Swan Lake – Matinee"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s The Moldau sets the course: a river is born, winds its way, swells, and the orchestra sparkles with colors evoking forests, villages, and…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/14fe70be43689501",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://my.osm.ca/overview/3933"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/9991a6c4d53846d4",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Tianyi Lu"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "conductor"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/586bcdc8cb75e380",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Andrew Wan"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "violin"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "fr-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "La dramatique Symphonie n° 8 de Chostakovitch | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "De l’insouciance de la jeunesse au long chemin de la résilience, ce programme met en contraste deux mondes : le Concerto pour piano et orchestre n° 2 de"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/chostakovitch-garylyuk-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/chostakovitch-garylyuk-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "fr-ca",
+        "@value": "la dramatique symphonie no 8 de chostakovitch"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "La dramatique Symphonie n° 8 de Chostakovitch"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/#event-61419",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-10T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/chostakovitch-garylyuk-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/1015d1d452f85559"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/1a4c52fec523295f"
+      },
+      {
+        "@id": "https://osm.ca/genid/e9712f85ebb3adc4"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "La dramatique Symphonie n° 8 de Chostakovitch"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "De l’insouciance de la jeunesse au long chemin de la résilience, ce programme met en contraste deux mondes : le Concerto pour piano et orchestre n° 2 de Rachmaninov où Alexander Gavrylyuk projette une énergie ardente, déploie une virtuosité vaste, expansive, dévorante, portée par une écriture orc…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/1015d1d452f85559",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://mon.osm.ca/overview/3969"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/e9712f85ebb3adc4",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Alexander Gavrylyuk"
+      },
+      {
+        "@language": "en",
+        "@value": "Alexander Gavrylyuk"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "piano"
+      },
+      {
+        "@language": "en",
+        "@value": "piano"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/#event-61449",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-11T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/chostakovitch-garylyuk-1080x1080-osm-2026-2027-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/1015d1d452f85559"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/1a4c52fec523295f"
+      },
+      {
+        "@id": "https://osm.ca/genid/e9712f85ebb3adc4"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "La dramatique Symphonie n° 8 de Chostakovitch"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "De l’insouciance de la jeunesse au long chemin de la résilience, ce programme met en contraste deux mondes : le Concerto pour piano et orchestre n° 2 de Rachmaninov où Alexander Gavrylyuk projette une énergie ardente, déploie une virtuosité vaste, expansive, dévorante, portée par une écriture orc…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "en-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "en-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "The Sibelius Concerto & Swan Lake | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "en-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-ang.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-ang.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "en-ca",
+        "@value": "the sibelius concerto & swan lake"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Sibelius Concerto & Swan Lake"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/#event-61397",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-19T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-ang.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/6f2f8f768493ecd4"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/9991a6c4d53846d4"
+      },
+      {
+        "@id": "https://osm.ca/genid/586bcdc8cb75e380"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Sibelius Concerto & Swan Lake"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s The Moldau sets the course: a river is born, winds its way, swells, and the orchestra sparkles with colors evoking forests, villages, and…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/6f2f8f768493ecd4",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://my.osm.ca/overview/3935"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/#event-61433",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-21T14:30:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-ang.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/6f2f8f768493ecd4"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/9991a6c4d53846d4"
+      },
+      {
+        "@id": "https://osm.ca/genid/586bcdc8cb75e380"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Sibelius Concerto & Swan Lake"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s The Moldau sets the course: a river is born, winds its way, swells, and the orchestra sparkles with colors evoking forests, villages, and…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "fr-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Superhéros & vilains symphoniques | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "« C’est un oiseau? C’est un avion? Non, c’est l’Orchestre symphonique de Montréal! » Enfilez votre masque et votre cape, le devoir vous appelle pour un"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-fr.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-fr.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "fr-ca",
+        "@value": "superhéros & vilains symphoniques"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Superhéros & vilains symphoniques"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/#event-62262",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-05T20:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-fr.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/868dcab36af1d1a2"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/3e7b95941330dcd9"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Superhéros & vilains symphoniques"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "« C’est un oiseau? C’est un avion? Non, c’est l’Orchestre symphonique de Montréal! » Enfilez votre masque et votre cape, le devoir vous appelle pour un concert tout en costumes et super-pouvoirs! Venez écouter cette rétrospective ludique, épique et époustouflante des thèmes de super-héros et vila…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/868dcab36af1d1a2",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://mon.osm.ca/overview/3925"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/3e7b95941330dcd9",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Lucas Waldin"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "chef"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/symphonic-superheroes-villains/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "en-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "en-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "Symphonic Superheroes & Villains | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "“It's a bird! It's a plane! No, it’s the Orchestre symphonique de Montréal!” Put on your mask and cape—the call of duty awaits for a concert filled with"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/en/concert/symphonic-superheroes-villains/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "en-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-ang.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-ang.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "en-ca",
+        "@value": "symphonic superheroes & villains"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Symphonic Superheroes & Villains"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/symphonic-superheroes-villains/#event-62260",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/symphonic-superheroes-villains/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-05T20:00:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-ang.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/57a98f707ae11c96"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/a8e4344f39285b68"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/symphonic-superheroes-villains/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Symphonic Superheroes & Villains"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "“It's a bird! It's a plane! No, it’s the Orchestre symphonique de Montréal!” Put on your mask and cape—the call of duty awaits for a concert filled with costumes and superpowers! Come and enjoy this playful, epic, and breathtaking retrospective of superhero and villain themes, from iconic version…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/57a98f707ae11c96",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://my.osm.ca/overview/3925"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/a8e4344f39285b68",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Lucas Waldin"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "conductor"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "en-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "en-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "Stravinsky’s Petrushka: Between Dance and Tradition | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "Petrushka is pure magic—the puppet suddenly coming to life, brimming with charm, mischief, and touching awkwardness. Stravinsky creates a sonic theater of"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "en-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/petrouchka-1080x1080-osm-2026-2027-en-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/petrouchka-1080x1080-osm-2026-2027-en-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "en-ca",
+        "@value": "stravinsky’s petrushka: between dance and tradition"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Stravinsky’s Petrushka: Between Dance and Tradition"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/#event-61392",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-02T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-02T21:10:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/petrouchka-1080x1080-osm-2026-2027-en-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/92e8dae373234fad"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
+      },
+      {
+        "@id": "https://osm.ca/genid/b87dbd95f7527124"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Stravinsky’s Petrushka: Between Dance and Tradition"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Petrushka is pure magic—the puppet suddenly coming to life, brimming with charm, mischief, and touching awkwardness. Stravinsky creates a sonic theater of wild inventiveness, fueled by the audacity of his original collaborators—Fokine, Benois, Diaghilev—who dreamed of a spectacle blurring the lin…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/92e8dae373234fad",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://my.osm.ca/overview/3938"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/b87dbd95f7527124",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Veronika Eberle"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "violin"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/#event-61434",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-03T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-03T21:10:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/petrouchka-1080x1080-osm-2026-2027-en-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/92e8dae373234fad"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
+      },
+      {
+        "@id": "https://osm.ca/genid/b87dbd95f7527124"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Stravinsky’s Petrushka: Between Dance and Tradition"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Petrushka is pure magic—the puppet suddenly coming to life, brimming with charm, mischief, and touching awkwardness. Stravinsky creates a sonic theater of wild inventiveness, fueled by the audacity of his original collaborators—Fokine, Benois, Diaghilev—who dreamed of a spectacle blurring the lin…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "fr-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le concerto de Sibelius & Le Lac des cygnes - Matinée | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "fr-ca",
+        "@value": "le concerto de sibelius & le lac des cygnes - matinée"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Le concerto de Sibelius & Le Lac des cygnes – Matinée"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/#event-61484",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-19T10:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-19T11:40:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/2610c87e46825d69"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/8bf3b757950a36d0"
+      },
+      {
+        "@id": "https://osm.ca/genid/cb9f784809ad5c7c"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Le concerto de Sibelius & Le Lac des cygnes – Matinée"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de Smetana ouvre la voie : un fleuve naît, se faufile, s’amplifie et l’Orchestre chatoie de couleurs évoquant forêts, villages et courants vifs…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/2610c87e46825d69",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://mon.osm.ca/overview/3933"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/8bf3b757950a36d0",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Tianyi Lu"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "cheffe"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/cb9f784809ad5c7c",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Andrew Wan"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "violon"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "fr-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Pierre et le loup à l’orgue | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Redécouvrez le célèbre conte musical de Sergueï Prokofiev : Pierre et le loup dans une version inédite pour orgue à 4 mains. Oiseau, canard, chat et petit"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/pierre-loup-orgue-relache-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/02/pierre-loup-orgue-relache-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "fr-ca",
+        "@value": "pierre et le loup à l’orgue"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Pierre et le loup à l’orgue"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/#event-61348",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-02T10:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-02T11:15:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/pierre-loup-orgue-relache-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/2ccdc00d09320348"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/b06ec485f08fa6e8"
+      },
+      {
+        "@id": "https://osm.ca/genid/d9b6a22208463832"
+      },
+      {
+        "@id": "https://osm.ca/genid/89c11b8afb4a3df1"
+      },
+      {
+        "@id": "https://osm.ca/genid/970aefa019a6a961"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Pierre et le loup à l’orgue"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Redécouvrez le célèbre conte musical de Sergueï Prokofiev : Pierre et le loup dans une version inédite pour orgue à 4 mains. Oiseau, canard, chat et petit Pierre prendront vie à travers le Grand Orgue Pierre-Béique qui saura vous surprendre avec ses 6489 tuyaux. Concert d'orgue (sans orchestre).…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/2ccdc00d09320348",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://mon.osm.ca/overview/4035"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/b06ec485f08fa6e8",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Isabelle Demers"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "orgue"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/d9b6a22208463832",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Jean-Willy Kunz"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "orgue"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/89c11b8afb4a3df1",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Martin Gougeon"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "auteur et metteur en scène"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/970aefa019a6a961",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Anaïs Cadorette-Bonin"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "comédienne"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/#event-62338",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-02T14:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-02T15:15:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/02/pierre-loup-orgue-relache-1080x1080-osm-2026-2027-fr-pastille.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/2ccdc00d09320348"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/b06ec485f08fa6e8"
+      },
+      {
+        "@id": "https://osm.ca/genid/d9b6a22208463832"
+      },
+      {
+        "@id": "https://osm.ca/genid/89c11b8afb4a3df1"
+      },
+      {
+        "@id": "https://osm.ca/genid/970aefa019a6a961"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Pierre et le loup à l’orgue"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Redécouvrez le célèbre conte musical de Sergueï Prokofiev : Pierre et le loup dans une version inédite pour orgue à 4 mains. Oiseau, canard, chat et petit Pierre prendront vie à travers le Grand Orgue Pierre-Béique qui saura vous surprendre avec ses 6489 tuyaux. Concert d'orgue (sans orchestre).…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "fr-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le concerto de Sibelius & Le Lac des cygnes | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-02T18:55:04-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-fr.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-fr.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "fr-ca",
+        "@value": "le concerto de sibelius & le lac des cygnes"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Le concerto de Sibelius & Le Lac des cygnes"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/#event-61478",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-19T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-fr.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/1cbc5baf52da9581"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/8bf3b757950a36d0"
+      },
+      {
+        "@id": "https://osm.ca/genid/cb9f784809ad5c7c"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Le concerto de Sibelius & Le Lac des cygnes"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de Smetana ouvre la voie : un fleuve naît, se faufile, s’amplifie et l’Orchestre chatoie de couleurs évoquant forêts, villages et courants vifs…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/1cbc5baf52da9581",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://mon.osm.ca/overview/3935"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/#event-61503",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-11-21T14:30:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-fr.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/1cbc5baf52da9581"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/8bf3b757950a36d0"
+      },
+      {
+        "@id": "https://osm.ca/genid/cb9f784809ad5c7c"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Le concerto de Sibelius & Le Lac des cygnes"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de Smetana ouvre la voie : un fleuve naît, se faufile, s’amplifie et l’Orchestre chatoie de couleurs évoquant forêts, villages et courants vifs…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
     "@id": "https://osm.ca/en/concert/le-bal-des-enfants-animals-symphonic/",
     "https://ogp.me/ns#locale": [
       {
@@ -162,27 +3588,6 @@
     ]
   },
   {
-    "@id": "https://osm.ca/genid/3d8f77250eff4cf6",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://osm.ca/genid/df6dfcdae328c9a0"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Maison symphonique de Montréal"
-      },
-      {
-        "@language": "fr",
-        "@value": "Maison symphonique de Montréal"
-      }
-    ]
-  },
-  {
     "@id": "https://osm.ca/genid/a2c25fa4647d943c",
     "@type": [
       "http://schema.org/Offer"
@@ -196,40 +3601,6 @@
       {
         "@language": "en",
         "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/df4bc855b769fa0f",
-    "@type": [
-      "http://schema.org/MusicGroup"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Orchestre symphonique de Montréal"
-      },
-      {
-        "@language": "fr",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/60c1e8335ae1054c",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Rafael Payare"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "conductor"
       }
     ]
   },
@@ -248,92 +3619,6 @@
       {
         "@language": "en",
         "@value": "narrator"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/29a3f356bb563f74",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Orchestre symphonique de Montréal"
-      },
-      {
-        "@language": "fr",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/df6dfcdae328c9a0",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@language": "en",
-        "@value": "1600, rue Saint-Urbain"
-      },
-      {
-        "@language": "fr",
-        "@value": "1600, rue Saint-Urbain"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@language": "en",
-        "@value": "Montréal"
-      },
-      {
-        "@language": "fr",
-        "@value": "Montréal"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@language": "en",
-        "@value": "QC"
-      },
-      {
-        "@language": "fr",
-        "@value": "QC"
-      }
-    ],
-    "http://schema.org/postalCode": [
-      {
-        "@language": "en",
-        "@value": "H2X 0S1"
-      },
-      {
-        "@language": "fr",
-        "@value": "H2X 0S1"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@language": "en",
-        "@value": "CA"
-      },
-      {
-        "@language": "fr",
-        "@value": "CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/",
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Home"
       }
     ]
   },
@@ -517,24 +3802,6 @@
     ]
   },
   {
-    "@id": "https://osm.ca/genid/1a4c52fec523295f",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Rafael Payare"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "chef"
-      }
-    ]
-  },
-  {
     "@id": "https://osm.ca/genid/a9f6b57f0ebad59c",
     "@type": [
       "http://schema.org/Person"
@@ -549,15 +3816,6 @@
       {
         "@language": "fr",
         "@value": "narrateur"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/",
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Accueil"
       }
     ]
   },
@@ -1657,32 +4915,6 @@
     ]
   },
   {
-    "@id": "https://osm.ca/genid/e9712f85ebb3adc4",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Alexander Gavrylyuk"
-      },
-      {
-        "@language": "fr",
-        "@value": "Alexander Gavrylyuk"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "piano"
-      },
-      {
-        "@language": "fr",
-        "@value": "piano"
-      }
-    ]
-  },
-  {
     "@id": "https://osm.ca/en/concert/shostakovichs-symphony-no-8-drama-unveiled/#event-61381",
     "@type": [
       "http://schema.org/PerformingArtsEvent"
@@ -1760,842 +4992,6 @@
     "http://schema.org/eventAttendanceMode": [
       {
         "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "fr-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "La dramatique Symphonie no 8 de Chostakovitch  | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "De l’insouciance de la jeunesse au long chemin de la résilience, ce programme met en contraste deux mondes : le Concerto pour piano et orchestre n° 2 de"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-12-01T11:16:18-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/chostakovitch-garylyuk-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/chostakovitch-garylyuk-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "fr-ca",
-        "@value": "la dramatique symphonie no 8 de chostakovitch"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "La dramatique Symphonie no 8 de Chostakovitch "
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/#event-61419",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-10T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/chostakovitch-garylyuk-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/1015d1d452f85559"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/1a4c52fec523295f"
-      },
-      {
-        "@id": "https://osm.ca/genid/e9712f85ebb3adc4"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "La dramatique Symphonie n° 8 de Chostakovitch"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "De l’insouciance de la jeunesse au long chemin de la résilience, ce programme met en contraste deux mondes : le Concerto pour piano et orchestre n° 2 de Rachmaninov où Alexander Gavrylyuk projette une énergie ardente, déploie une virtuosité vaste, expansive, dévorante, portée par une écriture orc…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/1015d1d452f85559",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://mon.osm.ca/overview/3969"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/#event-61449",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-11T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/chostakovitch-garylyuk-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/1015d1d452f85559"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/1a4c52fec523295f"
-      },
-      {
-        "@id": "https://osm.ca/genid/e9712f85ebb3adc4"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/la-dramatique-symphonie-no-8-de-chostakovitch/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "La dramatique Symphonie n° 8 de Chostakovitch"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "De l’insouciance de la jeunesse au long chemin de la résilience, ce programme met en contraste deux mondes : le Concerto pour piano et orchestre n° 2 de Rachmaninov où Alexander Gavrylyuk projette une énergie ardente, déploie une virtuosité vaste, expansive, dévorante, portée par une écriture orc…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "en-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "en-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "The Legacy of Devaux, Bonds and Fauré | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "Fauré’s Requiem rises like a breath of serenity in music history: far from terrifying visions of death, the composer offers a gentle, luminous, almost"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "en-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-12-01T11:14:23-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-en-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-en-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "en-ca",
-        "@value": "the legacy of devaux"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Legacy of Devaux, Bonds and Fauré"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/#event-61376",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-07T14:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-07T15:45:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-en-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/d5550d87ca1d534e"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/993c5830ca693b5f"
-      },
-      {
-        "@id": "https://osm.ca/genid/6fb4983082ba5c30"
-      },
-      {
-        "@id": "https://osm.ca/genid/308e0847d040d148"
-      },
-      {
-        "@id": "https://osm.ca/genid/f42dd15e645a7a53"
-      },
-      {
-        "@id": "https://osm.ca/genid/d0becf454d0dc262"
-      },
-      {
-        "@id": "https://osm.ca/genid/19b862e8f3909ef9"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/the-legacy-of-devaux-bonds-and-faure/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Legacy of Devaux, Bonds and Fauré"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Fauré’s Requiem rises like a breath of serenity in music history: far from terrifying visions of death, the composer offers a gentle, luminous, almost fraternal passage. His discreet temperament, modest sensitivity, and quest for clarity resonate on every page—from the introspection of the Introi…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/d5550d87ca1d534e",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://my.osm.ca/overview/3967"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/993c5830ca693b5f",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Bridget Esler"
-      },
-      {
-        "@language": "fr",
-        "@value": "Bridget Esler"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "soprano"
-      },
-      {
-        "@language": "fr",
-        "@value": "soprano"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/6fb4983082ba5c30",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Jonelle Sills"
-      },
-      {
-        "@language": "fr",
-        "@value": "Jonelle Sills"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "soprano"
-      },
-      {
-        "@language": "fr",
-        "@value": "soprano"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/308e0847d040d148",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Korin Thomas-Smith"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "baritone"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/f42dd15e645a7a53",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Mária Budáčová"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "organ"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/d0becf454d0dc262",
-    "@type": [
-      "http://schema.org/MusicGroup"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "OSM Chorus"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/19b862e8f3909ef9",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Andrew Megill"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "chorusmaster"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "fr-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "L’héritage de Devaux, Bonds et Fauré | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le Requiem de Fauré s’élève comme un souffle d’apaisement dans l’histoire de la musique : loin des visions terrifiantes de la mort, le compositeur y propose"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-12-01T11:14:03-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "fr-ca",
-        "@value": "l’héritage de devaux"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "L’héritage de Devaux, Bonds et Fauré"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/#event-61417",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-07T14:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-07T15:45:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/devaux-faure-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/2cc1bd65ed1898e3"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/993c5830ca693b5f"
-      },
-      {
-        "@id": "https://osm.ca/genid/6fb4983082ba5c30"
-      },
-      {
-        "@id": "https://osm.ca/genid/d2cb0587455e9522"
-      },
-      {
-        "@id": "https://osm.ca/genid/b7a99f062b29ea85"
-      },
-      {
-        "@id": "https://osm.ca/genid/0b6d523492d596ad"
-      },
-      {
-        "@id": "https://osm.ca/genid/55022eb5073b2e61"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/lheritage-de-devaux-bonds-et-faure/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "L’héritage de Devaux, Bonds et Fauré"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Le Requiem de Fauré s’élève comme un souffle d’apaisement dans l’histoire de la musique : loin des visions terrifiantes de la mort, le compositeur y propose une traversée douce, lumineuse, presque fraternelle. Son tempérament discret, sa sensibilité pudique, sa quête de clarté y résonnent à chaqu…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/2cc1bd65ed1898e3",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://mon.osm.ca/overview/3967"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/d2cb0587455e9522",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Korin Thomas-Smith"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "baryton"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/b7a99f062b29ea85",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Mária Budáčová"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "orgue"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/0b6d523492d596ad",
-    "@type": [
-      "http://schema.org/MusicGroup"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Chœur de l’OSM"
-      },
-      {
-        "@language": "en",
-        "@value": "Chœur de l’OSM"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/55022eb5073b2e61",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Andrew Megill"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "chef de chœur"
       }
     ]
   },
@@ -5473,7 +7869,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Nordic Journey with Osmo Vänskä - Matinee"
+        "@value": "Nordic Journey with Osmo Vänskä – Matinee"
       }
     ],
     "http://schema.org/description": [
@@ -5948,7 +8344,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Voyage nordique avec Osmo Vänskä - Matinée"
+        "@value": "Voyage nordique avec Osmo Vänskä – Matinée"
       }
     ],
     "http://schema.org/description": [
@@ -6136,7 +8532,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Your Symphonic Essentials - Express"
+        "@value": "Your Symphonic Essentials – Express"
       }
     ],
     "http://schema.org/description": [
@@ -6386,7 +8782,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Vos incontournables symphoniques - Express"
+        "@value": "Vos incontournables symphoniques – Express"
       }
     ],
     "http://schema.org/description": [
@@ -6604,7 +9000,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Metropolis - in concert live to film"
+        "@value": "Metropolis – in concert live to film"
       }
     ],
     "http://schema.org/description": [
@@ -8578,7 +10974,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "L'Oratorio de Noël de Bach par Nagano"
+        "@value": "L’Oratorio de Noël de Bach par Nagano"
       }
     ],
     "http://schema.org/description": [
@@ -8766,7 +11162,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "L'Oratorio de Noël de Bach par Nagano"
+        "@value": "L’Oratorio de Noël de Bach par Nagano"
       }
     ],
     "http://schema.org/description": [
@@ -10171,7 +12567,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Labadie dirige «L'italienne» de Mendelssohn - Matinée"
+        "@value": "Labadie dirige «L’italienne» de Mendelssohn – Matinée"
       }
     ],
     "http://schema.org/description": [
@@ -10255,227 +12651,6 @@
       {
         "@language": "en",
         "@value": "piano"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "fr-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le concerto de Sibelius & Le Lac des cygnes - Matinée | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-23T12:35:18-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "fr-ca",
-        "@value": "le concerto de sibelius & le lac des cygnes - matinée"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Le concerto de Sibelius & Le Lac des cygnes – Matinée"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/#event-61484",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-19T10:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-19T11:40:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/2610c87e46825d69"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/8bf3b757950a36d0"
-      },
-      {
-        "@id": "https://osm.ca/genid/cb9f784809ad5c7c"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius-matinee/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Le concerto de Sibelius & Le Lac des cygnes - Matinée"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de Smetana ouvre la voie : un fleuve naît, se faufile, s’amplifie et l’Orchestre chatoie de couleurs évoquant forêts, villages et courants vifs…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/2610c87e46825d69",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://mon.osm.ca/overview/3933"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/8bf3b757950a36d0",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Tianyi Lu"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "cheffe"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/cb9f784809ad5c7c",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Andrew Wan"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "violon"
       }
     ]
   },
@@ -10624,7 +12799,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "L’imaginaire symphonique de Richard Strauss - Matinée"
+        "@value": "L’imaginaire symphonique de Richard Strauss – Matinée"
       }
     ],
     "http://schema.org/description": [
@@ -10664,42 +12839,6 @@
       {
         "@language": "fr",
         "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/eb4e5dfa3ed6d030",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Alisa Weilerstein"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "violoncelle"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/d9b6a22208463832",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Jean-Willy Kunz"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "orgue"
       }
     ]
   },
@@ -10845,7 +12984,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Autour de Stravinsky - Matinée"
+        "@value": "Autour de Stravinsky – Matinée"
       }
     ],
     "http://schema.org/description": [
@@ -18864,7 +21003,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Labadie dirige «L'italienne» de Mendelssohn"
+        "@value": "Labadie dirige «L’italienne» de Mendelssohn"
       }
     ],
     "http://schema.org/description": [
@@ -19079,7 +21218,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Don Giovanni, le chef d'œuvre de Mozart"
+        "@value": "Don Giovanni, le chef d’œuvre de Mozart"
       }
     ],
     "http://schema.org/description": [
@@ -19399,7 +21538,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Don Giovanni, le chef d'œuvre de Mozart"
+        "@value": "Don Giovanni, le chef d’œuvre de Mozart"
       }
     ],
     "http://schema.org/description": [
@@ -20654,7 +22793,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Les mille et une notes de Shéhérazade - Express"
+        "@value": "Les mille et une notes de Shéhérazade – Express"
       }
     ],
     "http://schema.org/description": [
@@ -20970,338 +23109,6 @@
     ]
   },
   {
-    "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "fr-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "Pierre et le loup à l’orgue  | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Redécouvrez le célèbre conte musical de Sergueï Prokofiev : Pierre et le loup dans une version inédite pour orgue à 4 mains. Oiseau, canard, chat et petit"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-23T12:20:07-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/pierre-loup-orgue-relache-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/pierre-loup-orgue-relache-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "fr-ca",
-        "@value": "pierre et le loup à l’orgue"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Pierre et le loup à l’orgue "
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/#event-61348",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-02T10:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-02T11:15:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/pierre-loup-orgue-relache-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/2ccdc00d09320348"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/b06ec485f08fa6e8"
-      },
-      {
-        "@id": "https://osm.ca/genid/d9b6a22208463832"
-      },
-      {
-        "@id": "https://osm.ca/genid/89c11b8afb4a3df1"
-      },
-      {
-        "@id": "https://osm.ca/genid/970aefa019a6a961"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Pierre et le loup à l’orgue"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Redécouvrez le célèbre conte musical de Sergueï Prokofiev : Pierre et le loup dans une version inédite pour orgue à 4 mains. Oiseau, canard, chat et petit Pierre prendront vie à travers le Grand Orgue Pierre-Béique qui saura vous surprendre avec ses 6489 tuyaux. Concert d'orgue (sans orchestre).…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/2ccdc00d09320348",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://mon.osm.ca/overview/4035"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/b06ec485f08fa6e8",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Isabelle Demers"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "orgue"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/89c11b8afb4a3df1",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Martin Gougeon"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "auteur et metteur en scène"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/970aefa019a6a961",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Anaïs Cadorette-Bonin"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "comédienne"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/#event-62338",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-02T14:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-02T15:15:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/pierre-loup-orgue-relache-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/2ccdc00d09320348"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/b06ec485f08fa6e8"
-      },
-      {
-        "@id": "https://osm.ca/genid/d9b6a22208463832"
-      },
-      {
-        "@id": "https://osm.ca/genid/89c11b8afb4a3df1"
-      },
-      {
-        "@id": "https://osm.ca/genid/970aefa019a6a961"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/pierre-et-le-loup-a-lorgue/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Pierre et le loup à l’orgue"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Redécouvrez le célèbre conte musical de Sergueï Prokofiev : Pierre et le loup dans une version inédite pour orgue à 4 mains. Oiseau, canard, chat et petit Pierre prendront vie à travers le Grand Orgue Pierre-Béique qui saura vous surprendre avec ses 6489 tuyaux. Concert d'orgue (sans orchestre).…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
     "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss-2/",
     "https://ogp.me/ns#locale": [
       {
@@ -21443,7 +23250,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "L’imaginaire symphonique de Richard Strauss - 2"
+        "@value": "L’imaginaire symphonique de Richard Strauss – 2"
       }
     ],
     "http://schema.org/description": [
@@ -22579,7 +24386,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Disney, L'étrange Noël de Monsieur Jack de Tim Burton, en ciné-concert"
+        "@value": "Disney, L’étrange Noël de Monsieur Jack de Tim Burton, en ciné-concert"
       }
     ],
     "http://schema.org/description": [
@@ -22692,7 +24499,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Disney, L'étrange Noël de Monsieur Jack de Tim Burton, en ciné-concert"
+        "@value": "Disney, L’étrange Noël de Monsieur Jack de Tim Burton, en ciné-concert"
       }
     ],
     "http://schema.org/description": [
@@ -23437,200 +25244,6 @@
     ]
   },
   {
-    "@id": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "fr-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "Superhéros & vilains symphoniques | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "« C’est un oiseau? C’est un avion? Non, c’est l’Orchestre symphonique de Montréal! » Enfilez votre masque et votre cape, le devoir vous appelle pour un"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-23T12:20:06-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-fr.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-fr.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "fr-ca",
-        "@value": "superhéros & vilains symphoniques"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Superhéros & vilains symphoniques"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/#event-62262",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-05T20:00:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-fr.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/868dcab36af1d1a2"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/3e7b95941330dcd9"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/superheros-vilains-symphoniques/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Superhéros & vilains symphoniques"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "« C’est un oiseau? C’est un avion? Non, c’est l’Orchestre symphonique de Montréal! » Enfilez votre masque et votre cape, le devoir vous appelle pour un concert tout en costumes et super-pouvoirs! Venez écouter cette rétrospective ludique, épique et époustouflante des thèmes de super-héros et vila…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/868dcab36af1d1a2",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://mon.osm.ca/overview/3925"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/3e7b95941330dcd9",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Lucas Waldin"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "chef"
-      }
-    ]
-  },
-  {
     "@id": "https://osm.ca/fr/concert/magnifique-mahler-ouverture-epique/",
     "https://ogp.me/ns#locale": [
       {
@@ -24210,7 +25823,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Grande finale du Concours OSM – Édition 2026 - Piano"
+        "@value": "Grande finale du Concours OSM – Édition 2026 – Piano"
       }
     ],
     "http://schema.org/description": [
@@ -24482,7 +26095,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Concert de clôture: l'Hymne à la joie de Beethoven"
+        "@value": "Concert de clôture: l’Hymne à la joie de Beethoven"
       }
     ],
     "http://schema.org/description": [
@@ -24689,7 +26302,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Concert de clôture: l'Hymne à la joie de Beethoven"
+        "@value": "Concert de clôture: l’Hymne à la joie de Beethoven"
       }
     ],
     "http://schema.org/description": [
@@ -24791,7 +26404,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Concert de clôture: l'Hymne à la joie de Beethoven"
+        "@value": "Concert de clôture: l’Hymne à la joie de Beethoven"
       }
     ],
     "http://schema.org/description": [
@@ -26119,7 +27732,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Labadie dirige «L'italienne» de Mendelssohn - Express"
+        "@value": "Labadie dirige «L’italienne» de Mendelssohn – Express"
       }
     ],
     "http://schema.org/description": [
@@ -26153,191 +27766,6 @@
     "http://schema.org/url": [
       {
         "@id": "https://mon.osm.ca/overview/3986"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "fr-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "L’imaginaire symphonique de Richard Strauss  | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Entre éclats et fantaisie, ce programme nous plonge au cœur du monde héroïque de Richard Strauss. Don Juan déploie son souffle passionné et son éclat"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-23T12:20:05-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "fr-ca",
-        "@value": "l’imaginaire symphonique de richard strauss"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "L’imaginaire symphonique de Richard Strauss "
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/#event-61404",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-05-19T19:30:00-04:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-05-19T21:00:00-04:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/5b0b83a3c9790c9e"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/1a4c52fec523295f"
-      },
-      {
-        "@id": "https://osm.ca/genid/eb4e5dfa3ed6d030"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/limaginaire-symphonique-de-richard-strauss/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "L’imaginaire symphonique de Richard Strauss"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Entre éclats et fantaisie, ce programme nous plonge au cœur du monde héroïque de Richard Strauss. Don Juan déploie son souffle passionné et son éclat virtuose, bientôt rejoint par les espiègleries de Till l’Espiègle, où le compositeur peint avec humour et panache les frasques du célèbre farceur.…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/5b0b83a3c9790c9e",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://mon.osm.ca/overview/4007"
       }
     ],
     "http://schema.org/priceCurrency": [
@@ -27161,7 +28589,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "De Tchaïkovski à l'Oiseau de feu"
+        "@value": "De Tchaïkovski à l’Oiseau de feu"
       }
     ],
     "http://schema.org/description": [
@@ -27277,7 +28705,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "De Tchaïkovski à l'Oiseau de feu"
+        "@value": "De Tchaïkovski à l’Oiseau de feu"
       }
     ],
     "http://schema.org/description": [
@@ -28074,266 +29502,6 @@
       {
         "@language": "en",
         "@value": "US"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "fr-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le concerto de Sibelius & Le Lac des cygnes | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-23T12:20:05-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-fr.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-fr.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "fr-ca",
-        "@value": "le concerto de sibelius & le lac des cygnes"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Le concerto de Sibelius & Le Lac des cygnes"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/#event-61478",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-19T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-fr.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/1cbc5baf52da9581"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/8bf3b757950a36d0"
-      },
-      {
-        "@id": "https://osm.ca/genid/cb9f784809ad5c7c"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Le concerto de Sibelius & Le Lac des cygnes"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de Smetana ouvre la voie : un fleuve naît, se faufile, s’amplifie et l’Orchestre chatoie de couleurs évoquant forêts, villages et courants vifs…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/1cbc5baf52da9581",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://mon.osm.ca/overview/3935"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/#event-61503",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-21T14:30:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-fr.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/1cbc5baf52da9581"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/8bf3b757950a36d0"
-      },
-      {
-        "@id": "https://osm.ca/genid/cb9f784809ad5c7c"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/andrew-wan-joue-sibelius/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Le concerto de Sibelius & Le Lac des cygnes"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Du premier frémissement d’une source jusqu’à l’éclat féerique d’un lac enchanté, ce concert suit une trajectoire aquatique bercée d’imaginaire. La Moldau de Smetana ouvre la voie : un fleuve naît, se faufile, s’amplifie et l’Orchestre chatoie de couleurs évoquant forêts, villages et courants vifs…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
       }
     ]
   },
@@ -30615,296 +31783,6 @@
     ]
   },
   {
-    "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "en-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "en-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "Stravinsky’s Petrushka: Between Dance and Tradition | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "Petrushka is pure magic—the puppet suddenly coming to life, brimming with charm, mischief, and touching awkwardness. Stravinsky creates a sonic theater of"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "en-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-11-11T10:57:49-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/petrouchka-1080x1080-osm-2026-2027-en-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/petrouchka-1080x1080-osm-2026-2027-en-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "en-ca",
-        "@value": "stravinsky’s petrushka: between dance and tradition"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Stravinsky’s Petrushka: Between Dance and Tradition"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/#event-61392",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-02T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-02T21:10:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/petrouchka-1080x1080-osm-2026-2027-en-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/92e8dae373234fad"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
-      },
-      {
-        "@id": "https://osm.ca/genid/b87dbd95f7527124"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Stravinsky’s Petrushka: Between Dance and Tradition"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Petrushka is pure magic—the puppet suddenly coming to life, brimming with charm, mischief, and touching awkwardness. Stravinsky creates a sonic theater of wild inventiveness, fueled by the audacity of his original collaborators—Fokine, Benois, Diaghilev—who dreamed of a spectacle blurring the lin…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/92e8dae373234fad",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://my.osm.ca/overview/3938"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/b87dbd95f7527124",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Veronika Eberle"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "violin"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/#event-61434",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-03T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-03T21:10:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/petrouchka-1080x1080-osm-2026-2027-en-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/92e8dae373234fad"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
-      },
-      {
-        "@id": "https://osm.ca/genid/b87dbd95f7527124"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/stravinskys-petrushka-between-dance-and-tradition/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Stravinsky’s Petrushka: Between Dance and Tradition"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Petrushka is pure magic—the puppet suddenly coming to life, brimming with charm, mischief, and touching awkwardness. Stravinsky creates a sonic theater of wild inventiveness, fueled by the audacity of his original collaborators—Fokine, Benois, Diaghilev—who dreamed of a spectacle blurring the lin…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
     "@id": "https://osm.ca/en/concert/osm-competition-semifinals/",
     "https://ogp.me/ns#locale": [
       {
@@ -31577,681 +32455,6 @@
     "http://schema.org/eventAttendanceMode": [
       {
         "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "en-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "en-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "The Sibelius Concerto & Swan Lake - Matinee | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "en-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-11-06T09:58:46-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "en-ca",
-        "@value": "the sibelius concerto & swan lake - matinee"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Sibelius Concerto & Swan Lake – Matinee"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/#event-61388",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-19T10:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-19T11:40:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/andrew-sibelius-matinee-1080x1080-osm-2026-2027-fr-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/14fe70be43689501"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/9991a6c4d53846d4"
-      },
-      {
-        "@id": "https://osm.ca/genid/586bcdc8cb75e380"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius-matinee/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Sibelius Concerto & Swan Lake - Matinee"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s The Moldau sets the course: a river is born, winds its way, swells, and the orchestra sparkles with colors evoking forests, villages, and…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/14fe70be43689501",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://my.osm.ca/overview/3933"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/9991a6c4d53846d4",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Tianyi Lu"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "conductor"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/586bcdc8cb75e380",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Andrew Wan"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "violin"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "en-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "en-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "The Sibelius Concerto & Swan Lake | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "en-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-11-05T18:39:20-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-ang.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-ang.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "en-ca",
-        "@value": "the sibelius concerto & swan lake"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Sibelius Concerto & Swan Lake"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/#event-61397",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-19T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-ang.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/6f2f8f768493ecd4"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/9991a6c4d53846d4"
-      },
-      {
-        "@id": "https://osm.ca/genid/586bcdc8cb75e380"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Sibelius Concerto & Swan Lake"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s The Moldau sets the course: a river is born, winds its way, swells, and the orchestra sparkles with colors evoking forests, villages, and…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/6f2f8f768493ecd4",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://my.osm.ca/overview/3935"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/#event-61433",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-21T14:30:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/03/andrew-wan-sibelius-1080x1080-osm2627-ang.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/6f2f8f768493ecd4"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/9991a6c4d53846d4"
-      },
-      {
-        "@id": "https://osm.ca/genid/586bcdc8cb75e380"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/andrew-wan-plays-sibelius/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Sibelius Concerto & Swan Lake"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "From the first shimmering of a spring to the magical brilliance of an enchanted lake, this concert traces an aquatic journey steeped in imagination. Smetana’s The Moldau sets the course: a river is born, winds its way, swells, and the orchestra sparkles with colors evoking forests, villages, and…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/symphonic-superheroes-villains/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "en-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "en-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "Symphonic Superheroes & Villains | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "“It's a bird! It's a plane! No, it’s the Orchestre symphonique de Montréal!” Put on your mask and cape—the call of duty awaits for a concert filled with"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/en/concert/symphonic-superheroes-villains/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "en-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-11-05T11:43:04-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-ang.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-ang.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "en-ca",
-        "@value": "symphonic superheroes & villains"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Symphonic Superheroes & Villains"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/symphonic-superheroes-villains/#event-62260",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/symphonic-superheroes-villains/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-05T20:00:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/03/superheros-vilains-1080x1080-osm2627-ang.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/57a98f707ae11c96"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/a8e4344f39285b68"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/symphonic-superheroes-villains/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Symphonic Superheroes & Villains"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "“It's a bird! It's a plane! No, it’s the Orchestre symphonique de Montréal!” Put on your mask and cape—the call of duty awaits for a concert filled with costumes and superpowers! Come and enjoy this playful, epic, and breathtaking retrospective of superhero and villain themes, from iconic version…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/57a98f707ae11c96",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://my.osm.ca/overview/3925"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/a8e4344f39285b68",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Lucas Waldin"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "conductor"
       }
     ]
   },
@@ -33570,7 +33773,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "The Thousand and One Notes of Sheherazade - Express"
+        "@value": "The Thousand and One Notes of Sheherazade – Express"
       }
     ],
     "http://schema.org/description": [
@@ -33940,7 +34143,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "The World of Stravinsky - Matinee"
+        "@value": "The World of Stravinsky – Matinee"
       }
     ],
     "http://schema.org/description": [
@@ -34729,7 +34932,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Nosferatu the Vampire - in concert live to film"
+        "@value": "Nosferatu the Vampire – in concert live to film"
       }
     ],
     "http://schema.org/description": [
@@ -35626,7 +35829,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Closing Concert: Beethoven's Ode to Joy"
+        "@value": "Closing Concert: Beethoven’s Ode to Joy"
       }
     ],
     "http://schema.org/description": [
@@ -35781,7 +35984,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Closing Concert: Beethoven's Ode to Joy"
+        "@value": "Closing Concert: Beethoven’s Ode to Joy"
       }
     ],
     "http://schema.org/description": [
@@ -35883,7 +36086,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Closing Concert: Beethoven's Ode to Joy"
+        "@value": "Closing Concert: Beethoven’s Ode to Joy"
       }
     ],
     "http://schema.org/description": [
@@ -36712,7 +36915,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Richard Strauss: Symphonic Imagination - Matinee"
+        "@value": "Richard Strauss: Symphonic Imagination – Matinee"
       }
     ],
     "http://schema.org/description": [
@@ -36752,24 +36955,6 @@
       {
         "@language": "en",
         "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/e8359ae4b175c213",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Alisa Weilerstein"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "cello"
       }
     ]
   },
@@ -37151,7 +37336,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Richard Strauss: Symphonic Imagination - 2"
+        "@value": "Richard Strauss: Symphonic Imagination – 2"
       }
     ],
     "http://schema.org/description": [
@@ -37185,191 +37370,6 @@
     "http://schema.org/url": [
       {
         "@id": "https://my.osm.ca/overview/4011"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "en-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "en-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "Richard Strauss: Symphonic Imagination | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "Between brilliance and fantasy, this program immerses us in the heart of Richard Strauss’s heroic world. Don Juan unfolds with passionate sweep and virtuosic"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "en-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-09-15T16:33:30-04:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "en-ca",
-        "@value": "richard strauss: symphonic imagination"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Richard Strauss: Symphonic Imagination"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/#event-61354",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-05-19T19:30:00-04:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-05-19T21:00:00-04:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/02/imaginaire-richard-strauss-rafael-1080x1080-osm-2026-2027-pastille.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/0495c3248015d86a"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
-      },
-      {
-        "@id": "https://osm.ca/genid/e8359ae4b175c213"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/richard-strauss-symphonic-imagination/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Richard Strauss: Symphonic Imagination"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Between brilliance and fantasy, this program immerses us in the heart of Richard Strauss’s heroic world. Don Juan unfolds with passionate sweep and virtuosic brilliance, soon joined by the mischievous antics of Till Eulenspiegel, where Strauss paints the escapades of his infamous trickster with h…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/0495c3248015d86a",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://my.osm.ca/overview/4007"
       }
     ],
     "http://schema.org/priceCurrency": [
@@ -38637,7 +38637,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Labadie Conducts Mendelssohn’s “Italian” Symphony - Express"
+        "@value": "Labadie Conducts Mendelssohn’s “Italian” Symphony – Express"
       }
     ],
     "http://schema.org/description": [
@@ -38840,7 +38840,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Labadie Conducts Mendelssohn’s “Italian” Symphony - Matinee"
+        "@value": "Labadie Conducts Mendelssohn’s “Italian” Symphony – Matinee"
       }
     ],
     "http://schema.org/description": [
@@ -39210,7 +39210,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Dvořák's New World Symphony"
+        "@value": "Dvořák’s New World Symphony"
       }
     ],
     "http://schema.org/description": [
@@ -39350,7 +39350,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Dvořák's New World Symphony"
+        "@value": "Dvořák’s New World Symphony"
       }
     ],
     "http://schema.org/description": [
