@@ -1,1656 +1,5 @@
 [
   {
-    "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "SPOTLIGHT: Nutcracker"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/#performance-75401ADCDRBNBQGSJVNCHHSSHRVJDCHLM",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/40564c89babf8560"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-02T19:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/44201bc68a4f980b"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/35a92c3205f7d2c8"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "SPOTLIGHT: Nutcracker"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "The Royal Winnipeg Ballet's Nutcracker returns this season! Filled with nostalgia and charm, this popular holiday production follows the story of Clara, who discovers her enchanted nutcracker comes to life at midnight, leading to a magical journey"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://kg.artsdata.ca/resource/K2-5487",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "https://www.wikidata.org/entity/Q112957869"
-      },
-      {
-        "@id": "https://en.wikipedia.org/wiki/Port_Theatre"
-      }
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://www.porttheatre.com/genid/7f08e2acc0262284"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://kg.artsdata.ca/resource/K14-116",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/"
-      }
-    ],
-    "http://schema.org/logo": [
-      {
-        "@id": "https://www.porttheatre.com/genid/19493c49c9026af9"
-      }
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "https://www.wikidata.org/entity/Q113488561"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/40564c89babf8560",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/3426/a3651411-31f8-452e-a1b7-aefc5aa583a0.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/44201bc68a4f980b",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75401"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "85.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/35a92c3205f7d2c8",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75401"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Student — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "55.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/7f08e2acc0262284",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@language": "en",
-        "@value": "125 Front Street"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@language": "en",
-        "@value": "Nanaimo"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@language": "en",
-        "@value": "British Columbia"
-      }
-    ],
-    "http://schema.org/postalCode": [
-      {
-        "@language": "en",
-        "@value": "V9R 6Z4"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@language": "en",
-        "@value": "CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/19493c49c9026af9",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/templates/assets/images/port_theatre_2025_logo_blue.png"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "600"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "392"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/#ticket-seller",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/#performance-75402ABTGJRTLKPSPVGDQDQPBVQGPHQQD",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/40564c89babf8560"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-03T19:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/58c3483854919b4c"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/cabcadae207a6bec"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "SPOTLIGHT: Nutcracker"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "The Royal Winnipeg Ballet's Nutcracker returns this season! Filled with nostalgia and charm, this popular holiday production follows the story of Clara, who discovers her enchanted nutcracker comes to life at midnight, leading to a magical journey"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/58c3483854919b4c",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75402"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "85.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/cabcadae207a6bec",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75402"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Student — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "55.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/#performance-75403ARPNTPCNTSTMKJDSQBMJBQRNSNNH",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/40564c89babf8560"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-04T19:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/524b996632785849"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/cb79ee60f8a29f52"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "SPOTLIGHT: Nutcracker"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "The Royal Winnipeg Ballet's Nutcracker returns this season! Filled with nostalgia and charm, this popular holiday production follows the story of Clara, who discovers her enchanted nutcracker comes to life at midnight, leading to a magical journey"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/524b996632785849",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75403"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "85.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/cb79ee60f8a29f52",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75403"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Student — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "55.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/#performance-75404ACHHGLRRKQMRVVJKCGBBKGDTJBQQ",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/40564c89babf8560"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-05T19:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/300f230ef5e81f4b"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/2b63d201d943f180"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "SPOTLIGHT: Nutcracker"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "The Royal Winnipeg Ballet's Nutcracker returns this season! Filled with nostalgia and charm, this popular holiday production follows the story of Clara, who discovers her enchanted nutcracker comes to life at midnight, leading to a magical journey"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/300f230ef5e81f4b",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75404"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "85.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/2b63d201d943f180",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75404"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Student — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "55.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/#performance-75601AGKNVPHKDKPTDVLGKTTPLGVRNSSP",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/40564c89babf8560"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-05T13:30:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/49bcda7f83b5810c"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/7038d7da5b81b6b3"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-nutcracker-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "SPOTLIGHT: Nutcracker"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "The Royal Winnipeg Ballet's Nutcracker returns this season! Filled with nostalgia and charm, this popular holiday production follows the story of Clara, who discovers her enchanted nutcracker comes to life at midnight, leading to a magical journey"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/49bcda7f83b5810c",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75601"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "85.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/7038d7da5b81b6b3",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=75601"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Student — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "55.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-knox-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "The Light of Hope Returning - Knox"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/the-light-of-hope-returning-knox-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-knox-2026/#performance-101201AKQDJBPLLQCKLJCTLCMQDHDTGBQ",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-knox-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-knox-2026/port2385"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/ae053c0be70072a8"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-05T19:30:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/54603e1ae25cf793"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/ab673074d5378b28"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/f6d81596a3fe3ba7"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-knox-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Light of Hope Returning - Knox"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "The Light of Hope Returning: A Folk Oratorio for Winter Solstice is a concert-length work combining familiar folk and traditional carols, such as Lo, How a Rose in a gospel rendition and a bluegrass treatment of Angels We Have on High, with new"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/the-light-of-hope-returning-knox-2026/port2385",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://www.porttheatre.com/genid/1be5967c52f7aeca"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Knox United Church"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/ae053c0be70072a8",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/4273/c852b135-fbc9-4b3f-a62e-b3d428f2ca6c.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/54603e1ae25cf793",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=101201"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Adult — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "30.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/ab673074d5378b28",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=101201"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Child Under 12 — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "0.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/f6d81596a3fe3ba7",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=101201"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "*Youth Under 25 — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "15.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/1be5967c52f7aeca",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@language": "en",
-        "@value": "345 Pym Street"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@language": "en",
-        "@value": "Parksville"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@language": "en",
-        "@value": "BC"
-      }
-    ],
-    "http://schema.org/postalCode": [
-      {
-        "@language": "en",
-        "@value": "V9P 1C8"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@language": "en",
-        "@value": "CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Home for the Holidays"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/home-for-the-holidays-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/#performance-94601ASVLLJKGKRQSCCDGRBPVBDVNDCCJ",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/port2631"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/f1cb4c9cd566120a"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-05T20:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/a56462ac684dfef4"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/34d5fd0edda77646"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Home for the Holidays"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Under the creative direction of A.J.E. Global Productions, in association with Ocean Entertainment Worldwide, comes a stunning new exclusive and limited engagement world premiere holiday concert celebrating the iconic ELLA FITZGERALD. Step out of"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/port2631",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://www.porttheatre.com/genid/39084fa106519ebb"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Malaspina Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/f1cb4c9cd566120a",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/4095/225fb6a7-4a06-4b42-b3c7-f44ea8f7c1c6.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/a56462ac684dfef4",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=94601"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-09-02T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Senior — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "61.50"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/34d5fd0edda77646",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=94601"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-09-02T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Adult — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "66.75"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/39084fa106519ebb",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@language": "en",
-        "@value": "900 Fifth Street"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@language": "en",
-        "@value": "Nanaimo"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@language": "en",
-        "@value": "BC"
-      }
-    ],
-    "http://schema.org/postalCode": [
-      {
-        "@language": "en",
-        "@value": "V9R 5S5"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@language": "en",
-        "@value": "CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/#performance-94602ABNLTGQKGDKCMBQNJMKMMJLDTJGT",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/port2631"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/f1cb4c9cd566120a"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-06T20:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/9933f241053dcf71"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/58547f27a6668a93"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/home-for-the-holidays-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Home for the Holidays"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Under the creative direction of A.J.E. Global Productions, in association with Ocean Entertainment Worldwide, comes a stunning new exclusive and limited engagement world premiere holiday concert celebrating the iconic ELLA FITZGERALD. Step out of"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/9933f241053dcf71",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=94602"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-09-02T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Senior — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "61.50"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/58547f27a6668a93",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=94602"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-09-02T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Adult — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "66.75"
-      }
-    ]
-  },
-  {
     "@id": "https://www.porttheatre.com/events/the-grinch-2026/",
     "http://ogp.me/ns#title": [
       {
@@ -1754,6 +103,58 @@
     ]
   },
   {
+    "@id": "https://kg.artsdata.ca/resource/K2-5487",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://www.wikidata.org/entity/Q112957869"
+      },
+      {
+        "@id": "https://en.wikipedia.org/wiki/Port_Theatre"
+      }
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://www.porttheatre.com/genid/7f08e2acc0262284"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://kg.artsdata.ca/resource/K14-116",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/"
+      }
+    ],
+    "http://schema.org/logo": [
+      {
+        "@id": "https://www.porttheatre.com/genid/19493c49c9026af9"
+      }
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://www.wikidata.org/entity/Q113488561"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Port Theatre"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/genid/acbe1d5a3c1f9434",
     "@type": [
       "http://schema.org/ImageObject"
@@ -1813,6 +214,82 @@
       {
         "@language": "en",
         "@value": "38.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/7f08e2acc0262284",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@language": "en",
+        "@value": "125 Front Street"
+      }
+    ],
+    "http://schema.org/addressLocality": [
+      {
+        "@language": "en",
+        "@value": "Nanaimo"
+      }
+    ],
+    "http://schema.org/addressRegion": [
+      {
+        "@language": "en",
+        "@value": "British Columbia"
+      }
+    ],
+    "http://schema.org/postalCode": [
+      {
+        "@language": "en",
+        "@value": "V9R 6Z4"
+      }
+    ],
+    "http://schema.org/addressCountry": [
+      {
+        "@language": "en",
+        "@value": "CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/19493c49c9026af9",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/templates/assets/images/port_theatre_2025_logo_blue.png"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "600"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "392"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/#ticket-seller",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
       }
     ]
   },
@@ -4686,6 +3163,454 @@
     ]
   },
   {
+    "@id": "https://www.porttheatre.com/events/anastasia-2027/",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Anastasia"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en",
+        "@value": "https://www.porttheatre.com/events/anastasia-2027/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/anastasia-2027/#performance-104001ANLGQGDJQDKNBTPRVMHMPNMLBQP",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/anastasia-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/bd8508fa9a5fc277"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-13T19:00:00-08:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/5008ed8a4fa0247e"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/f54f5f317633029f"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/7229a36c2b3a4f6a"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/anastasia-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Anastasia"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Presented by NDSS Performing Arts at the Port Theatre A sweeping musical adventure filled with romance, mystery, and the enduring power of hope, Anastasia follows a young woman on an extraordinary journey to discover her past and find where she"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/bd8508fa9a5fc277",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/assets/files/4365/5c8fbf64-8bfb-4293-9be2-d1b32e80989f.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1056"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "479"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/5008ed8a4fa0247e",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104001"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-04T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Senior — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "30.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/f54f5f317633029f",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104001"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-04T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Adult — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "35.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/7229a36c2b3a4f6a",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104001"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-04T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Student Under 19 — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "20.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/anastasia-2027/#performance-104002AJJKKGNBKCKKRSSTLSLHNBSCSJC",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/anastasia-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/bd8508fa9a5fc277"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-14T19:00:00-08:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/88f3c6e47650cb36"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/8386f2566af65a33"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/601495ec6093f505"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/anastasia-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Anastasia"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Presented by NDSS Performing Arts at the Port Theatre A sweeping musical adventure filled with romance, mystery, and the enduring power of hope, Anastasia follows a young woman on an extraordinary journey to discover her past and find where she"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/88f3c6e47650cb36",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104002"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-04T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Senior — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "30.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/8386f2566af65a33",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104002"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-04T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Adult — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "35.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/601495ec6093f505",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104002"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-04T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Student Under 19 — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "20.00"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/events/winter-glow-2027/",
     "http://ogp.me/ns#title": [
       {
@@ -5196,7 +4121,7 @@
     ],
     "http://schema.org/image": [
       {
-        "@id": "https://www.porttheatre.com/genid/c218fa900843152b"
+        "@id": "https://www.porttheatre.com/genid/3f2ecc27587922be"
       }
     ],
     "http://schema.org/startDate": [
@@ -5248,13 +4173,13 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/genid/c218fa900843152b",
+    "@id": "https://www.porttheatre.com/genid/3f2ecc27587922be",
     "@type": [
       "http://schema.org/ImageObject"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.porttheatre.com/site/assets/files/4231/bf29b08a-5573-4269-a5d6-5acbe2452cb1-1.jpg"
+        "@id": "https://www.porttheatre.com/site/assets/files/4231/bf29b08a-5573-4269-a5d6-5acbe2452cb1-2.jpg"
       }
     ],
     "http://schema.org/width": [
@@ -6043,6 +4968,11 @@
         "@value": "2027-01-26T19:00:00-08:00"
       }
     ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/74862ef822f3eb4d"
+      }
+    ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
         "@id": "https://www.porttheatre.com/events/banff-centre-mountain-film-festival-2027/"
@@ -6101,6 +5031,46 @@
     ]
   },
   {
+    "@id": "https://www.porttheatre.com/genid/74862ef822f3eb4d",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=103601"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "All Seats — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "25.00"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/events/banff-centre-mountain-film-festival-2027/#performance-103602AGPDCVKMVKPHMMCGCGJNVDNJQHN",
     "@type": [
       "http://schema.org/Event"
@@ -6129,6 +5099,11 @@
       {
         "@type": "http://schema.org/Date",
         "@value": "2027-01-27T19:00:00-08:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/09ef25e83c505144"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
@@ -6162,6 +5137,46 @@
     "http://schema.org/eventAttendanceMode": [
       {
         "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/09ef25e83c505144",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=103602"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "All Seats — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "25.00"
       }
     ]
   },
@@ -6371,6 +5386,258 @@
       {
         "@language": "en",
         "@value": "35.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/lunar-new-year-an-evening-of-dance-culture-2027/",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Lunar New Year: An Evening of Dance & Culture"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en",
+        "@value": "https://www.porttheatre.com/events/lunar-new-year-an-evening-of-dance-culture-2027/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/lunar-new-year-an-evening-of-dance-culture-2027/#performance-103801ACNLKLJBLCPVMJLSJCPJNCVVQHH",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/lunar-new-year-an-evening-of-dance-culture-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/50affc853937be18"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-30T18:30:00-08:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/bd8aed1253c2e050"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/b71fba5fb78ef98c"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/15e2093f1d154011"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/lunar-new-year-an-evening-of-dance-culture-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Lunar New Year: An Evening of Dance & Culture"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Lunar New Year is a time of renewal, family reunions, cherished customs, and new beginnings. Across generations and communities, it is marked by music, food, festive gatherings, and traditions that welcome the promise of a new year. The Nanaimo"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/50affc853937be18",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/assets/files/4360/cfb148be-47a9-4751-a050-78f4af95c32f.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1056"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "479"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/bd8aed1253c2e050",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=103801"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-02T10:59:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular Package — Tier 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "41.75"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/b71fba5fb78ef98c",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=103801"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-02T10:59:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular Package — Tier 2"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "31.75"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/15e2093f1d154011",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=103801"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-02T10:59:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular Package — Tier 3"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "21.75"
       }
     ]
   },
@@ -12288,6 +11555,172 @@
     "http://schema.org/availability": [
       {
         "@id": "http://schema.org/SoldOut"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/hotel-california-2027/",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Hotel California"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en",
+        "@value": "https://www.porttheatre.com/events/hotel-california-2027/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/hotel-california-2027/#performance-103401ARHBPTVKLPJHTPMHBHTKJHTPTGP",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/hotel-california-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/9642530356987bfd"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-04-20T19:30:00-07:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/f642c90cd32656ab"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/hotel-california-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Hotel California"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Hotel California, the original Eagles tribute, is a masterful celebration of The Eagles music. One of the most game changing song catalogs in the history of rock n` roll is performed to perfection before your eyes and ears. Regarded as one of the"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/9642530356987bfd",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/assets/files/4355/c3bb232c-c7cc-475b-9af3-e97753c15422.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1056"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "479"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/f642c90cd32656ab",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=103401"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-04T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "65.00"
       }
     ]
   },
