@@ -14,7 +14,7 @@ jobs:
         with:
           mode: "fetch-push"
           artifact: "osm-ca"
-          publisher: "https://github.com/morganpann#this"
+          publisher: "${{ vars.CAPACOA_BOT }}"
           page-url: "https://osm.ca/concert-sitemap1.xml,https://osm.ca/concert-sitemap2.xml"
           entity-identifier: "loc"
           token: ${{ secrets.GITHUB_TOKEN }}
