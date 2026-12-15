@@ -1,0 +1,536 @@
+[
+  {
+    "@id": "https://westcoastsymphony.ca/concerts/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "en-us",
+        "@value": "en_US"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en-us",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en-us",
+        "@value": "Concerts | WCSO"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en-us",
+        "@value": "https://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en-us",
+        "@value": "WCSO"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-us",
+        "@value": "https://www.facebook.com/westcoastsymphony"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en-us",
+        "@value": "https://westcoastsymphony.ca/wp-content/uploads/2019/01/facebook_og.jpg"
+      }
+    ],
+    "http://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "en-us",
+        "@value": "https://westcoastsymphony.ca/wp-content/uploads/2019/01/facebook_og.jpg"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "en-us",
+        "@value": "1920"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "en-us",
+        "@value": "1005"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://westcoastsymphony.ca/wp-json/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://westcoastsymphony.ca/concerts/"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/#organization",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://westcoastsymphony.ca/"
+      }
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://www.facebook.com/westcoastsymphony"
+      },
+      {
+        "@id": "https://www.instagram.com/westcoastsymphony/"
+      },
+      {
+        "@id": "https://twitter.com/VancouverWCSO"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "West Coast Symphony Orchestra"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/e0d0007f71ac37f8",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://westcoastsymphony.ca/genid/e4412b7844d9e91d"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Christ Church Cathedral"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/e4412b7844d9e91d",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@language": "en",
+        "@value": "690 Burrard Street, Vancouver"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/e534b4634b9d40fa",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://westcoastsymphony.ca/genid/4df70bcf4c9d8d68"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Fei & Milton Wong Experimental Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/4df70bcf4c9d8d68",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@language": "en",
+        "@value": "149 West Hastings Street, Vancouver"
+      }
+    ]
+  },
+  {
+    "@id": "http://westcoastsymphony.ca/concerts/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "en-us",
+        "@value": "en_US"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en-us",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en-us",
+        "@value": "Concerts | WCSO"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en-us",
+        "@value": "http://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en-us",
+        "@value": "WCSO"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-us",
+        "@value": "https://www.facebook.com/westcoastsymphony"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en-us",
+        "@value": "http://westcoastsymphony.ca/wp-content/uploads/2019/01/facebook_og.jpg"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "en-us",
+        "@value": "1920"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "en-us",
+        "@value": "1005"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "http://westcoastsymphony.ca/wp-json/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "http://westcoastsymphony.ca/concerts/"
+      }
+    ]
+  },
+  {
+    "@id": "http://westcoastsymphony.ca/#organization",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "http://westcoastsymphony.ca/"
+      }
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://www.facebook.com/westcoastsymphony"
+      },
+      {
+        "@id": "https://www.instagram.com/westcoastsymphony/"
+      },
+      {
+        "@id": "https://twitter.com/VancouverWCSO"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "http://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "West Coast Symphony Orchestra"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/ac87be44431f0b53",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "http://westcoastsymphony.ca/events/dazzle-dance-and-drama-glinka-paganini-bizet/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://westcoastsymphony.ca/genid/e0d0007f71ac37f8"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "http://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@language": "en",
+        "@value": "2026-10-3"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@language": "en",
+        "@value": "2026-10-3"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Dazzle, Dance and Drama- Glinka, Paganini & Bizet!"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "\n\t\t\t\t\t\t\t\t\tFrom Glinka’s dazzling overture to Paganini’s virtuosity and Bizet’s vibrant dances, our 2026/27 season opens with brilliance and flair!\nProgram:\nGlinka: Ruslan and Lyudmila Overture\nPaganini: Violin Concerto No. 1 in D major, Op. 6*\nBizet: L’Arlésienne Suites Nos. 1 & 2\nNicholas Urquhart, Conductor\n*Domagoj Ivanovic, Violin Soloist\nAdmission to our concerts is by donation.\nBook your tickets at our Eventbrite page HERE\n"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/86c5a806e4f68bc4",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "http://westcoastsymphony.ca/events/all-brahms/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-11-21"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-11-21"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://westcoastsymphony.ca/genid/e0d0007f71ac37f8"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "http://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "All Brahms"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "\n\t\t\t\t\t\t\t\t\tBrahms in full force: Ian Parker takes on Piano Concerto No. 1, followed by the bold and unforgettable Symphony No. 3.\nProgram:\nBrahms: Piano Concerto No. 1 in D minor, Op. 15*\nBrahms: Symphony No. 3 in F major, Op. 90\nBujar Llapaj, Conductor\n*Ian Parker, Piano Soloist\nAdmission to our concerts is by donation.\nBook your tickets at our Eventbrite page HERE\n"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/38ad69376afdde75",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "http://westcoastsymphony.ca/events/christmas-magic-hansel-gretel-sorcerers-apprentice-more/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-12-18"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-12-18"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://westcoastsymphony.ca/genid/e0d0007f71ac37f8"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "http://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Christmas Magic- Hansel & Gretel, Sorcerer's Apprentice & More"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "\n\t\t\t\t\t\t\t\t\tA festive evening of orchestral favourites and Christmas classics, featuring soprano Lucia Delgado in Menotti’s charming “Hello, Hello!”\nProgram:\nHumperdinck: Hansel and Gretel Prelude\nDukas: The Sorcerer’s Apprentice\nNickel: Peace on Earth\nMenotti: “Hello, Hello!” from The Telephone — Lucia Delgado, soprano\nNickel: Christmas Dreams\nVaughan Williams: The Wasps Overture\nAdam: O Holy Night\nGruber: Silent Night\nBryan Deans, associate conductor\nAdmission to our concerts is by donation.\nBook your tickets at our Eventbrite page HERE\n"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/76db6fd1d56fb226",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "http://westcoastsymphony.ca/events/an-evening-of-elgar/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://westcoastsymphony.ca/genid/e0d0007f71ac37f8"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "http://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@language": "en",
+        "@value": "2027-2-27"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@language": "en",
+        "@value": "2027-2-27"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "An Evening of Elgar"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "\n\t\t\t\t\t\t\t\t\tAn evening of Elgar, featuring cellist Yu Yu Liu in the deeply moving Cello Concerto and the beloved Enigma Variations.\nProgram:\nElgar: Pomp and Circumstance March No. 1\nElgar: Cello Concerto in E minor, Op. 85*\nElgar: Enigma Variations, Op. 36\nBujar Llapaj, conductor\n*Yu Yu Liu, cello soloist\nAdmission to our concerts is by donation.\nBook your tickets at our Eventbrite page HERE\n"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/d54cada999b4a34b",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "http://westcoastsymphony.ca/events/mass-for-peace-hope-unity/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://westcoastsymphony.ca/genid/e534b4634b9d40fa"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "http://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@language": "en",
+        "@value": "2027-4-17"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@language": "en",
+        "@value": "2027-4-17"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Mass for Peace - Hope & Unity"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "\n\t\t\t\t\t\t\t\t\tProgram:\nBeethoven: Symphony No. 7\nJenkins: The Armed Man: A Mass for Peace\nBujar Llapaj, conductor\nAdmission to our concerts is by donation.\nBook your tickets at our Eventbrite page HERE\n"
+      }
+    ]
+  },
+  {
+    "@id": "https://westcoastsymphony.ca/genid/af240c08784e171d",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "http://westcoastsymphony.ca/events/richard-strauss-songs-a-heros-life/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://westcoastsymphony.ca/genid/e0d0007f71ac37f8"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "http://westcoastsymphony.ca/concerts/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@language": "en",
+        "@value": "2027-6-11"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@language": "en",
+        "@value": "2027-6-11"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Richard Strauss - Songs & A Hero's Life"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "\n\t\t\t\t\t\t\t\t\tCelebrates the 100th anniversary of the birth of Çesk Zadeja’s with Skanderbeg, Strauss’ Four Last Songs, and the heroic Ein Heldenleben.\nProgram:\nÇesk Zadeja: Cavalry from Scanderbeg\nRichard Strauss: Four Last Songs*\nRichard Strauss: Ein Heldenleben, Op. 40\nBujar Llapaj, conductor\n*Melanie Krueger, soprano soloist\nAdmission to our concerts is by donation.\nBook your tickets at our Eventbrite page HERE\n"
+      }
+    ]
+  }
+]
