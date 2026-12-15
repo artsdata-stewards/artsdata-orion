@@ -14,7 +14,6 @@ jobs:
         with:
           mode: "fetch-push"
           artifact: "victoriasymphony-ca"
-          page-url: "https://victoriasymphony.ca/tribe_events-sitemap.xml"
           publisher: "${{ vars.CAPACOA_BOT }}"
           token: ${{ secrets.GITHUB_TOKEN }}
           cloudflare-private-key: ${{ secrets.CLOUDFLARE_PRIVATE_KEY }}
