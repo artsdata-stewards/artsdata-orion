@@ -1,0 +1,20 @@
+name: Fetch westcoastsymphony-ca Events
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '48 10 * * 0' # Runs every Sunday at 10:35 UTC
+
+jobs:
+  artsdata-fetch-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Action setup
+        uses: culturecreates/artsdata-pipeline-action@v4
+        with:
+          mode: "fetch-push"
+          artifact: "westcoastsymphony-ca"
+          publisher: "${{ vars.CAPACOA_BOT }}"
+          page-url: "https://westcoastsymphony.ca/concerts/"
+          token: ${{ secrets.GITHUB_TOKEN }}
+          cloudflare-private-key: ${{ secrets.CLOUDFLARE_PRIVATE_KEY }}
