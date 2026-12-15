@@ -1,5 +1,779 @@
 [
   {
+    "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "fr-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "Renée Fleming : la voix de la nature | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Quand Renée Fleming prête sa voix à la Terre, la musique devient conscience. Avec Voice of Nature: The Anthropocene, la célèbre soprano unit art et écologie"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-14T09:51:38-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-fr-pastille-vf.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-fr-pastille-vf.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "fr-ca",
+        "@value": "renée fleming : la voix de la nature"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Renée Fleming : la voix de la nature"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/#event-61481",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-12T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-12T21:45:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-fr-pastille-vf.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/c3b5777a5e84d4df"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/1a4c52fec523295f"
+      },
+      {
+        "@id": "https://osm.ca/genid/3ca3aaf1781b4904"
+      },
+      {
+        "@id": "https://osm.ca/genid/e6efaee20f93f58f"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Renée Fleming : la voix de la nature"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Quand Renée Fleming prête sa voix à la Terre, la musique devient conscience. Avec Voice of Nature: The Anthropocene, la célèbre soprano unit art et écologie dans un projet visuel et sonore en collaboration avec National Geographic, invitant à contempler la beauté fragile de notre planète à traver…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/3d8f77250eff4cf6",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://osm.ca/genid/df6dfcdae328c9a0"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Maison symphonique de Montréal"
+      },
+      {
+        "@language": "en",
+        "@value": "Maison symphonique de Montréal"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/c3b5777a5e84d4df",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://mon.osm.ca/overview/3950"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/df4bc855b769fa0f",
+    "@type": [
+      "http://schema.org/MusicGroup"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Orchestre symphonique de Montréal"
+      },
+      {
+        "@language": "en",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/1a4c52fec523295f",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Rafael Payare"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "chef"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/3ca3aaf1781b4904",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Renée Fleming"
+      },
+      {
+        "@language": "en",
+        "@value": "Renée Fleming"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "fr",
+        "@value": "soprano"
+      },
+      {
+        "@language": "en",
+        "@value": "soprano"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/e6efaee20f93f58f",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Avec la participation d'étudiant.es. en interprétation d'institutions d'enseignement supérieur"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/29a3f356bb563f74",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Orchestre symphonique de Montréal"
+      },
+      {
+        "@language": "en",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/df6dfcdae328c9a0",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@language": "fr",
+        "@value": "1600, rue Saint-Urbain"
+      },
+      {
+        "@language": "en",
+        "@value": "1600, rue Saint-Urbain"
+      }
+    ],
+    "http://schema.org/addressLocality": [
+      {
+        "@language": "fr",
+        "@value": "Montréal"
+      },
+      {
+        "@language": "en",
+        "@value": "Montréal"
+      }
+    ],
+    "http://schema.org/addressRegion": [
+      {
+        "@language": "fr",
+        "@value": "QC"
+      },
+      {
+        "@language": "en",
+        "@value": "QC"
+      }
+    ],
+    "http://schema.org/postalCode": [
+      {
+        "@language": "fr",
+        "@value": "H2X 0S1"
+      },
+      {
+        "@language": "en",
+        "@value": "H2X 0S1"
+      }
+    ],
+    "http://schema.org/addressCountry": [
+      {
+        "@language": "fr",
+        "@value": "CA"
+      },
+      {
+        "@language": "en",
+        "@value": "CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/#event-61504",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-13T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-13T21:45:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-fr-pastille-vf.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/c3b5777a5e84d4df"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/1a4c52fec523295f"
+      },
+      {
+        "@id": "https://osm.ca/genid/3ca3aaf1781b4904"
+      },
+      {
+        "@id": "https://osm.ca/genid/e6efaee20f93f58f"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Renée Fleming : la voix de la nature"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "fr",
+        "@value": "Quand Renée Fleming prête sa voix à la Terre, la musique devient conscience. Avec Voice of Nature: The Anthropocene, la célèbre soprano unit art et écologie dans un projet visuel et sonore en collaboration avec National Geographic, invitant à contempler la beauté fragile de notre planète à traver…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/fr/",
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Accueil"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/",
+    "https://ogp.me/ns#locale": [
+      {
+        "@language": "en-ca",
+        "@value": "en_CA"
+      }
+    ],
+    "https://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "https://ogp.me/ns#locale:alternate": [
+      {
+        "@language": "en-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "https://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "Renée Fleming: Voice of Nature | OSM"
+      }
+    ],
+    "https://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "When Renée Fleming lends her voice to the Earth, music becomes conscience. With Voice of Nature: The Anthropocene, the celebrated soprano unites art and"
+      }
+    ],
+    "https://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
+      }
+    ],
+    "https://ogp.me/ns#site_name": [
+      {
+        "@language": "en-ca",
+        "@value": "Orchestre symphonique de Montréal"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.facebook.com/OSMconcerts"
+      }
+    ],
+    "https://ogp.me/ns#updated_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-14T09:51:28-05:00"
+      }
+    ],
+    "https://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-en-pastille-vf.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:secure_url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-en-pastille-vf.jpg"
+      }
+    ],
+    "https://ogp.me/ns#image:alt": [
+      {
+        "@language": "en-ca",
+        "@value": "renée fleming: voice of nature"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Renée Fleming: Voice of Nature"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/#event-61394",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-12T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-12T21:45:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-en-pastille-vf.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/643743955bfb98c3"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
+      },
+      {
+        "@id": "https://osm.ca/genid/3ca3aaf1781b4904"
+      },
+      {
+        "@id": "https://osm.ca/genid/c27e55d464707a9c"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Renée Fleming: Voice of Nature"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "When Renée Fleming lends her voice to the Earth, music becomes conscience. With Voice of Nature: The Anthropocene, the celebrated soprano unites art and ecology in a visual and sonic project in collaboration with National Geographic, inviting us to contemplate the fragile beauty of our planet thr…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/643743955bfb98c3",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://my.osm.ca/overview/3950"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/60c1e8335ae1054c",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Rafael Payare"
+      }
+    ],
+    "http://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "conductor"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/genid/c27e55d464707a9c",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "With the participation of performance students from higher education institutions"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/#event-61435",
+    "@type": [
+      "http://schema.org/PerformingArtsEvent"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-13T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-13T21:45:00-05:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-en-pastille-vf.jpg"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://osm.ca/genid/643743955bfb98c3"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
+      },
+      {
+        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
+      },
+      {
+        "@id": "https://osm.ca/genid/3ca3aaf1781b4904"
+      },
+      {
+        "@id": "https://osm.ca/genid/c27e55d464707a9c"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://osm.ca/genid/29a3f356bb563f74"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Renée Fleming: Voice of Nature"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "When Renée Fleming lends her voice to the Earth, music becomes conscience. With Voice of Nature: The Anthropocene, the celebrated soprano unites art and ecology in a visual and sonic project in collaboration with National Geographic, inviting us to contemplate the fragile beauty of our planet thr…"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en-CA"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://osm.ca/en/",
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Home"
+      }
+    ]
+  },
+  {
     "@id": "https://osm.ca/fr/concert/la-magie-de-lhiver/",
     "https://ogp.me/ns#locale": [
       {
@@ -174,27 +948,6 @@
     ]
   },
   {
-    "@id": "https://osm.ca/genid/3d8f77250eff4cf6",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://osm.ca/genid/df6dfcdae328c9a0"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Maison symphonique de Montréal"
-      },
-      {
-        "@language": "en",
-        "@value": "Maison symphonique de Montréal"
-      }
-    ]
-  },
-  {
     "@id": "https://osm.ca/genid/7a4bb2bce2d04151",
     "@type": [
       "http://schema.org/Offer"
@@ -208,22 +961,6 @@
       {
         "@language": "fr",
         "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/df4bc855b769fa0f",
-    "@type": [
-      "http://schema.org/MusicGroup"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Orchestre symphonique de Montréal"
-      },
-      {
-        "@language": "en",
-        "@value": "Orchestre symphonique de Montréal"
       }
     ]
   },
@@ -332,92 +1069,6 @@
       {
         "@language": "fr",
         "@value": "scénographe"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/29a3f356bb563f74",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Orchestre symphonique de Montréal"
-      },
-      {
-        "@language": "en",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/df6dfcdae328c9a0",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@language": "fr",
-        "@value": "1600, rue Saint-Urbain"
-      },
-      {
-        "@language": "en",
-        "@value": "1600, rue Saint-Urbain"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@language": "fr",
-        "@value": "Montréal"
-      },
-      {
-        "@language": "en",
-        "@value": "Montréal"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@language": "fr",
-        "@value": "QC"
-      },
-      {
-        "@language": "en",
-        "@value": "QC"
-      }
-    ],
-    "http://schema.org/postalCode": [
-      {
-        "@language": "fr",
-        "@value": "H2X 0S1"
-      },
-      {
-        "@language": "en",
-        "@value": "H2X 0S1"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@language": "fr",
-        "@value": "CA"
-      },
-      {
-        "@language": "en",
-        "@value": "CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/",
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Accueil"
       }
     ]
   },
@@ -798,15 +1449,6 @@
       {
         "@language": "en",
         "@value": "scenographer"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/",
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Home"
       }
     ]
   },
@@ -2319,24 +2961,6 @@
     ]
   },
   {
-    "@id": "https://osm.ca/genid/60c1e8335ae1054c",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Rafael Payare"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "conductor"
-      }
-    ]
-  },
-  {
     "@id": "https://osm.ca/genid/e8359ae4b175c213",
     "@type": [
       "http://schema.org/Person"
@@ -2536,24 +3160,6 @@
       {
         "@language": "fr",
         "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/1a4c52fec523295f",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Rafael Payare"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "fr",
-        "@value": "chef"
       }
     ]
   },
@@ -6884,612 +7490,6 @@
       {
         "@language": "en",
         "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "en-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "en-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "Renée Fleming: Voice of Nature | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "When Renée Fleming lends her voice to the Earth, music becomes conscience. With Voice of Nature: The Anthropocene, the celebrated soprano unites art and"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "en-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-11-30T09:45:09-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-en-pastille-vf.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-en-pastille-vf.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "en-ca",
-        "@value": "renée fleming: voice of nature"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Renée Fleming: Voice of Nature"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/#event-61394",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-12T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-12T21:45:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-en-pastille-vf.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/643743955bfb98c3"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
-      },
-      {
-        "@id": "https://osm.ca/genid/3ca3aaf1781b4904"
-      },
-      {
-        "@id": "https://osm.ca/genid/c27e55d464707a9c"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Renée Fleming: Voice of Nature"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "When Renée Fleming lends her voice to the Earth, music becomes conscience. With Voice of Nature: The Anthropocene, the celebrated soprano unites art and ecology in a visual and sonic project in collaboration with National Geographic, inviting us to contemplate the fragile beauty of our planet thr…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/643743955bfb98c3",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://my.osm.ca/overview/3950"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/3ca3aaf1781b4904",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Renée Fleming"
-      },
-      {
-        "@language": "fr",
-        "@value": "Renée Fleming"
-      }
-    ],
-    "http://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "soprano"
-      },
-      {
-        "@language": "fr",
-        "@value": "soprano"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/c27e55d464707a9c",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "With the participation of performance students from higher education institutions"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/#event-61435",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-13T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-13T21:45:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-en-pastille-vf.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/643743955bfb98c3"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/60c1e8335ae1054c"
-      },
-      {
-        "@id": "https://osm.ca/genid/3ca3aaf1781b4904"
-      },
-      {
-        "@id": "https://osm.ca/genid/c27e55d464707a9c"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/en/concert/renee-fleming-voice-of-nature/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Renée Fleming: Voice of Nature"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "When Renée Fleming lends her voice to the Earth, music becomes conscience. With Voice of Nature: The Anthropocene, the celebrated soprano unites art and ecology in a visual and sonic project in collaboration with National Geographic, inviting us to contemplate the fragile beauty of our planet thr…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/",
-    "https://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "https://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "https://ogp.me/ns#locale:alternate": [
-      {
-        "@language": "fr-ca",
-        "@value": "en_CA"
-      }
-    ],
-    "https://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "Renée Fleming : la voix de la nature | OSM"
-      }
-    ],
-    "https://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Quand Renée Fleming prête sa voix à la Terre, la musique devient conscience. Avec Voice of Nature: The Anthropocene, la célèbre soprano unit art et écologie"
-      }
-    ],
-    "https://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
-      }
-    ],
-    "https://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Orchestre symphonique de Montréal"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/OSMconcerts"
-      }
-    ],
-    "https://ogp.me/ns#updated_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-11-30T09:44:58-05:00"
-      }
-    ],
-    "https://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-fr-pastille-vf.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:secure_url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-fr-pastille-vf.jpg"
-      }
-    ],
-    "https://ogp.me/ns#image:alt": [
-      {
-        "@language": "fr-ca",
-        "@value": "renée fleming : la voix de la nature"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Renée Fleming : la voix de la nature"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/#event-61481",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-12T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-12T21:45:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-fr-pastille-vf.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/c3b5777a5e84d4df"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/1a4c52fec523295f"
-      },
-      {
-        "@id": "https://osm.ca/genid/3ca3aaf1781b4904"
-      },
-      {
-        "@id": "https://osm.ca/genid/e6efaee20f93f58f"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Renée Fleming : la voix de la nature"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Quand Renée Fleming prête sa voix à la Terre, la musique devient conscience. Avec Voice of Nature: The Anthropocene, la célèbre soprano unit art et écologie dans un projet visuel et sonore en collaboration avec National Geographic, invitant à contempler la beauté fragile de notre planète à traver…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/c3b5777a5e84d4df",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://mon.osm.ca/overview/3950"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/genid/e6efaee20f93f58f",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Avec la participation d'étudiant.es. en interprétation d'institutions d'enseignement supérieur"
-      }
-    ]
-  },
-  {
-    "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/#event-61504",
-    "@type": [
-      "http://schema.org/PerformingArtsEvent"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-13T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-13T21:45:00-05:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://osm.ca/genid/3d8f77250eff4cf6"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://osm.ca/wp-content/uploads/2026/06/renee-fleming-1080x1080-osm-2026-2027-fr-pastille-vf.jpg"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://osm.ca/genid/c3b5777a5e84d4df"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@id": "https://osm.ca/genid/df4bc855b769fa0f"
-      },
-      {
-        "@id": "https://osm.ca/genid/1a4c52fec523295f"
-      },
-      {
-        "@id": "https://osm.ca/genid/3ca3aaf1781b4904"
-      },
-      {
-        "@id": "https://osm.ca/genid/e6efaee20f93f58f"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://osm.ca/genid/29a3f356bb563f74"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://osm.ca/fr/concert/renee-fleming-la-voix-de-la-nature/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Renée Fleming : la voix de la nature"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "fr",
-        "@value": "Quand Renée Fleming prête sa voix à la Terre, la musique devient conscience. Avec Voice of Nature: The Anthropocene, la célèbre soprano unit art et écologie dans un projet visuel et sonore en collaboration avec National Geographic, invitant à contempler la beauté fragile de notre planète à traver…"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
       }
     ],
     "http://schema.org/eventStatus": [
