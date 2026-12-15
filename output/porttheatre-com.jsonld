@@ -1,1178 +1,5 @@
 [
   {
-    "@id": "https://www.porttheatre.com/events/the-grinch-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "The Grinch"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/the-grinch-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/the-grinch-2026/#performance-101801AVSHLGMPQTDNPMVCVCDQQRKRTVP",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/the-grinch-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/acbe1d5a3c1f9434"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-09T18:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/0fb63cf4cb5301ce"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/the-grinch-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Grinch"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Tempo Dance Academy Presents a Holiday Classic - The Grinch! Get ready to experience the magic of the holidays with Tempo Dance Academy’s creative holiday performance inspired by a beloved Christmas classic! Featuring familiar and unforgettable"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://kg.artsdata.ca/resource/K2-5487",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "https://www.wikidata.org/entity/Q112957869"
-      },
-      {
-        "@id": "https://en.wikipedia.org/wiki/Port_Theatre"
-      }
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://www.porttheatre.com/genid/7f08e2acc0262284"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://kg.artsdata.ca/resource/K14-116",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/"
-      }
-    ],
-    "http://schema.org/logo": [
-      {
-        "@id": "https://www.porttheatre.com/genid/19493c49c9026af9"
-      }
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "https://www.wikidata.org/entity/Q113488561"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/acbe1d5a3c1f9434",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/4304/7dd393be-2348-4ef2-8c99-f070757e4dec.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/0fb63cf4cb5301ce",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=101801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-11-09T11:00:00-08:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "38.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/7f08e2acc0262284",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@language": "en",
-        "@value": "125 Front Street"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@language": "en",
-        "@value": "Nanaimo"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@language": "en",
-        "@value": "British Columbia"
-      }
-    ],
-    "http://schema.org/postalCode": [
-      {
-        "@language": "en",
-        "@value": "V9R 6Z4"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@language": "en",
-        "@value": "CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/19493c49c9026af9",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/templates/assets/images/port_theatre_2025_logo_blue.png"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "600"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "392"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/#ticket-seller",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/holly-jolly-christmas-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Holly Jolly Christmas"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/holly-jolly-christmas-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/holly-jolly-christmas-2026/#performance-95801ALCSKCQJQBVRNRGSNHJHPLGBTSCG",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/holly-jolly-christmas-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/2b7d57e13d4bf97e"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-10T19:00:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/1641d117b1d1fd98"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/5a9219b82d2563ef"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/9d7572d96f7610fc"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/holly-jolly-christmas-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Holly Jolly Christmas"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Acclaimed performer and musician Zachary Stevenson returns to Nanaimo this holiday season to headline his signature concert event, A Holly Jolly Christmas. Known for his award-winning portrayal in The Buddy Holly Story and his distinct theme-based"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/2b7d57e13d4bf97e",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/4123/3485923a-808a-4e1a-9216-49884f700a4e.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/1641d117b1d1fd98",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=95801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-09-16T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "66.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/5a9219b82d2563ef",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=95801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-09-16T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 2"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "62.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/9d7572d96f7610fc",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=95801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-09-16T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 3"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "58.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/its-a-wonderful-wunderbread-christmas-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "It's A Wonderful Wunderbread Christmas"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/its-a-wonderful-wunderbread-christmas-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/its-a-wonderful-wunderbread-christmas-2026/#performance-96801ADHLKNLHKQQPHHDBRLVLVNSHTGBL",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/its-a-wonderful-wunderbread-christmas-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/0d77ec76a6de8581"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-11T19:30:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/9f0b5f984b84fb4e"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/its-a-wonderful-wunderbread-christmas-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "It's A Wonderful Wunderbread Christmas"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Please join us for Wunderbread's 30th Year Anniversary Christmas Show. Witness The West Coast's finest live disco-funk extravaganza. Founding members Tina Jones and Pierre Komen will get down with your favorite 70's Hits. Horn section and all."
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/0d77ec76a6de8581",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/4158/962147ee-7133-4dd7-ba1a-94fd83d251db.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/9f0b5f984b84fb4e",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=96801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-09-22T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "50.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/spotlight-winter-harp-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "SPOTLIGHT: Winter Harp"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/spotlight-winter-harp-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/spotlight-winter-harp-2026/#performance-78401AJTHVQKCLLSCNJNQLQTRRQHGJKMK",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-winter-harp-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/807ba61f07713c96"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-12T15:30:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/db5c9cc55fe6df20"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/a49abd26709f3b86"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/spotlight-winter-harp-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "SPOTLIGHT: Winter Harp"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "An annual Christmas tradition. Winter Harp takes you into the heart of the season with a concert that will stir your soul. Expect tears and laughter as music, stories and poems transport you to another land — a land filled with snow, Christmas and"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/807ba61f07713c96",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/3450/669f0012-d452-457d-b663-619721a45083.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/db5c9cc55fe6df20",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=78401"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "65.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/a49abd26709f3b86",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=78401"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-24T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Student — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "35.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/festive-brass-presents-a-cinematic-christmas-2026/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Festive Brass presents A Cinematic Christmas"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/festive-brass-presents-a-cinematic-christmas-2026/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/festive-brass-presents-a-cinematic-christmas-2026/#performance-98401ANRTQBTMRLQLKVRCHBLJPDMMRSCK",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/festive-brass-presents-a-cinematic-christmas-2026/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/435585a509a4bf40"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-13T15:30:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/ff498961ae20efd8"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/1f3576bf2116a358"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/6aa07d71e04b4a73"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/festive-brass-presents-a-cinematic-christmas-2026/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Festive Brass presents A Cinematic Christmas"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "The movies you love. The music of Christmas. More than a traditional holiday concert, A Cinematic Christmas combines spectacular live brass, vocals, storytelling and theatrical surprises in a fast-moving show for audiences of all ages. Familiar"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/435585a509a4bf40",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/4207/31873210-8c79-423f-b3e1-e459e152db36.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/ff498961ae20efd8",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=98401"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-10-13T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "58.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/1f3576bf2116a358",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=98401"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-10-13T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Tier 2"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "53.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/6aa07d71e04b4a73",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=98401"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-10-13T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Child 12 & Under — Tier 2"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "34.00"
-      }
-    ]
-  },
-  {
     "@id": "https://www.porttheatre.com/events/yellowpoint-christmas-spectacular-2026/",
     "http://ogp.me/ns#title": [
       {
@@ -1279,6 +106,58 @@
     ]
   },
   {
+    "@id": "https://kg.artsdata.ca/resource/K2-5487",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://www.wikidata.org/entity/Q112957869"
+      },
+      {
+        "@id": "https://en.wikipedia.org/wiki/Port_Theatre"
+      }
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://www.porttheatre.com/genid/7f08e2acc0262284"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://kg.artsdata.ca/resource/K14-116",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/"
+      }
+    ],
+    "http://schema.org/logo": [
+      {
+        "@id": "https://www.porttheatre.com/genid/19493c49c9026af9"
+      }
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://www.wikidata.org/entity/Q113488561"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Port Theatre"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/genid/dba791c4d10a6b8d",
     "@type": [
       "http://schema.org/ImageObject"
@@ -1378,6 +257,82 @@
       {
         "@language": "en",
         "@value": "70.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/7f08e2acc0262284",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@language": "en",
+        "@value": "125 Front Street"
+      }
+    ],
+    "http://schema.org/addressLocality": [
+      {
+        "@language": "en",
+        "@value": "Nanaimo"
+      }
+    ],
+    "http://schema.org/addressRegion": [
+      {
+        "@language": "en",
+        "@value": "British Columbia"
+      }
+    ],
+    "http://schema.org/postalCode": [
+      {
+        "@language": "en",
+        "@value": "V9R 6Z4"
+      }
+    ],
+    "http://schema.org/addressCountry": [
+      {
+        "@language": "en",
+        "@value": "CA"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/19493c49c9026af9",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/templates/assets/images/port_theatre_2025_logo_blue.png"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "600"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "392"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/#ticket-seller",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
       }
     ]
   },
@@ -4121,7 +3076,7 @@
     ],
     "http://schema.org/image": [
       {
-        "@id": "https://www.porttheatre.com/genid/3f2ecc27587922be"
+        "@id": "https://www.porttheatre.com/genid/c218fa900843152b"
       }
     ],
     "http://schema.org/startDate": [
@@ -4173,13 +3128,13 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/genid/3f2ecc27587922be",
+    "@id": "https://www.porttheatre.com/genid/c218fa900843152b",
     "@type": [
       "http://schema.org/ImageObject"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.porttheatre.com/site/assets/files/4231/bf29b08a-5573-4269-a5d6-5acbe2452cb1-2.jpg"
+        "@id": "https://www.porttheatre.com/site/assets/files/4231/bf29b08a-5573-4269-a5d6-5acbe2452cb1-1.jpg"
       }
     ],
     "http://schema.org/width": [
@@ -5444,7 +4399,7 @@
     ],
     "http://schema.org/image": [
       {
-        "@id": "https://www.porttheatre.com/genid/50affc853937be18"
+        "@id": "https://www.porttheatre.com/genid/371d6708f98d1275"
       }
     ],
     "http://schema.org/startDate": [
@@ -5455,13 +4410,13 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://www.porttheatre.com/genid/bd8aed1253c2e050"
+        "@id": "https://www.porttheatre.com/genid/e84de7c540279669"
       },
       {
-        "@id": "https://www.porttheatre.com/genid/b71fba5fb78ef98c"
+        "@id": "https://www.porttheatre.com/genid/de03fbae69d28cb2"
       },
       {
-        "@id": "https://www.porttheatre.com/genid/15e2093f1d154011"
+        "@id": "https://www.porttheatre.com/genid/cbb3a788ba405703"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
@@ -5499,13 +4454,13 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/genid/50affc853937be18",
+    "@id": "https://www.porttheatre.com/genid/371d6708f98d1275",
     "@type": [
       "http://schema.org/ImageObject"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.porttheatre.com/site/assets/files/4360/cfb148be-47a9-4751-a050-78f4af95c32f.jpg"
+        "@id": "https://www.porttheatre.com/site/assets/files/4360/56baef9b-6441-49b4-91a7-e871bf2cab36.jpg"
       }
     ],
     "http://schema.org/width": [
@@ -5522,7 +4477,7 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/genid/bd8aed1253c2e050",
+    "@id": "https://www.porttheatre.com/genid/e84de7c540279669",
     "@type": [
       "http://schema.org/Offer"
     ],
@@ -5551,7 +4506,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Regular Package — Tier 1"
+        "@value": "Regular — Tier 1"
       }
     ],
     "http://schema.org/price": [
@@ -5562,7 +4517,7 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/genid/b71fba5fb78ef98c",
+    "@id": "https://www.porttheatre.com/genid/de03fbae69d28cb2",
     "@type": [
       "http://schema.org/Offer"
     ],
@@ -5591,7 +4546,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Regular Package — Tier 2"
+        "@value": "Regular — Tier 2"
       }
     ],
     "http://schema.org/price": [
@@ -5602,7 +4557,7 @@
     ]
   },
   {
-    "@id": "https://www.porttheatre.com/genid/15e2093f1d154011",
+    "@id": "https://www.porttheatre.com/genid/cbb3a788ba405703",
     "@type": [
       "http://schema.org/Offer"
     ],
@@ -5631,7 +4586,7 @@
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Regular Package — Tier 3"
+        "@value": "Regular — Tier 3"
       }
     ],
     "http://schema.org/price": [
@@ -6023,6 +4978,388 @@
       {
         "@language": "en",
         "@value": "67.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/sing-along-eh-2027/",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Sing Along EH?"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en",
+        "@value": "https://www.porttheatre.com/events/sing-along-eh-2027/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/sing-along-eh-2027/#performance-105601APTPHLJKSMTGQBNNSHLRQNDCNSB",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/sing-along-eh-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/d666bc1b005ce0e7"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-04T19:30:00-08:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/d3647a4eeb3c9413"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/c1beec14b21333a7"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/58e3df442cd4e0fe"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/a9805e3631867f92"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/47b1fcdfd2d2de66"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/258f73db1cb3d7c2"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/42dda4059e0f81c8"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/sing-along-eh-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Sing Along EH?"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Wear your RED for this Canadian Sing Along! Join Piano Heist and belt out your favourite iconic Canadian tunes with hosts Nico Rhodes & Patrick Courtin. Ideal for music fans, choir buffs, karaoke kings and queens, shower singers, and anyone who"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/d666bc1b005ce0e7",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/assets/files/4406/2a1c0150-9f03-4bf1-b3ab-089c10300aca.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1056"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "479"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/d3647a4eeb3c9413",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105601"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "58.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/c1beec14b21333a7",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105601"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 2"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "47.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/58e3df442cd4e0fe",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105601"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 3"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "39.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/a9805e3631867f92",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105601"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 4"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "32.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/47b1fcdfd2d2de66",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105601"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Student Under 19 — Tier 2"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "24.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/258f73db1cb3d7c2",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105601"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Student Under 19 — Tier 3"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "24.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/42dda4059e0f81c8",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105601"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Student Under 19 — Tier 4"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "24.00"
       }
     ]
   },
@@ -6930,6 +6267,301 @@
     ]
   },
   {
+    "@id": "https://www.porttheatre.com/events/juliet-a-revenge-comedy-2027/",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Juliet: A Revenge Comedy"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en",
+        "@value": "https://www.porttheatre.com/events/juliet-a-revenge-comedy-2027/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/juliet-a-revenge-comedy-2027/#performance-104401ANKRNNLHCVDTNJGJHJRJPJMRLCG",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/juliet-a-revenge-comedy-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/b51736ffe4a27a05"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-14T15:00:00-08:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/02609e843b1959fe"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/bfe39da75daa48d2"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/87d9ded4193a5432"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/03215c3645245d37"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/juliet-a-revenge-comedy-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Juliet: A Revenge Comedy"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "By Monster Theatre Presented by James & Jamesy WHAT IF JULIET DOESN’T KILL HERSELF? Stuck in an endless loop of turning a dagger on herself night after night, Juliet breaks out of her tragedy in search of a reason for her fated demise. She rounds up"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/b51736ffe4a27a05",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/assets/files/4376/0a86119d-5505-4c3c-8db8-e92c8685774a.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1056"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "479"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/02609e843b1959fe",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104401"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-09T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "69.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/bfe39da75daa48d2",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104401"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-09T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 2"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "59.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/87d9ded4193a5432",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104401"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-09T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 3"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "49.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/03215c3645245d37",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=104401"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-09T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 4"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "39.00"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/events/the-wilds-2027/",
     "http://ogp.me/ns#title": [
       {
@@ -7791,6 +7423,290 @@
     ]
   },
   {
+    "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "COFFEE CONCERT: Gryphon Trio"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en",
+        "@value": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/#performance-77801ALGLLMQCDBGLKSDTLSHPSSRGRDGK",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/2b714d2b89d19f4d"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-09T10:30:00-08:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/5e3af9bf00e31296"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/b1083cf73aedb7ee"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "COFFEE CONCERT: Gryphon Trio"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "2nd show added! March 3, 2027 @ 10:30am Members presale Dec. 14 at 11AM | Public sale Dec. 18 at 11AM Morning Concert with Coffee & Treats – Classical Music The endlessly inventive Gryphon Trio has captivated international audiences for over 30"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/2b714d2b89d19f4d",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/assets/files/3375/bf580f21-17f5-4bc1-89a1-4b1bdbff4454.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1056"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "479"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/5e3af9bf00e31296",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=77801"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-06-10T11:00:00-07:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "45.00"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@id": "http://schema.org/SoldOut"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/b1083cf73aedb7ee",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=77801"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-06-10T11:00:00-07:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Student — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "25.00"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@id": "http://schema.org/SoldOut"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/#performance-105401APRJVMGJLHSJCNQLVPBJJLBQLJQ",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/2b714d2b89d19f4d"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-03T10:30:00-08:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "COFFEE CONCERT: Gryphon Trio"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "2nd show added! March 3, 2027 @ 10:30am Members presale Dec. 14 at 11AM | Public sale Dec. 18 at 11AM Morning Concert with Coffee & Treats – Classical Music The endlessly inventive Gryphon Trio has captivated international audiences for over 30"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/events/the-celtic-tenors-2027/",
     "http://ogp.me/ns#title": [
       {
@@ -8082,225 +7998,6 @@
       {
         "@language": "en",
         "@value": "44.00"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "COFFEE CONCERT: Gryphon Trio"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en",
-        "@value": ""
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en",
-        "@value": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "en",
-        "@value": "The Port Theatre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/#performance-77801ALGLLMQCDBGLKSDTLSHPSSRGRDGK",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K2-5487"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://kg.artsdata.ca/resource/K14-116"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.porttheatre.com/genid/2b714d2b89d19f4d"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-09T10:30:00-08:00"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.porttheatre.com/genid/5e3af9bf00e31296"
-      },
-      {
-        "@id": "https://www.porttheatre.com/genid/b1083cf73aedb7ee"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.porttheatre.com/events/coffee-concert-gryphon-trio-2027/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "COFFEE CONCERT: Gryphon Trio"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Morning Concert with Coffee & Treats – Classical Music Enjoy all six shows throughout the season with the Coffee Concerts 6-Pack: $225 ($45 Savings). Limited availability. These tickets sell fast! The endlessly inventive Gryphon Trio has captivated"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "en",
-        "@value": "en"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/2b714d2b89d19f4d",
-    "@type": [
-      "http://schema.org/ImageObject"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/site/assets/files/3375/bf580f21-17f5-4bc1-89a1-4b1bdbff4454.jpg"
-      }
-    ],
-    "http://schema.org/width": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "1056"
-      }
-    ],
-    "http://schema.org/height": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": "479"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/5e3af9bf00e31296",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=77801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-10T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Regular — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "45.00"
-      }
-    ],
-    "http://schema.org/availability": [
-      {
-        "@id": "http://schema.org/SoldOut"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.porttheatre.com/genid/b1083cf73aedb7ee",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.porttheatre.com/choose-seats/?id=77801"
-      }
-    ],
-    "http://schema.org/seller": [
-      {
-        "@id": "https://www.porttheatre.com/#ticket-seller"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-06-10T11:00:00-07:00"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Student — Price Band: 1"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "25.00"
-      }
-    ],
-    "http://schema.org/availability": [
-      {
-        "@id": "http://schema.org/SoldOut"
       }
     ]
   },
@@ -9684,6 +9381,215 @@
       {
         "@language": "en",
         "@value": "35.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/colin-james-with-special-guest-colin-linden-2027/",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Colin James with special guest Colin Linden"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en",
+        "@value": "https://www.porttheatre.com/events/colin-james-with-special-guest-colin-linden-2027/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/colin-james-with-special-guest-colin-linden-2027/#performance-105001AJKJTQDGDSLDHBDTSVQDPVHKCCH",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/colin-james-with-special-guest-colin-linden-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K2-5487"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/9409f7c8de21318b"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-26T20:00:00-07:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/1fe6a6fd98a4b40a"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/d99bdea4d9dec5ed"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/colin-james-with-special-guest-colin-linden-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Colin James with special guest Colin Linden"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "After years of charting their own paths, COLIN JAMES and COLIN LINDEN will step onto the stage together for an intimate and unscripted evening of music and memories. These shows bring 50 years of friendship and collaboration, challenges, and"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/9409f7c8de21318b",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/assets/files/4392/7f7bb7ca-cebf-4fbc-a4da-d7063b5c2ca4.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1056"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "479"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/1fe6a6fd98a4b40a",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105001"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-11T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "71.75"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/d99bdea4d9dec5ed",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=105001"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-11T11:00:00-08:00"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Regular — Tier 2"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "66.75"
       }
     ]
   },
