@@ -164,7 +164,7 @@
     "http://schema.org/name": [
       {
         "@language": "fr",
-        "@value": "Events"
+        "@value": "Évènements"
       }
     ],
     "http://schema.org/url": [
@@ -174,13 +174,13 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c",
+    "@id": "https://petittheatre.org/genid/b5786df4d5760b40",
     "@type": [
       "http://schema.org/Place"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://petittheatre.org/venue/petit-theatre-du-vieux-noranda/"
+        "@id": "https://petittheatre.org/lieu/petit-theatre-du-vieux-noranda/"
       }
     ],
     "http://schema.org/address": [
@@ -237,6 +237,18 @@
     ]
   },
   {
+    "@id": "https://petittheatre.org/genid/38fcb11ab1a7b848",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "Festival du film de montagne de Banff"
+      }
+    ]
+  },
+  {
     "@id": "https://petittheatre.org/genid/0b84436b3d019c5d",
     "@type": [
       "http://schema.org/Person"
@@ -267,204 +279,6 @@
       {
         "@language": "fr",
         "@value": "info@petittheatre.org"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/genid/88bbdffedeaacd18",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "1970-01-01T00:00:00+00:00"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "fr",
-        "@value": "10"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "fr",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/category": [
-      {
-        "@language": "fr",
-        "@value": "primary"
-      }
-    ],
-    "http://schema.org/availability": [
-      {
-        "@language": "fr",
-        "@value": "inStock"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/",
-    "http://ogp.me/ns#locale": [
-      {
-        "@language": "fr-ca",
-        "@value": "fr_CA"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "fr-ca",
-        "@value": "article"
-      }
-    ],
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "fr-ca",
-        "@value": "L'Improvisatorium - Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "fr-ca",
-        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "Préparez-vous à une soirée d’improvisation comme vous n’en avez JAMAIS vue !\n\nL’Improvisatorium, c’est le rendez-vous mensuel qui bouscule les règles du jeu et pousse les improvisateur·trice·s de Rouyn-Noranda et de l’Abitibi-Témiscamingue au bout de leurs limites ! Orchestrée de main de maître par Louis-Jean Lebel et Christian Matte, cette soirée unique vous réserve un spectacle"
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
-      }
-    ],
-    "http://ogp.me/ns#site_name": [
-      {
-        "@language": "fr-ca",
-        "@value": "Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "article:publisher": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
-      }
-    ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-12-01T08:39:45+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2026-12-01T08:39:45-05:00"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "fr-ca",
-        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
-      }
-    ],
-    "http://ogp.me/ns#image:width": [
-      {
-        "@language": "fr-ca",
-        "@value": "1367"
-      }
-    ],
-    "http://ogp.me/ns#image:height": [
-      {
-        "@language": "fr-ca",
-        "@value": "1050"
-      }
-    ],
-    "http://ogp.me/ns#image:type": [
-      {
-        "@language": "fr-ca",
-        "@value": "image/webp"
-      }
-    ],
-    "@type": [
-      "http://schema.org/WebPage"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
-      }
-    ],
-    "http://schema.org/isPartOf": [
-      {
-        "@id": "https://petittheatre.org/#website"
-      }
-    ],
-    "http://schema.org/primaryImageOfPage": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#primaryimage"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#primaryimage"
-      }
-    ],
-    "http://schema.org/thumbnailUrl": [
-      {
-        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
-      }
-    ],
-    "http://schema.org/datePublished": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T21:03:36+00:00"
-      }
-    ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-01T08:39:45+00:00"
-      }
-    ],
-    "http://schema.org/potentialAction": [
-      {
-        "@id": "https://petittheatre.org/genid/688a5ae54476033c"
-      }
-    ],
-    "https://api.w.org/": [
-      {
-        "@id": "https://petittheatre.org/wp-json/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "L'Improvisatorium - Le Petit Théâtre du Vieux Noranda"
-      }
-    ],
-    "http://schema.org/inLanguage": [
-      {
-        "@language": "fr",
-        "@value": "fr-CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://petittheatre.org/genid/38fcb11ab1a7b848",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "fr",
-        "@value": "Festival du film de montagne de Banff"
       }
     ]
   },
@@ -1173,12 +987,6 @@
         "@value": "2026-12-01T08:25:21+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-01T08:25:21+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/a8d746b260cc259a"
@@ -1804,7 +1612,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -1919,18 +1727,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-17 17:00:00-05:00"
+        "@value": "2025-04-17 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-17 19:00:00-05:00"
+        "@value": "2025-04-17 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/ba156263aad4dc30"
+        "@id": "https://petittheatre.org/genid/d64420fd5ca43c53"
       }
     ],
     "http://schema.org/location": [
@@ -2031,14 +1839,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/ba156263aad4dc30",
+    "@id": "https://petittheatre.org/genid/d64420fd5ca43c53",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T12:07:37-05:00"
+        "@value": "2024-09-11T12:07:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -2332,7 +2140,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -2429,7 +2237,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/5abacbbaf617f5bd"
+        "@id": "https://petittheatre.org/genid/634c531bcc2f54a8"
       }
     ],
     "http://schema.org/location": [
@@ -2524,14 +2332,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/5abacbbaf617f5bd",
+    "@id": "https://petittheatre.org/genid/634c531bcc2f54a8",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T16:06:22-05:00"
+        "@value": "2024-09-10T16:06:22-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -2771,7 +2579,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -2857,18 +2665,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-11-02 18:00:00-05:00"
+        "@value": "2024-11-02 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-11-02 20:00:00-05:00"
+        "@value": "2024-11-02 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/3e6a08738380b741"
+        "@id": "https://petittheatre.org/genid/ed1e349824f67768"
       }
     ],
     "http://schema.org/location": [
@@ -2963,14 +2771,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/3e6a08738380b741",
+    "@id": "https://petittheatre.org/genid/ed1e349824f67768",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T15:52:54-05:00"
+        "@value": "2024-09-10T15:52:54-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -3214,7 +3022,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -3317,18 +3125,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-10-23 22:00:00-05:00"
+        "@value": "2024-10-23 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-10-25 21:59:59-05:00"
+        "@value": "2024-10-25 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/60c8c8f8a01fda3f"
+        "@id": "https://petittheatre.org/genid/6ce061e309411585"
       }
     ],
     "http://schema.org/location": [
@@ -3423,14 +3231,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/60c8c8f8a01fda3f",
+    "@id": "https://petittheatre.org/genid/6ce061e309411585",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T15:30:12-05:00"
+        "@value": "2024-09-10T15:30:12-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -3674,7 +3482,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -3760,18 +3568,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-10-19 18:00:00-05:00"
+        "@value": "2024-10-19 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-10-19 20:00:00-05:00"
+        "@value": "2024-10-19 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/328c2619d5456dfd"
+        "@id": "https://petittheatre.org/genid/a95634b1790c0f33"
       }
     ],
     "http://schema.org/location": [
@@ -3866,14 +3674,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/328c2619d5456dfd",
+    "@id": "https://petittheatre.org/genid/a95634b1790c0f33",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T15:07:54-05:00"
+        "@value": "2024-09-10T15:07:54-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -4121,7 +3929,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -4219,18 +4027,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-10-10 22:00:00-05:00"
+        "@value": "2024-10-10 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-10-13 21:59:59-05:00"
+        "@value": "2024-10-13 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/b590938d36484628"
+        "@id": "https://petittheatre.org/genid/cd8d2c94e149e982"
       }
     ],
     "http://schema.org/location": [
@@ -4325,14 +4133,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/b590938d36484628",
+    "@id": "https://petittheatre.org/genid/cd8d2c94e149e982",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T14:55:09-05:00"
+        "@value": "2024-09-10T14:55:09-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -4578,7 +4386,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -4675,7 +4483,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/590a93f732fddf02"
+        "@id": "https://petittheatre.org/genid/bc414171fd1e8559"
       }
     ],
     "http://schema.org/location": [
@@ -4776,14 +4584,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/590a93f732fddf02",
+    "@id": "https://petittheatre.org/genid/bc414171fd1e8559",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T18:50:59-05:00"
+        "@value": "2024-09-10T18:50:59-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -5023,7 +4831,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -5109,18 +4917,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-16 18:30:00-05:00"
+        "@value": "2025-05-16 19:30:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-16 20:30:00-05:00"
+        "@value": "2025-05-16 21:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/227ac53b42188780"
+        "@id": "https://petittheatre.org/genid/a3c63b2e75e7da33"
       }
     ],
     "http://schema.org/location": [
@@ -5215,14 +5023,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/227ac53b42188780",
+    "@id": "https://petittheatre.org/genid/a3c63b2e75e7da33",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T14:25:15-05:00"
+        "@value": "2024-09-11T14:25:15-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -5468,7 +5276,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -5623,7 +5431,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/d0408047d23a9a03"
+        "@id": "https://petittheatre.org/genid/aa1a596c50ad3b86"
       }
     ],
     "http://schema.org/location": [
@@ -5724,14 +5532,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/d0408047d23a9a03",
+    "@id": "https://petittheatre.org/genid/aa1a596c50ad3b86",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T16:25:06-05:00"
+        "@value": "2024-09-10T16:25:06-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -5977,7 +5785,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -6063,18 +5871,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-14 18:00:00-05:00"
+        "@value": "2025-05-14 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-14 20:00:00-05:00"
+        "@value": "2025-05-14 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/0063838921103ba2"
+        "@id": "https://petittheatre.org/genid/c1e680fffc28aaab"
       }
     ],
     "http://schema.org/location": [
@@ -6175,14 +5983,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/0063838921103ba2",
+    "@id": "https://petittheatre.org/genid/c1e680fffc28aaab",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T12:29:00-05:00"
+        "@value": "2024-09-11T12:29:00-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -6432,7 +6240,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -6929,7 +6737,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -7026,7 +6834,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/25158bf35f6748c1"
+        "@id": "https://petittheatre.org/genid/bad04a00c748accc"
       }
     ],
     "http://schema.org/location": [
@@ -7121,14 +6929,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/25158bf35f6748c1",
+    "@id": "https://petittheatre.org/genid/bad04a00c748accc",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T18:43:28-05:00"
+        "@value": "2024-09-10T18:43:28-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -7368,7 +7176,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -7454,18 +7262,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-21 18:00:00-05:00"
+        "@value": "2025-03-21 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-21 20:00:00-05:00"
+        "@value": "2025-03-21 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/5a6d0bcf347eaca5"
+        "@id": "https://petittheatre.org/genid/db2be1734c453697"
       }
     ],
     "http://schema.org/location": [
@@ -7560,14 +7368,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/5a6d0bcf347eaca5",
+    "@id": "https://petittheatre.org/genid/db2be1734c453697",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T11:34:48-05:00"
+        "@value": "2024-09-11T11:34:48-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -7807,7 +7615,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -7904,7 +7712,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/8ed56a0c929cafa5"
+        "@id": "https://petittheatre.org/genid/751e599f5ae2d5a7"
       }
     ],
     "http://schema.org/location": [
@@ -7999,14 +7807,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/8ed56a0c929cafa5",
+    "@id": "https://petittheatre.org/genid/751e599f5ae2d5a7",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-10T18:31:00-05:00"
+        "@value": "2024-09-10T18:31:00-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -8074,16 +7882,6 @@
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
       }
     ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2025-01-21T20:05:24+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2025-01-21T20:05:24-05:00"
-      }
-    ],
     "http://ogp.me/ns#image": [
       {
         "@language": "fr-ca",
@@ -8142,15 +7940,15 @@
         "@value": "2025-01-22T15:00:58+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-01-21T20:05:24+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/f70bc8c815821917"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2025-01-21T20:05:24-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -8252,7 +8050,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -8519,16 +8317,6 @@
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
       }
     ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2025-01-22T17:27:19+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2025-01-22T17:27:19-05:00"
-      }
-    ],
     "http://ogp.me/ns#image": [
       {
         "@language": "fr-ca",
@@ -8587,15 +8375,15 @@
         "@value": "2025-01-23T15:00:53+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-01-22T17:27:19+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/51007ee7ddc6b3c9"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2025-01-22T17:27:19-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -8697,7 +8485,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -9142,7 +8930,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -9251,7 +9039,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/c428e15fc091f208"
+        "@id": "https://petittheatre.org/genid/1fbe056ae5c1ffdd"
       }
     ],
     "http://schema.org/location": [
@@ -9352,14 +9140,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/c428e15fc091f208",
+    "@id": "https://petittheatre.org/genid/1fbe056ae5c1ffdd",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T11:14:20-05:00"
+        "@value": "2024-09-11T11:14:20-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -9605,7 +9393,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -10062,7 +9850,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -10513,7 +10301,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -10964,7 +10752,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -11050,13 +10838,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-24 17:00:00-05:00"
+        "@value": "2025-04-24 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-24 19:00:00-05:00"
+        "@value": "2025-04-24 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -11415,7 +11203,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -11501,13 +11289,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-14 15:00:00-05:00"
+        "@value": "2025-03-14 16:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-14 17:00:00-05:00"
+        "@value": "2025-03-14 18:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -11872,7 +11660,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -11958,13 +11746,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-27 17:00:00-05:00"
+        "@value": "2025-03-27 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-27 19:00:00-05:00"
+        "@value": "2025-03-27 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -12321,7 +12109,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -12465,13 +12253,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-29 19:00:00-05:00"
+        "@value": "2025-03-29 20:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-29 21:30:00-05:00"
+        "@value": "2025-03-29 22:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -12824,7 +12612,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -12922,18 +12710,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-23 22:00:00-05:00"
+        "@value": "2025-05-23 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-31 21:59:59-05:00"
+        "@value": "2025-05-31 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/c74898242c391358"
+        "@id": "https://petittheatre.org/genid/47be81da11ad1f16"
       }
     ],
     "http://schema.org/location": [
@@ -13034,14 +12822,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/c74898242c391358",
+    "@id": "https://petittheatre.org/genid/47be81da11ad1f16",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T14:35:37-05:00"
+        "@value": "2024-09-11T14:35:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -13287,7 +13075,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -13373,18 +13161,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-11 17:00:00-05:00"
+        "@value": "2025-04-11 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-11 19:00:00-05:00"
+        "@value": "2025-04-11 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/b5e76a14e1984adb"
+        "@id": "https://petittheatre.org/genid/f592ecb45256023b"
       }
     ],
     "http://schema.org/location": [
@@ -13485,14 +13273,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/b5e76a14e1984adb",
+    "@id": "https://petittheatre.org/genid/f592ecb45256023b",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T11:49:55-05:00"
+        "@value": "2024-09-11T11:49:55-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -13825,18 +13613,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-03 16:00:00-05:00"
+        "@value": "2025-04-03 17:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-03 17:30:00-05:00"
+        "@value": "2025-04-03 18:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/2afb39499a5f2dba"
+        "@id": "https://petittheatre.org/genid/a85aed116642a0c7"
       }
     ],
     "http://schema.org/location": [
@@ -13937,14 +13725,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/2afb39499a5f2dba",
+    "@id": "https://petittheatre.org/genid/a85aed116642a0c7",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-03-31T14:50:59-05:00"
+        "@value": "2025-03-31T14:50:59-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -14190,7 +13978,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -14276,13 +14064,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-12 12:00:00-05:00"
+        "@value": "2025-04-12 13:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-04-13 15:00:00-05:00"
+        "@value": "2025-04-13 16:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -14635,7 +14423,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -14721,18 +14509,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-15 18:00:00-05:00"
+        "@value": "2025-05-15 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-15 20:00:00-05:00"
+        "@value": "2025-05-15 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/5197eb93c0cf3ac8"
+        "@id": "https://petittheatre.org/genid/501fcd3a7f36d9e5"
       }
     ],
     "http://schema.org/location": [
@@ -14833,14 +14621,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/5197eb93c0cf3ac8",
+    "@id": "https://petittheatre.org/genid/501fcd3a7f36d9e5",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T14:19:47-05:00"
+        "@value": "2024-09-11T14:19:47-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -15080,7 +14868,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -15212,13 +15000,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-13 22:00:00-05:00"
+        "@value": "2025-05-13 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-16 21:59:59-05:00"
+        "@value": "2025-05-16 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -15571,7 +15359,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -15657,13 +15445,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-22 17:00:00-05:00"
+        "@value": "2025-05-22 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-22 19:00:00-05:00"
+        "@value": "2025-05-22 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -16016,7 +15804,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -16102,18 +15890,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-06-19 18:00:00-05:00"
+        "@value": "2025-06-19 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-06-19 20:00:00-05:00"
+        "@value": "2025-06-19 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/22fa3ff04afd6f2d"
+        "@id": "https://petittheatre.org/genid/615e033756e9bd66"
       }
     ],
     "http://schema.org/location": [
@@ -16214,14 +16002,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/22fa3ff04afd6f2d",
+    "@id": "https://petittheatre.org/genid/615e033756e9bd66",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2024-09-11T14:49:14-05:00"
+        "@value": "2024-09-11T14:49:14-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -16264,7 +16052,7 @@
     "http://ogp.me/ns#description": [
       {
         "@language": "fr-ca",
-        "@value": "Initie-toi à la lutte sportive avec le collectif Lutte à […]"
+        "@value": "Initie-toi à la lutte sportive avec le collectif Lutte à [...]"
       },
       {
         "@language": "fr-ca",
@@ -16461,7 +16249,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -16488,7 +16276,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "Initie-toi à la lutte sportive avec le collectif Lutte à [&hellip;]"
+        "@value": "Initie-toi à la lutte sportive avec le collectif Lutte à  [...]"
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -16547,13 +16335,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-06-16 15:00:00-05:00"
+        "@value": "2025-06-16 16:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-06-16 18:00:00-05:00"
+        "@value": "2025-06-16 19:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -16580,7 +16368,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "Initie-toi à la lutte sportive avec le collectif Lutte à "
+        "@value": "Initie-toi à la lutte sportive avec le collectif Lutte à  "
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -16906,7 +16694,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -16992,13 +16780,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-06-28 09:00:00-05:00"
+        "@value": "2025-06-28 10:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-06-28 11:00:00-05:00"
+        "@value": "2025-06-28 12:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -17351,7 +17139,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/mainEntityOfPage": [
@@ -17432,18 +17220,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-06-24 22:00:00-05:00"
+        "@value": "2025-06-24 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-06-28 21:59:59-05:00"
+        "@value": "2025-06-28 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/bbeee4259ec533f5"
+        "@id": "https://petittheatre.org/genid/e92f162e79d723bf"
       }
     ],
     "http://schema.org/location": [
@@ -17538,14 +17326,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/bbeee4259ec533f5",
+    "@id": "https://petittheatre.org/genid/e92f162e79d723bf",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-09T08:42:39-05:00"
+        "@value": "2025-05-09T08:42:39-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -17671,12 +17459,6 @@
         "@value": "2025-07-03T15:29:31+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-07-03T15:29:31+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/9a3faf8a6889828a"
@@ -17781,7 +17563,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/mainEntityOfPage": [
@@ -17803,7 +17585,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "Le Petit Théâtre engage une personne dynamique et créative! Plus [&hellip;]"
+        "@value": "Le Petit Théâtre engage une personne dynamique et créative! Plus  [...]"
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -17862,18 +17644,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-31 22:00:00-05:00"
+        "@value": "2025-07-31 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-08-01 21:59:59-05:00"
+        "@value": "2025-08-01 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/997ed10e07c53a47"
+        "@id": "https://petittheatre.org/genid/bde468ec6a0e51a9"
       }
     ],
     "http://schema.org/location": [
@@ -17895,7 +17677,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "Le Petit Théâtre engage une personne dynamique et créative! Plus "
+        "@value": "Le Petit Théâtre engage une personne dynamique et créative! Plus  "
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -17968,14 +17750,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/997ed10e07c53a47",
+    "@id": "https://petittheatre.org/genid/bde468ec6a0e51a9",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-03T11:29:31-05:00"
+        "@value": "2025-07-03T11:29:31-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -18318,18 +18100,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-03 17:30:00-05:00"
+        "@value": "2025-07-03 18:30:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-03 20:00:00-05:00"
+        "@value": "2025-07-03 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/88c1bafc7c7d66f4"
+        "@id": "https://petittheatre.org/genid/163fa2bc194843c3"
       }
     ],
     "http://schema.org/location": [
@@ -18424,14 +18206,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/88c1bafc7c7d66f4",
+    "@id": "https://petittheatre.org/genid/163fa2bc194843c3",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-05-07T20:00:20-05:00"
+        "@value": "2025-05-07T20:00:20-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -18561,12 +18343,6 @@
         "@value": "2025-07-07T18:19:22+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-07-07T18:19:22+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/f511e73fc9756553"
@@ -18671,7 +18447,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/mainEntityOfPage": [
@@ -18693,7 +18469,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "Le Petit Théâtre engage une autre personne dynamique et créative! [&hellip;]"
+        "@value": "Le Petit Théâtre engage une autre personne dynamique et créative!  [...]"
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -18752,18 +18528,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-31 22:00:00-05:00"
+        "@value": "2025-07-31 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-08-01 21:59:59-05:00"
+        "@value": "2025-08-01 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/85fdf0c697e6de7a"
+        "@id": "https://petittheatre.org/genid/9bc5c48c9fafaed7"
       }
     ],
     "http://schema.org/location": [
@@ -18785,7 +18561,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "Le Petit Théâtre engage une autre personne dynamique et créative! "
+        "@value": "Le Petit Théâtre engage une autre personne dynamique et créative!  "
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -18858,14 +18634,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/85fdf0c697e6de7a",
+    "@id": "https://petittheatre.org/genid/9bc5c48c9fafaed7",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-07T14:19:22-05:00"
+        "@value": "2025-07-07T14:19:22-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -19187,18 +18963,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-13 22:00:00-05:00"
+        "@value": "2025-07-13 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-27 21:59:59-05:00"
+        "@value": "2025-07-27 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/8e5187e46a54cb60"
+        "@id": "https://petittheatre.org/genid/971852cd201a7937"
       }
     ],
     "http://schema.org/location": [
@@ -19299,14 +19075,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/8e5187e46a54cb60",
+    "@id": "https://petittheatre.org/genid/971852cd201a7937",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-03T10:54:17-05:00"
+        "@value": "2025-07-03T10:54:17-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -19552,7 +19328,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -19650,18 +19426,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-08-27 22:00:00-05:00"
+        "@value": "2025-08-27 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-08-31 21:59:59-05:00"
+        "@value": "2025-08-31 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/20e5426b53571dea"
+        "@id": "https://petittheatre.org/genid/b778d9f63bf048aa"
       }
     ],
     "http://schema.org/location": [
@@ -19756,14 +19532,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/20e5426b53571dea",
+    "@id": "https://petittheatre.org/genid/b778d9f63bf048aa",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-07-03T11:04:29-05:00"
+        "@value": "2025-07-03T11:04:29-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -20009,7 +19785,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -20036,7 +19812,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "Le samedi 4 octobre 2025, Rouyn-Noranda accueillera Afrostival au Petit Théâtre du Vieux [&hellip;]"
+        "@value": "Le samedi 4 octobre 2025, Rouyn-Noranda accueillera Afrostival au Petit Théâtre du Vieux  [...]"
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -20107,18 +19883,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-04 10:00:00-05:00"
+        "@value": "2025-10-04 11:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-04 21:30:00-05:00"
+        "@value": "2025-10-04 22:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/4976f72a54c7360e"
+        "@id": "https://petittheatre.org/genid/7e51acca84d18153"
       }
     ],
     "http://schema.org/location": [
@@ -20140,7 +19916,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "Le samedi 4 octobre 2025, Rouyn-Noranda accueillera Afrostival au Petit Théâtre du Vieux "
+        "@value": "Le samedi 4 octobre 2025, Rouyn-Noranda accueillera Afrostival au Petit Théâtre du Vieux  "
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -20213,14 +19989,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/4976f72a54c7360e",
+    "@id": "https://petittheatre.org/genid/7e51acca84d18153",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-08-05T10:39:16-05:00"
+        "@value": "2025-08-05T10:39:16-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -20547,18 +20323,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-03 22:00:00-05:00"
+        "@value": "2025-09-03 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04 21:59:59-05:00"
+        "@value": "2025-09-04 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/0e1e9a14a302b934"
+        "@id": "https://petittheatre.org/genid/1873c4ea9c155878"
       }
     ],
     "http://schema.org/location": [
@@ -20653,14 +20429,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/0e1e9a14a302b934",
+    "@id": "https://petittheatre.org/genid/1873c4ea9c155878",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-08-20T13:40:19-05:00"
+        "@value": "2025-08-20T13:40:19-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -20728,16 +20504,6 @@
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
       }
     ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2025-09-04T17:50:59+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2025-09-04T17:50:59-05:00"
-      }
-    ],
     "http://ogp.me/ns#image": [
       {
         "@language": "fr-ca",
@@ -20796,15 +20562,15 @@
         "@value": "2025-09-04T20:30:03+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T17:50:59+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/f942dbf5742336eb"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2025-09-04T17:50:59-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -20906,7 +20672,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -20992,18 +20758,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-30 17:00:00-05:00"
+        "@value": "2025-10-30 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-30 19:00:00-05:00"
+        "@value": "2025-10-30 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/313205d53462e17e"
+        "@id": "https://petittheatre.org/genid/cf0120c4cd208285"
       }
     ],
     "http://schema.org/location": [
@@ -21098,14 +20864,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/313205d53462e17e",
+    "@id": "https://petittheatre.org/genid/cf0120c4cd208285",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:03-05:00"
+        "@value": "2025-09-04T16:30:03-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -21173,16 +20939,6 @@
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
       }
     ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2025-09-04T17:52:24+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2025-09-04T17:52:24-05:00"
-      }
-    ],
     "http://ogp.me/ns#image": [
       {
         "@language": "fr-ca",
@@ -21241,15 +20997,15 @@
         "@value": "2025-09-04T20:30:15+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T17:52:24+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/046b5fbae2aba726"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2025-09-04T17:52:24-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -21351,7 +21107,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -21448,7 +21204,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/7e411d1c2bd73f9e"
+        "@id": "https://petittheatre.org/genid/58c17b2c16eab938"
       }
     ],
     "http://schema.org/location": [
@@ -21543,14 +21299,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/7e411d1c2bd73f9e",
+    "@id": "https://petittheatre.org/genid/58c17b2c16eab938",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:15-05:00"
+        "@value": "2025-09-04T16:30:15-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -21618,16 +21374,6 @@
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
       }
     ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2025-09-04T17:52:54+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2025-09-04T17:52:54-05:00"
-      }
-    ],
     "http://ogp.me/ns#image": [
       {
         "@language": "fr-ca",
@@ -21686,15 +21432,15 @@
         "@value": "2025-09-04T20:30:30+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T17:52:54+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/7fc6f9d2287ad85f"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2025-09-04T17:52:54-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -21796,7 +21542,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -21893,7 +21639,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/1b153bc9b6e23847"
+        "@id": "https://petittheatre.org/genid/68862739d6caa382"
       }
     ],
     "http://schema.org/location": [
@@ -21930,14 +21676,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/1b153bc9b6e23847",
+    "@id": "https://petittheatre.org/genid/68862739d6caa382",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:30-05:00"
+        "@value": "2025-09-04T16:30:30-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -22183,7 +21929,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -22280,7 +22026,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/74563d823a005383"
+        "@id": "https://petittheatre.org/genid/e67b5e3a8128df98"
       }
     ],
     "http://schema.org/location": [
@@ -22375,14 +22121,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/74563d823a005383",
+    "@id": "https://petittheatre.org/genid/e67b5e3a8128df98",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:40-05:00"
+        "@value": "2025-09-04T16:30:40-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -22634,7 +22380,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -22731,7 +22477,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/5ee7f872aaec2852"
+        "@id": "https://petittheatre.org/genid/f9e2e7dd55e96e04"
       }
     ],
     "http://schema.org/location": [
@@ -22832,14 +22578,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/5ee7f872aaec2852",
+    "@id": "https://petittheatre.org/genid/f9e2e7dd55e96e04",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:53-05:00"
+        "@value": "2025-09-04T16:30:53-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -23085,7 +22831,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -23171,18 +22917,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-09 17:00:00-05:00"
+        "@value": "2025-10-09 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-09 18:30:00-05:00"
+        "@value": "2025-10-09 19:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/60a31e58a6c3fe45"
+        "@id": "https://petittheatre.org/genid/a5eb2aabf614e69b"
       }
     ],
     "http://schema.org/location": [
@@ -23277,14 +23023,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/60a31e58a6c3fe45",
+    "@id": "https://petittheatre.org/genid/a5eb2aabf614e69b",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:40-05:00"
+        "@value": "2025-09-04T16:30:40-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -23530,7 +23276,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -23627,7 +23373,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/2dbde4e6bcb6723b"
+        "@id": "https://petittheatre.org/genid/4c71ef72da7b2bb8"
       }
     ],
     "http://schema.org/location": [
@@ -23722,14 +23468,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/2dbde4e6bcb6723b",
+    "@id": "https://petittheatre.org/genid/4c71ef72da7b2bb8",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:33-05:00"
+        "@value": "2025-09-04T16:30:33-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -23975,7 +23721,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/mainEntityOfPage": [
@@ -24056,18 +23802,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-20 07:30:00-05:00"
+        "@value": "2025-09-20 08:30:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-20 14:00:00-05:00"
+        "@value": "2025-09-20 15:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/35768d959e591624"
+        "@id": "https://petittheatre.org/genid/6e51f39ebe55beb3"
       }
     ],
     "http://schema.org/location": [
@@ -24162,14 +23908,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/35768d959e591624",
+    "@id": "https://petittheatre.org/genid/6e51f39ebe55beb3",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-08-26T10:07:17-05:00"
+        "@value": "2025-08-26T10:07:17-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -24427,7 +24173,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -24524,7 +24270,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/ed1c9770f482b72d"
+        "@id": "https://petittheatre.org/genid/79b37a6b00d85d44"
       }
     ],
     "http://schema.org/location": [
@@ -24619,14 +24365,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/ed1c9770f482b72d",
+    "@id": "https://petittheatre.org/genid/79b37a6b00d85d44",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:25-05:00"
+        "@value": "2025-09-04T16:30:25-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -24872,7 +24618,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -24958,18 +24704,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-25 17:00:00-05:00"
+        "@value": "2025-09-25 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-25 19:00:00-05:00"
+        "@value": "2025-09-25 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/74242713dcc2b24b"
+        "@id": "https://petittheatre.org/genid/deb1c82026920850"
       }
     ],
     "http://schema.org/location": [
@@ -25064,14 +24810,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/74242713dcc2b24b",
+    "@id": "https://petittheatre.org/genid/deb1c82026920850",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T18:00:19-05:00"
+        "@value": "2025-09-04T18:00:19-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -25192,12 +24938,6 @@
       }
     ],
     "http://schema.org/datePublished": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-09-30T13:55:09+00:00"
-      }
-    ],
-    "http://schema.org/dateModified": [
       {
         "@type": "http://schema.org/Date",
         "@value": "2025-09-30T13:55:09+00:00"
@@ -25324,7 +25064,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "La Maison des jeunes de Rouyn-Noranda est fière de vous [&hellip;]"
+        "@value": "La Maison des jeunes de Rouyn-Noranda est fière de vous  [...]"
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -25383,18 +25123,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-17 17:00:00-05:00"
+        "@value": "2025-10-17 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-17 21:00:00-05:00"
+        "@value": "2025-10-17 22:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/dd7dd6a8e64c8cfd"
+        "@id": "https://petittheatre.org/genid/ebe801f57a293e46"
       }
     ],
     "http://schema.org/location": [
@@ -25416,7 +25156,7 @@
     "http://schema.org/description": [
       {
         "@language": "fr",
-        "@value": "La Maison des jeunes de Rouyn-Noranda est fière de vous "
+        "@value": "La Maison des jeunes de Rouyn-Noranda est fière de vous  "
       }
     ],
     "http://schema.org/eventAttendanceMode": [
@@ -25489,14 +25229,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/dd7dd6a8e64c8cfd",
+    "@id": "https://petittheatre.org/genid/ebe801f57a293e46",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-30T09:55:09-05:00"
+        "@value": "2025-09-30T09:55:09-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -25742,7 +25482,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -25828,18 +25568,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-10 18:00:00-05:00"
+        "@value": "2025-10-10 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-10 20:00:00-05:00"
+        "@value": "2025-10-10 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/47ecb7b206167f1d"
+        "@id": "https://petittheatre.org/genid/3c7de6e7c936e488"
       }
     ],
     "http://schema.org/location": [
@@ -25934,14 +25674,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/47ecb7b206167f1d",
+    "@id": "https://petittheatre.org/genid/3c7de6e7c936e488",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:08-05:00"
+        "@value": "2025-09-04T16:30:08-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -26187,7 +25927,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -26273,18 +26013,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-31 18:00:00-05:00"
+        "@value": "2025-10-31 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-31 20:00:00-05:00"
+        "@value": "2025-10-31 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/7c0482074bb2f3b7"
+        "@id": "https://petittheatre.org/genid/6151cf50e6a662ac"
       }
     ],
     "http://schema.org/location": [
@@ -26379,14 +26119,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/7c0482074bb2f3b7",
+    "@id": "https://petittheatre.org/genid/6151cf50e6a662ac",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:07-05:00"
+        "@value": "2025-09-04T16:30:07-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -26632,7 +26372,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -26729,7 +26469,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/1ed9ca6a7ae34192"
+        "@id": "https://petittheatre.org/genid/4c1ca9bd01a6b649"
       }
     ],
     "http://schema.org/location": [
@@ -26824,14 +26564,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/1ed9ca6a7ae34192",
+    "@id": "https://petittheatre.org/genid/4c1ca9bd01a6b649",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-02T09:03:35-05:00"
+        "@value": "2025-10-02T09:03:35-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -27077,7 +26817,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -27174,7 +26914,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/aae146b9548deb13"
+        "@id": "https://petittheatre.org/genid/cdc44645a7ca08b9"
       }
     ],
     "http://schema.org/location": [
@@ -27269,14 +27009,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/aae146b9548deb13",
+    "@id": "https://petittheatre.org/genid/cdc44645a7ca08b9",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:20-05:00"
+        "@value": "2025-09-04T16:30:20-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -27528,7 +27268,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -27625,7 +27365,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/3ca88874d0756713"
+        "@id": "https://petittheatre.org/genid/f17a5af0374db51f"
       }
     ],
     "http://schema.org/location": [
@@ -27662,14 +27402,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/3ca88874d0756713",
+    "@id": "https://petittheatre.org/genid/f17a5af0374db51f",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:56-05:00"
+        "@value": "2025-09-04T16:30:56-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -27737,16 +27477,6 @@
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
       }
     ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2025-12-01T16:42:07+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2025-12-01T16:42:07-05:00"
-      }
-    ],
     "http://ogp.me/ns#image": [
       {
         "@language": "fr-ca",
@@ -27805,15 +27535,15 @@
         "@value": "2025-12-01T20:00:49+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-12-01T16:42:07+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/73fd40bc78fcc868"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2025-12-01T16:42:07-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -27915,7 +27645,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -28001,13 +27731,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-03-26 17:00:00-05:00"
+        "@value": "2026-03-26 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-03-26 19:00:00-05:00"
+        "@value": "2026-03-26 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -28182,16 +27912,6 @@
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
       }
     ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2025-12-01T17:05:13+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2025-12-01T17:05:13-05:00"
-      }
-    ],
     "http://ogp.me/ns#image": [
       {
         "@language": "fr-ca",
@@ -28250,15 +27970,15 @@
         "@value": "2025-12-01T20:00:17+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-12-01T17:05:13+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/392c28f548d6f7d5"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2025-12-01T17:05:13-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -28360,7 +28080,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -28446,13 +28166,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-09 17:00:00-05:00"
+        "@value": "2026-04-09 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-09 19:00:00-05:00"
+        "@value": "2026-04-09 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -28627,16 +28347,6 @@
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
       }
     ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2025-12-01T17:10:23+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2025-12-01T17:10:23-05:00"
-      }
-    ],
     "http://ogp.me/ns#image": [
       {
         "@language": "fr-ca",
@@ -28695,15 +28405,15 @@
         "@value": "2025-12-01T20:00:31+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2025-12-01T17:10:23+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/f7530ddc4f81844a"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2025-12-01T17:10:23-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -28805,7 +28515,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -28891,13 +28601,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-23 17:00:00-05:00"
+        "@value": "2026-04-23 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-23 19:00:00-05:00"
+        "@value": "2026-04-23 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -29250,7 +28960,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -29713,7 +29423,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -29810,7 +29520,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/b5fcd2ad1d3c0d11"
+        "@id": "https://petittheatre.org/genid/c1d706927ac107db"
       }
     ],
     "http://schema.org/location": [
@@ -29911,14 +29621,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/b5fcd2ad1d3c0d11",
+    "@id": "https://petittheatre.org/genid/c1d706927ac107db",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-04T16:30:28-05:00"
+        "@value": "2025-09-04T16:30:28-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -30164,7 +29874,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -30609,7 +30319,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -30706,7 +30416,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/b6b1e977eefcb239"
+        "@id": "https://petittheatre.org/genid/e75bdfee7b7970bf"
       }
     ],
     "http://schema.org/location": [
@@ -30801,14 +30511,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/b6b1e977eefcb239",
+    "@id": "https://petittheatre.org/genid/e75bdfee7b7970bf",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-14T11:39:19-05:00"
+        "@value": "2025-10-14T11:39:19-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -31054,7 +30764,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -31545,7 +31255,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -31990,7 +31700,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -32435,7 +32145,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -32880,7 +32590,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -33325,7 +33035,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -33411,13 +33121,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-04 18:00:00-05:00"
+        "@value": "2026-04-04 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-04 20:00:00-05:00"
+        "@value": "2026-04-04 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -33770,7 +33480,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -34215,7 +33925,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -34660,7 +34370,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -34746,13 +34456,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-03-19 17:00:00-05:00"
+        "@value": "2026-03-19 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-03-19 19:00:00-05:00"
+        "@value": "2026-03-19 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -35105,7 +34815,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -35191,13 +34901,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-03-16 17:00:00-05:00"
+        "@value": "2026-03-16 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-03-16 19:00:00-05:00"
+        "@value": "2026-03-16 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -35550,7 +35260,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -35636,13 +35346,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-01 18:00:00-05:00"
+        "@value": "2026-05-01 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-01 20:00:00-05:00"
+        "@value": "2026-05-01 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -35937,7 +35647,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -36023,18 +35733,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-15 18:00:00-05:00"
+        "@value": "2026-05-15 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-15 20:00:00-05:00"
+        "@value": "2026-05-15 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/cccc51d657f9f122"
+        "@id": "https://petittheatre.org/genid/5c46b9ae7c565f8c"
       }
     ],
     "http://schema.org/location": [
@@ -36129,14 +35839,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/cccc51d657f9f122",
+    "@id": "https://petittheatre.org/genid/5c46b9ae7c565f8c",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-05T07:25:41-05:00"
+        "@value": "2026-04-05T07:25:41-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -36382,7 +36092,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -36514,13 +36224,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-02 18:00:00-05:00"
+        "@value": "2026-05-02 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-03 00:30:00-05:00"
+        "@value": "2026-05-03 01:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -36873,7 +36583,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/9224b61057220010"
+        "@id": "https://petittheatre.org/genid/616fbb8789f74ef6"
       }
     ],
     "http://schema.org/organizer": [
@@ -36915,13 +36625,13 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/9224b61057220010",
+    "@id": "https://petittheatre.org/genid/616fbb8789f74ef6",
     "@type": [
       "http://schema.org/Place"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://petittheatre.org/venue/hub-du-vieux-noranda/"
+        "@id": "https://petittheatre.org/lieu/hub-du-vieux-noranda/"
       }
     ],
     "http://schema.org/address": [
@@ -37035,18 +36745,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-13 17:00:00-05:00"
+        "@value": "2026-05-13 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-13 20:00:00-05:00"
+        "@value": "2026-05-13 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/5810b9bbc1c7c7ec"
+        "@id": "https://petittheatre.org/genid/b52ecb593ccd8ad2"
       }
     ],
     "http://schema.org/location": [
@@ -37141,14 +36851,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/5810b9bbc1c7c7ec",
+    "@id": "https://petittheatre.org/genid/b52ecb593ccd8ad2",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-22T11:07:30-05:00"
+        "@value": "2026-04-22T11:07:30-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -37218,16 +36928,6 @@
       {
         "@language": "fr-ca",
         "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
-      }
-    ],
-    "article:modified_time": [
-      {
-        "@language": "fr-ca",
-        "@value": "2026-04-28T15:28:41+00:00"
-      },
-      {
-        "@language": "fr-ca",
-        "@value": "2026-04-28T15:28:41-05:00"
       }
     ],
     "http://ogp.me/ns#image": [
@@ -37300,15 +37000,15 @@
         "@value": "2026-04-29T21:00:53+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-04-28T15:28:41+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/b653535236fdce52"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-04-28T15:28:41-05:00"
       }
     ],
     "https://api.w.org/": [
@@ -37410,7 +37110,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -37496,18 +37196,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-07-02 18:30:00-05:00"
+        "@value": "2026-07-02 19:30:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-07-02 20:30:00-05:00"
+        "@value": "2026-07-02 21:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/2198b80842ae139b"
+        "@id": "https://petittheatre.org/genid/3228522016184e75"
       }
     ],
     "http://schema.org/location": [
@@ -37602,14 +37302,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/2198b80842ae139b",
+    "@id": "https://petittheatre.org/genid/3228522016184e75",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-04-29T16:00:53-05:00"
+        "@value": "2026-04-29T16:00:53-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -37730,12 +37430,6 @@
       }
     ],
     "http://schema.org/datePublished": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-05-05T21:03:40+00:00"
-      }
-    ],
-    "http://schema.org/dateModified": [
       {
         "@type": "http://schema.org/Date",
         "@value": "2026-05-05T21:03:40+00:00"
@@ -37926,18 +37620,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-14 15:30:00-05:00"
+        "@value": "2026-05-14 16:30:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-14 17:30:00-05:00"
+        "@value": "2026-05-14 18:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/a4e0bb95b4ed4d5f"
+        "@id": "https://petittheatre.org/genid/fdc5ae7dc45be658"
       }
     ],
     "http://schema.org/location": [
@@ -37974,14 +37668,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/a4e0bb95b4ed4d5f",
+    "@id": "https://petittheatre.org/genid/fdc5ae7dc45be658",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-05T16:03:40-05:00"
+        "@value": "2026-05-05T16:03:40-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -38227,7 +37921,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -38313,18 +38007,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-06-12 16:00:00-05:00"
+        "@value": "2026-06-12 17:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-06-12 20:00:00-05:00"
+        "@value": "2026-06-12 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/f9986db4b98a0155"
+        "@id": "https://petittheatre.org/genid/ea04f3f57fdf83b5"
       }
     ],
     "http://schema.org/location": [
@@ -38419,14 +38113,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/f9986db4b98a0155",
+    "@id": "https://petittheatre.org/genid/ea04f3f57fdf83b5",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-19T08:57:05-05:00"
+        "@value": "2026-05-19T08:57:05-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -38672,7 +38366,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -38804,13 +38498,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-06-10 16:30:00-05:00"
+        "@value": "2026-06-10 17:30:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-06-10 19:30:00-05:00"
+        "@value": "2026-06-10 20:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -39163,7 +38857,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -39295,13 +38989,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-06 18:00:00-05:00"
+        "@value": "2026-08-06 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-06 20:00:00-05:00"
+        "@value": "2026-08-06 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -39656,7 +39350,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/f6049b7c398c60cb"
+        "@id": "https://petittheatre.org/genid/7059f888d0287efa"
       }
     ],
     "http://schema.org/organizer": [
@@ -39692,13 +39386,13 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/f6049b7c398c60cb",
+    "@id": "https://petittheatre.org/genid/7059f888d0287efa",
     "@type": [
       "http://schema.org/Place"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://petittheatre.org/venue/gallerie-dart-celine-j-dallaire/"
+        "@id": "https://petittheatre.org/lieu/gallerie-dart-celine-j-dallaire/"
       }
     ],
     "http://schema.org/address": [
@@ -39794,18 +39488,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28 16:00:00-05:00"
+        "@value": "2026-08-28 17:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28 18:00:00-05:00"
+        "@value": "2026-08-28 19:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/daeaea6723c2df53"
+        "@id": "https://petittheatre.org/genid/147337371196c04b"
       }
     ],
     "http://schema.org/location": [
@@ -39894,14 +39588,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/daeaea6723c2df53",
+    "@id": "https://petittheatre.org/genid/147337371196c04b",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-17T08:33:39-05:00"
+        "@value": "2026-08-17T08:33:39-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -40228,18 +39922,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-22 22:00:00-05:00"
+        "@value": "2025-10-22 23:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-10-25 21:59:59-05:00"
+        "@value": "2025-10-25 22:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/a547a5b7bb6c458b"
+        "@id": "https://petittheatre.org/genid/ea1274c5c5d6fb85"
       }
     ],
     "http://schema.org/location": [
@@ -40334,14 +40028,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/a547a5b7bb6c458b",
+    "@id": "https://petittheatre.org/genid/ea1274c5c5d6fb85",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-08-26T14:53:43-05:00"
+        "@value": "2025-08-26T14:53:43-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -40467,12 +40161,6 @@
         "@value": "2026-08-28T21:04:13+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T21:04:13+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/ea2dbe2149f9f84d"
@@ -40571,7 +40259,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -40657,18 +40345,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-02 19:00:00-05:00"
+        "@value": "2026-10-02 20:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-02 21:00:00-05:00"
+        "@value": "2026-10-02 22:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/ca961616110b749f"
+        "@id": "https://petittheatre.org/genid/ceff7a499ece70b3"
       }
     ],
     "http://schema.org/location": [
@@ -40763,14 +40451,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/ca961616110b749f",
+    "@id": "https://petittheatre.org/genid/ceff7a499ece70b3",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:04:13-05:00"
+        "@value": "2026-08-28T16:04:13-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -41010,7 +40698,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -41096,18 +40784,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-09-12 21:00:00-05:00"
+        "@value": "2026-09-12 22:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-09-13 01:00:00-05:00"
+        "@value": "2026-09-13 02:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/0a6ed52bbd40dbe9"
+        "@id": "https://petittheatre.org/genid/9372e8cb27b19dfd"
       }
     ],
     "http://schema.org/location": [
@@ -41202,14 +40890,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/0a6ed52bbd40dbe9",
+    "@id": "https://petittheatre.org/genid/9372e8cb27b19dfd",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -41449,7 +41137,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -41581,18 +41269,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-09-25 19:00:00-05:00"
+        "@value": "2026-09-25 20:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-09-25 21:00:00-05:00"
+        "@value": "2026-09-25 22:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/6d63f753e15067da"
+        "@id": "https://petittheatre.org/genid/fa8368cdb9711ab5"
       }
     ],
     "http://schema.org/location": [
@@ -41687,14 +41375,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/6d63f753e15067da",
+    "@id": "https://petittheatre.org/genid/fa8368cdb9711ab5",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -41934,7 +41622,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -42066,18 +41754,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-09-19 18:00:00-05:00"
+        "@value": "2026-09-19 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-09-19 20:00:00-05:00"
+        "@value": "2026-09-19 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/2bd8a3751136bd27"
+        "@id": "https://petittheatre.org/genid/9b01213f626e0f10"
       }
     ],
     "http://schema.org/location": [
@@ -42172,14 +41860,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/2bd8a3751136bd27",
+    "@id": "https://petittheatre.org/genid/9b01213f626e0f10",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -42419,7 +42107,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -42551,18 +42239,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-22 18:00:00-05:00"
+        "@value": "2026-10-22 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-22 20:00:00-05:00"
+        "@value": "2026-10-22 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/cfb1307916d9b1c6"
+        "@id": "https://petittheatre.org/genid/857c1b97815bca32"
       }
     ],
     "http://schema.org/location": [
@@ -42657,14 +42345,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/cfb1307916d9b1c6",
+    "@id": "https://petittheatre.org/genid/857c1b97815bca32",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -42910,7 +42598,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -43042,13 +42730,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-16 13:00:00-05:00"
+        "@value": "2026-10-16 14:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-16 20:00:00-05:00"
+        "@value": "2026-10-16 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -43401,7 +43089,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -43487,13 +43175,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-21 17:00:00-05:00"
+        "@value": "2026-05-21 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-05-21 19:00:00-05:00"
+        "@value": "2026-05-21 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -43840,7 +43528,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -43983,7 +43671,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/dfd8a272b75e663a"
+        "@id": "https://petittheatre.org/genid/255c37f5a43455d5"
       }
     ],
     "http://schema.org/location": [
@@ -44020,14 +43708,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/dfd8a272b75e663a",
+    "@id": "https://petittheatre.org/genid/255c37f5a43455d5",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -44267,7 +43955,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -44353,18 +44041,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-17 18:00:00-05:00"
+        "@value": "2026-10-17 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-17 20:00:00-05:00"
+        "@value": "2026-10-17 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/27e524f2870e01e7"
+        "@id": "https://petittheatre.org/genid/75e432ffd1a8dcbc"
       }
     ],
     "http://schema.org/location": [
@@ -44459,14 +44147,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/27e524f2870e01e7",
+    "@id": "https://petittheatre.org/genid/75e432ffd1a8dcbc",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -44706,7 +44394,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -44792,18 +44480,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-24 19:00:00-05:00"
+        "@value": "2026-10-24 20:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-24 21:00:00-05:00"
+        "@value": "2026-10-24 22:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/ba7c5bf08a9a832b"
+        "@id": "https://petittheatre.org/genid/15d124ef4217de16"
       }
     ],
     "http://schema.org/location": [
@@ -44898,14 +44586,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/ba7c5bf08a9a832b",
+    "@id": "https://petittheatre.org/genid/15d124ef4217de16",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -45145,7 +44833,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -45231,18 +44919,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-28 23:00:00-05:00"
+        "@value": "2026-10-29 00:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-30 22:59:59-05:00"
+        "@value": "2026-10-30 23:59:59-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/a9588846fca699e1"
+        "@id": "https://petittheatre.org/genid/b909237c41f02ede"
       }
     ],
     "http://schema.org/location": [
@@ -45337,14 +45025,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/a9588846fca699e1",
+    "@id": "https://petittheatre.org/genid/b909237c41f02ede",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -45584,7 +45272,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -45681,7 +45369,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/8ed0cdf62fbe81c0"
+        "@id": "https://petittheatre.org/genid/94a9b524077c3d29"
       }
     ],
     "http://schema.org/location": [
@@ -45776,14 +45464,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/8ed0cdf62fbe81c0",
+    "@id": "https://petittheatre.org/genid/94a9b524077c3d29",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:04:13-05:00"
+        "@value": "2026-08-28T16:04:13-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -46023,7 +45711,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -46109,18 +45797,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-21 17:00:00-05:00"
+        "@value": "2026-10-21 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-21 18:30:00-05:00"
+        "@value": "2026-10-21 19:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/c76f33ec4aa4ecca"
+        "@id": "https://petittheatre.org/genid/626f48d58ba1536e"
       }
     ],
     "http://schema.org/location": [
@@ -46215,14 +45903,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/c76f33ec4aa4ecca",
+    "@id": "https://petittheatre.org/genid/626f48d58ba1536e",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:37-05:00"
+        "@value": "2026-08-28T16:03:37-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -46462,7 +46150,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -46559,7 +46247,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/507494d839a9aa6c"
+        "@id": "https://petittheatre.org/genid/a44b0a511d702c4a"
       }
     ],
     "http://schema.org/location": [
@@ -46654,14 +46342,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/507494d839a9aa6c",
+    "@id": "https://petittheatre.org/genid/a44b0a511d702c4a",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:36-05:00"
+        "@value": "2026-08-28T16:03:36-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -46901,7 +46589,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -46998,7 +46686,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/fdea262c0b9ac590"
+        "@id": "https://petittheatre.org/genid/f6c7a924668aac85"
       }
     ],
     "http://schema.org/location": [
@@ -47093,14 +46781,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/fdea262c0b9ac590",
+    "@id": "https://petittheatre.org/genid/f6c7a924668aac85",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:36-05:00"
+        "@value": "2026-08-28T16:03:36-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -47195,7 +46883,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -47581,7 +47269,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -47667,13 +47355,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-01 17:00:00-05:00"
+        "@value": "2027-04-01 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-01 19:00:00-05:00"
+        "@value": "2027-04-01 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -47906,12 +47594,6 @@
         "@value": "2026-12-01T08:26:56+00:00"
       }
     ],
-    "http://schema.org/dateModified": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-01T08:26:56+00:00"
-      }
-    ],
     "http://schema.org/potentialAction": [
       {
         "@id": "https://petittheatre.org/genid/59a6e5deb71dec23"
@@ -48010,7 +47692,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -48096,13 +47778,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-05-14 18:00:00-05:00"
+        "@value": "2027-05-14 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-05-14 20:00:00-05:00"
+        "@value": "2027-05-14 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -48304,7 +47986,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -48395,13 +48077,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-03-18 18:00:00-05:00"
+        "@value": "2027-03-18 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-03-18 19:00:00-05:00"
+        "@value": "2027-03-18 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -48748,7 +48430,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -48880,13 +48562,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-15 18:00:00-05:00"
+        "@value": "2027-04-15 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-15 20:00:00-05:00"
+        "@value": "2027-04-15 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -49088,7 +48770,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -49387,7 +49069,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -49489,7 +49171,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/0a5d8faa0e168d64"
+        "@id": "https://petittheatre.org/genid/07ca6a2923f5e620"
       }
     ],
     "http://schema.org/location": [
@@ -49584,14 +49266,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/0a5d8faa0e168d64",
+    "@id": "https://petittheatre.org/genid/07ca6a2923f5e620",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-09T09:40:00-05:00"
+        "@value": "2026-10-09T09:40:00-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -49608,6 +49290,151 @@
     "http://schema.org/availability": [
       {
         "@id": "http://schema.org/InStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/",
+    "http://ogp.me/ns#locale": [
+      {
+        "@language": "fr-ca",
+        "@value": "fr_CA"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "fr-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "fr-ca",
+        "@value": "L'Improvisatorium - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "fr-ca",
+        "@value": "Découvrez L’Improvisatorium, le rendez-vous mensuel d'improvisation survolté du Petit Théâtre du Vieux Noranda ! Un spectacle hilarant, spontané et sans limites orchestré par Louis-Jean Lebel et Christian Matte."
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "Préparez-vous à une soirée d’improvisation comme vous n’en avez JAMAIS vue !\n\nL’Improvisatorium, c’est le rendez-vous mensuel qui bouscule les règles du jeu et pousse les improvisateur·trice·s de Rouyn-Noranda et de l’Abitibi-Témiscamingue au bout de leurs limites ! Orchestrée de main de maître par Louis-Jean Lebel et Christian Matte, cette soirée unique vous réserve un spectacle"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "fr-ca",
+        "@value": "Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "article:publisher": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://www.facebook.com/petittheatreduvieuxnoranda"
+      }
+    ],
+    "article:modified_time": [
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:39:45+00:00"
+      },
+      {
+        "@language": "fr-ca",
+        "@value": "2026-12-01T08:39:45-05:00"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "fr-ca",
+        "@value": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "fr-ca",
+        "@value": "1367"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "fr-ca",
+        "@value": "1050"
+      }
+    ],
+    "http://ogp.me/ns#image:type": [
+      {
+        "@language": "fr-ca",
+        "@value": "image/webp"
+      }
+    ],
+    "@type": [
+      "http://schema.org/WebPage"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
+      }
+    ],
+    "http://schema.org/isPartOf": [
+      {
+        "@id": "https://petittheatre.org/#website"
+      }
+    ],
+    "http://schema.org/primaryImageOfPage": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#primaryimage"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/#primaryimage"
+      }
+    ],
+    "http://schema.org/thumbnailUrl": [
+      {
+        "@id": "https://petittheatre.org/wp-content/uploads/2026/08/improvisatorium02.webp"
+      }
+    ],
+    "http://schema.org/datePublished": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-08-28T21:03:36+00:00"
+      }
+    ],
+    "http://schema.org/dateModified": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-01T08:39:45+00:00"
+      }
+    ],
+    "http://schema.org/potentialAction": [
+      {
+        "@id": "https://petittheatre.org/genid/688a5ae54476033c"
+      }
+    ],
+    "https://api.w.org/": [
+      {
+        "@id": "https://petittheatre.org/wp-json/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "fr",
+        "@value": "L'Improvisatorium - Le Petit Théâtre du Vieux Noranda"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "fr",
+        "@value": "fr-CA"
       }
     ]
   },
@@ -49686,7 +49513,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -49729,6 +49556,47 @@
     "http://schema.org/eventStatus": [
       {
         "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://petittheatre.org/genid/88bbdffedeaacd18",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://petittheatre.org/evenement/improvisatorium-decembre-2026/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "1970-01-01T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "fr",
+        "@value": "10"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "fr",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "fr",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "fr",
+        "@value": "inStock"
       }
     ]
   },
@@ -49788,7 +49656,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/1be816e73ef63841"
+        "@id": "https://petittheatre.org/genid/2e513784064694ad"
       }
     ],
     "http://schema.org/location": [
@@ -49883,14 +49751,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/1be816e73ef63841",
+    "@id": "https://petittheatre.org/genid/2e513784064694ad",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:36-05:00"
+        "@value": "2026-08-28T16:03:36-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -50136,7 +50004,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -50222,18 +50090,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-06 17:00:00-05:00"
+        "@value": "2027-04-06 18:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-06 18:30:00-05:00"
+        "@value": "2027-04-06 19:30:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/26e3381fb833e505"
+        "@id": "https://petittheatre.org/genid/3b25cfe2fe080fcb"
       }
     ],
     "http://schema.org/location": [
@@ -50328,14 +50196,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/26e3381fb833e505",
+    "@id": "https://petittheatre.org/genid/3b25cfe2fe080fcb",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2025-09-17T12:34:56-05:00"
+        "@value": "2025-09-17T12:34:56-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -50575,7 +50443,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -50707,13 +50575,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-05-20 18:00:00-05:00"
+        "@value": "2027-05-20 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-05-20 20:00:00-05:00"
+        "@value": "2027-05-20 21:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -51060,7 +50928,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -51192,18 +51060,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-09 19:00:00-05:00"
+        "@value": "2027-04-09 20:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-09 21:00:00-05:00"
+        "@value": "2027-04-09 22:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/b4f3742b9381fbbb"
+        "@id": "https://petittheatre.org/genid/17a191e1aedbfdab"
       }
     ],
     "http://schema.org/location": [
@@ -51240,14 +51108,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/b4f3742b9381fbbb",
+    "@id": "https://petittheatre.org/genid/17a191e1aedbfdab",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-09T10:43:31-05:00"
+        "@value": "2026-10-09T10:43:31-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -51487,7 +51355,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -51619,13 +51487,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-18 14:00:00-05:00"
+        "@value": "2027-04-18 15:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-18 15:00:00-05:00"
+        "@value": "2027-04-18 16:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -51972,7 +51840,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -52069,7 +51937,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/cf2c3a0f49ad1dfd"
+        "@id": "https://petittheatre.org/genid/64260581cd08e64f"
       }
     ],
     "http://schema.org/location": [
@@ -52106,14 +51974,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/cf2c3a0f49ad1dfd",
+    "@id": "https://petittheatre.org/genid/64260581cd08e64f",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-31T13:44:36-05:00"
+        "@value": "2026-08-31T13:44:36-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -52208,7 +52076,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -52658,7 +52526,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -52790,13 +52658,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-11 15:00:00-05:00"
+        "@value": "2027-04-11 16:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-11 16:00:00-05:00"
+        "@value": "2027-04-11 17:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -53161,7 +53029,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -53258,7 +53126,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/b96f17af6f26c872"
+        "@id": "https://petittheatre.org/genid/24c7abce314cb490"
       }
     ],
     "http://schema.org/location": [
@@ -53353,14 +53221,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/b96f17af6f26c872",
+    "@id": "https://petittheatre.org/genid/24c7abce314cb490",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:04:13-05:00"
+        "@value": "2026-08-28T16:04:13-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -53600,7 +53468,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -53686,18 +53554,18 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-30 18:00:00-05:00"
+        "@value": "2027-04-30 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-30 19:00:00-05:00"
+        "@value": "2027-04-30 20:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/1c4e5418ee09f5a6"
+        "@id": "https://petittheatre.org/genid/98c8d175d07156a2"
       }
     ],
     "http://schema.org/location": [
@@ -53792,14 +53660,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/1c4e5418ee09f5a6",
+    "@id": "https://petittheatre.org/genid/98c8d175d07156a2",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-09T12:24:23-05:00"
+        "@value": "2026-10-09T12:24:23-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -54039,7 +53907,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -54125,13 +53993,13 @@
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-17 18:00:00-05:00"
+        "@value": "2027-04-17 19:00:00-04:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-17 21:00:00-05:00"
+        "@value": "2027-04-17 22:00:00-04:00"
       }
     ],
     "http://schema.org/offers": [
@@ -54496,7 +54364,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -54796,7 +54664,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -54898,7 +54766,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/b4118245bea73ed1"
+        "@id": "https://petittheatre.org/genid/f645646614c93675"
       }
     ],
     "http://schema.org/location": [
@@ -54993,14 +54861,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/b4118245bea73ed1",
+    "@id": "https://petittheatre.org/genid/f645646614c93675",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-10-09T11:32:58-05:00"
+        "@value": "2026-10-09T11:32:58-04:00"
       }
     ],
     "http://schema.org/url": [
@@ -55071,11 +54939,11 @@
     "article:modified_time": [
       {
         "@language": "fr-ca",
-        "@value": "2026-12-16T17:39:33+00:00"
+        "@value": "2026-12-16T20:00:03+00:00"
       },
       {
         "@language": "fr-ca",
-        "@value": "2026-12-16T17:39:33-05:00"
+        "@value": "2026-12-16T20:00:03-05:00"
       }
     ],
     "http://ogp.me/ns#image": [
@@ -55139,7 +55007,7 @@
     "http://schema.org/dateModified": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-12-16T17:39:33+00:00"
+        "@value": "2026-12-16T20:00:03+00:00"
       }
     ],
     "http://schema.org/potentialAction": [
@@ -55240,7 +55108,7 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://petittheatre.org/genid/23fcbb64bf43a36c"
+        "@id": "https://petittheatre.org/genid/b5786df4d5760b40"
       }
     ],
     "http://schema.org/organizer": [
@@ -55342,7 +55210,7 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://petittheatre.org/genid/bb5d0dc1d5a1df1e"
+        "@id": "https://petittheatre.org/genid/e9bbf0caaea22d0e"
       }
     ],
     "http://schema.org/location": [
@@ -55460,14 +55328,14 @@
     ]
   },
   {
-    "@id": "https://petittheatre.org/genid/bb5d0dc1d5a1df1e",
+    "@id": "https://petittheatre.org/genid/e9bbf0caaea22d0e",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-28T16:03:36-05:00"
+        "@value": "2026-08-28T16:03:36-04:00"
       }
     ],
     "http://schema.org/url": [
