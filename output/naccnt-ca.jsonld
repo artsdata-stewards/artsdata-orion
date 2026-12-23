@@ -1,193 +1,5 @@
 [
   {
-    "@id": "https://www.naccnt.ca/event/lov-performance-only/",
-    "https://api.w.org/": [
-      {
-        "@id": "https://www.naccnt.ca/wp-json/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.naccnt.ca/event/lov-performance-only/"
-      }
-    ],
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "LOV (Performance Only) | Northern Arts & Cultural Centre"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "NACC and the Yellowknife Community Foundation present a fundraiser for the Northern Legacy Fund -an endowment fund established by the Foundation and lead sp ..."
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.naccnt.ca/wp-content/uploads/2026/10/LOVSpektrix.jpg"
-      }
-    ],
-    "http://ogp.me/ns#image:width": [
-      {
-        "@language": "en-ca",
-        "@value": "1056"
-      }
-    ],
-    "http://ogp.me/ns#image:height": [
-      {
-        "@language": "en-ca",
-        "@value": "480"
-      }
-    ],
-    "article:published_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-10-28T12:00:00"
-      }
-    ],
-    "article:author": [
-      {
-        "@language": "en-ca",
-        "@value": "Kacie Hall"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/#schema-publishing-organization",
-    "@type": [
-      "http://schema.org/Organization"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.naccnt.ca"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-only/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-gala/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-2/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-3/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/ginalina/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/la-passe-des-geants/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/next-zone-dance-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/next-zone/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic-2/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/spring-marmalade/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Northern Arts & Cultural Centre"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/event/lov-performance-gala/",
-    "https://api.w.org/": [
-      {
-        "@id": "https://www.naccnt.ca/wp-json/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.naccnt.ca/event/lov-performance-gala/"
-      }
-    ],
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "LOV (Performance + Gala) | Northern Arts & Cultural Centre"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "NACC and the Yellowknife Community Foundation present a fundraiser for the Northern Legacy Fund -an endowment fund established by the Foundation and lead sp ..."
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.naccnt.ca/wp-content/uploads/2026/10/LOVSpektrix.jpg"
-      }
-    ],
-    "http://ogp.me/ns#image:width": [
-      {
-        "@language": "en-ca",
-        "@value": "1056"
-      }
-    ],
-    "http://ogp.me/ns#image:height": [
-      {
-        "@language": "en-ca",
-        "@value": "480"
-      }
-    ],
-    "article:published_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-10-28T12:00:00"
-      }
-    ],
-    "article:author": [
-      {
-        "@language": "en-ca",
-        "@value": "Kacie Hall"
-      }
-    ]
-  },
-  {
     "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/",
     "https://api.w.org/": [
       {
@@ -246,6 +58,70 @@
       {
         "@language": "en-ca",
         "@value": "Kacie Hall"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/#schema-publishing-organization",
+    "@type": [
+      "http://schema.org/Organization"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.naccnt.ca"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-3/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/ginalina/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/la-passe-des-geants/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/next-zone-dance-workshop/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/next-zone/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Northern Arts & Cultural Centre"
       }
     ]
   },
@@ -684,6 +560,130 @@
     ]
   },
   {
+    "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/",
+    "https://api.w.org/": [
+      {
+        "@id": "https://www.naccnt.ca/wp-json/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "An Unusual Encounter | Northern Arts & Cultural Centre"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "Get ready for a show that's out of this world!The Borderless Art Movement! presents An Unusual Encounter at NACC on February 12 & 13, 2027. What ha ..."
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.naccnt.ca/wp-content/uploads/2026/12/BAMSpektrix.jpg"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "en-ca",
+        "@value": "1056"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "en-ca",
+        "@value": "480"
+      }
+    ],
+    "article:published_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-18T17:05:04"
+      }
+    ],
+    "article:author": [
+      {
+        "@language": "en-ca",
+        "@value": "Kacie Hall"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/event/an-unusual-encounter/",
+    "https://api.w.org/": [
+      {
+        "@id": "https://www.naccnt.ca/wp-json/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "An Unusual Encounter | Northern Arts & Cultural Centre"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "Get ready for a show that's out of this world!The Borderless Art Movement! presents An Unusual Encounter at NACC on February 12 & 13, 2027. What ha ..."
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.naccnt.ca/wp-content/uploads/2026/12/BAMSpektrix.jpg"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "en-ca",
+        "@value": "1056"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "en-ca",
+        "@value": "480"
+      }
+    ],
+    "article:published_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-18T17:04:36"
+      }
+    ],
+    "article:author": [
+      {
+        "@language": "en-ca",
+        "@value": "Kacie Hall"
+      }
+    ]
+  },
+  {
     "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/",
     "https://api.w.org/": [
       {
@@ -736,6 +736,68 @@
       {
         "@language": "en-ca",
         "@value": "2026-08-14T12:00:00"
+      }
+    ],
+    "article:author": [
+      {
+        "@language": "en-ca",
+        "@value": "Kacie Hall"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/",
+    "https://api.w.org/": [
+      {
+        "@id": "https://www.naccnt.ca/wp-json/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en-ca",
+        "@value": "article"
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
+      }
+    ],
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en-ca",
+        "@value": "Jon Dore Live in Yellowknife | Northern Arts & Cultural Centre"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en-ca",
+        "@value": "JON DORE LIVE IN YELLOWKNIFE! Saturday, March 13, 2027 | Northern Arts and Cultural Centre One of Canada's funniest and most original comedians is comi ..."
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en-ca",
+        "@value": "https://www.naccnt.ca/wp-content/uploads/2026/12/JonDoreSpektrix.jpg"
+      }
+    ],
+    "http://ogp.me/ns#image:width": [
+      {
+        "@language": "en-ca",
+        "@value": "1056"
+      }
+    ],
+    "http://ogp.me/ns#image:height": [
+      {
+        "@language": "en-ca",
+        "@value": "480"
+      }
+    ],
+    "article:published_time": [
+      {
+        "@language": "en-ca",
+        "@value": "2026-12-18T17:24:22"
       }
     ],
     "article:author": [
@@ -870,7 +932,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/",
+    "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/",
     "https://api.w.org/": [
       {
         "@id": "https://www.naccnt.ca/wp-json/"
@@ -885,25 +947,25 @@
     "http://ogp.me/ns#url": [
       {
         "@language": "en-ca",
-        "@value": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
+        "@value": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
       }
     ],
     "http://ogp.me/ns#title": [
       {
         "@language": "en-ca",
-        "@value": "Sursaut Dance Workshop | Northern Arts & Cultural Centre"
+        "@value": "Potluck Comedy LIVE in Yellowknife | Northern Arts & Cultural Centre"
       }
     ],
     "http://ogp.me/ns#description": [
       {
         "@language": "en-ca",
-        "@value": "Sursaut Dance Company is dedicated to the creation, production and presentation of contemporary dance performances. Philosophical, dynamic and joyful, with ..."
+        "@value": "Comedians Abbas Wahab, Bonggun Kim, and Jordan Policicchio hit Yellowknife for TWO NIGHTS, April 2 and 3, on their Canadian Potluck Comedy Tour! You may hav ..."
       }
     ],
     "http://ogp.me/ns#image": [
       {
         "@language": "en-ca",
-        "@value": "https://www.naccnt.ca/wp-content/uploads/2026/08/sursautworkshop.jpg"
+        "@value": "https://www.naccnt.ca/wp-content/uploads/2026/12/ComedyPotluckSpektrix.jpg"
       }
     ],
     "http://ogp.me/ns#image:width": [
@@ -921,69 +983,7 @@
     "article:published_time": [
       {
         "@language": "en-ca",
-        "@value": "2026-08-14T12:00:00"
-      }
-    ],
-    "article:author": [
-      {
-        "@language": "en-ca",
-        "@value": "Kacie Hall"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/event/spring-marmalade/",
-    "https://api.w.org/": [
-      {
-        "@id": "https://www.naccnt.ca/wp-json/"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en-ca",
-        "@value": "article"
-      }
-    ],
-    "http://ogp.me/ns#url": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.naccnt.ca/event/spring-marmalade/"
-      }
-    ],
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en-ca",
-        "@value": "Spring Marmalade | Northern Arts & Cultural Centre"
-      }
-    ],
-    "http://ogp.me/ns#description": [
-      {
-        "@language": "en-ca",
-        "@value": "Spring Marmalade reimagines Botticelli’s masterpiece in a jubilant collision of Renaissance poetry and raw punk energy. On stage, elegance rubs shoulders wi ..."
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en-ca",
-        "@value": "https://www.naccnt.ca/wp-content/uploads/2026/08/springmarmalade.jpg"
-      }
-    ],
-    "http://ogp.me/ns#image:width": [
-      {
-        "@language": "en-ca",
-        "@value": "1056"
-      }
-    ],
-    "http://ogp.me/ns#image:height": [
-      {
-        "@language": "en-ca",
-        "@value": "480"
-      }
-    ],
-    "article:published_time": [
-      {
-        "@language": "en-ca",
-        "@value": "2026-08-14T12:00:00"
+        "@value": "2026-12-18T17:47:12"
       }
     ],
     "article:author": [
@@ -1004,12 +1004,6 @@
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-only/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-gala/"
-      },
       {
         "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/"
       },
@@ -1035,7 +1029,16 @@
         "@id": "https://www.naccnt.ca/event/next-zone/"
       },
       {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      },
+      {
         "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
       },
       {
         "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic/"
@@ -1044,10 +1047,7 @@
         "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic-2/"
       },
       {
-        "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/spring-marmalade/"
+        "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
       }
     ],
     "http://schema.org/name": [
@@ -1075,12 +1075,6 @@
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
-        "@id": "https://www.naccnt.ca/event/lov-performance-only/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-gala/"
-      },
-      {
         "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/"
       },
       {
@@ -1102,7 +1096,16 @@
         "@id": "https://www.naccnt.ca/event/next-zone-dance-workshop/"
       },
       {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      },
+      {
         "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
       },
       {
         "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic/"
@@ -1111,10 +1114,7 @@
         "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic-2/"
       },
       {
-        "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/spring-marmalade/"
+        "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
       }
     ],
     "http://schema.org/name": [
@@ -1125,461 +1125,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/25c670b595f4da0e",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.naccnt.ca/wp-content/uploads/2026/10/LOVSpektrix.jpg"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-only/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-18T19:30:00-06:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-18T19:30:00-06:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://www.naccnt.ca/genid/11e13c34ab96d922"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://www.naccnt.ca/genid/ca5fce3a62987ce8"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.naccnt.ca/genid/88a840566786294d"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-only/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "LOV (Performance Only)"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "<p>NACC and the Yellowknife Community Foundation present a fundraiser for the Northern Legacy Fund -an endowment fund established by the Foundation and lead sponsor&nbsp;Rio Tinto - Diavik Diamond Mine&nbsp;. The...</p>\\n"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@language": "en",
-        "@value": "Organization"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/11e13c34ab96d922",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.naccnt.ca/wp-content/uploads/2023/07/seating-plan.png"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.naccnt.ca/venue/northern-arts-and-cultural-centre-nacc/"
-      }
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://www.naccnt.ca/genid/e51d4e237eecac50"
-      }
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "https://www.naccnt.ca"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Northern Arts and Cultural Centre (NACC)"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "<p>The Northern Arts and Cultural Centre is located in Yellowknife, Northwest Territories, Canada. It is the only performing arts centre in the NWT. The 313 seat Centre opened May 3, 1984.</p>\\n"
-      }
-    ],
-    "http://schema.org/telephone": [
-      {
-        "@language": "en",
-        "@value": "(867) 766-6101"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/ca5fce3a62987ce8",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.www.naccnt.ca/"
-      }
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "https://www.www.naccnt.ca/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Northern Arts and Cultural Centre (NACC)"
-      }
-    ],
-    "http://schema.org/telephone": [
-      {
-        "@language": "en",
-        "@value": "(867) 766-6101"
-      }
-    ],
-    "http://schema.org/email": [
-      {
-        "@language": "en",
-        "@value": "boxoffice@naccnt.ca"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/88a840566786294d",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-only/"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-10-28T00:00:00+00:00"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "60"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/category": [
-      {
-        "@language": "en",
-        "@value": "primary"
-      }
-    ],
-    "http://schema.org/availability": [
-      {
-        "@language": "en",
-        "@value": "inStock"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/e51d4e237eecac50",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@language": "en",
-        "@value": "4701 52nd Ave"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@language": "en",
-        "@value": "Yellowknife"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@language": "en",
-        "@value": "NT"
-      }
-    ],
-    "http://schema.org/postalCode": [
-      {
-        "@language": "en",
-        "@value": "X1A 2N7"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@language": "en",
-        "@value": "Canada"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/7dbce269732f695b",
-    "@type": [
-      "https://schema.org/Blog"
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-only/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-gala/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-2/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-3/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/ginalina/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/la-passe-des-geants/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/next-zone-dance-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/next-zone/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic-2/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/spring-marmalade/"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/4cc54e3d6d83528a",
-    "@type": [
-      "https://schema.org/WPHeader"
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-only/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-gala/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-2/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-3/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/ginalina/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/la-passe-des-geants/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/next-zone-dance-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/next-zone/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic-2/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
-      },
-      {
-        "@id": "https://www.naccnt.ca/event/spring-marmalade/"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/78a1b3283c422e3b",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.naccnt.ca/wp-content/uploads/2026/10/LOVSpektrix.jpg"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-gala/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-19T17:30:00-06:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-19T17:30:00-06:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://www.naccnt.ca/genid/11e13c34ab96d922"
-      }
-    ],
-    "http://schema.org/organizer": [
-      {
-        "@id": "https://www.naccnt.ca/genid/ca5fce3a62987ce8"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.naccnt.ca/genid/dd7f864a85eb4469"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-gala/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "LOV (Performance + Gala)"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "<p>NACC and the Yellowknife Community Foundation present a fundraiser for the Northern Legacy Fund -an endowment fund established by the Foundation and lead sponsor&nbsp;Rio Tinto - Diavik Diamond Mine&nbsp;. The...</p>\\n"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@language": "en",
-        "@value": "Organization"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/dd7f864a85eb4469",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.naccnt.ca/event/lov-performance-gala/"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-10-28T00:00:00+00:00"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "175"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/category": [
-      {
-        "@language": "en",
-        "@value": "primary"
-      }
-    ],
-    "http://schema.org/availability": [
-      {
-        "@language": "en",
-        "@value": "inStock"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/646682975f527283",
+    "@id": "https://www.naccnt.ca/genid/23b2eedd5aeceba5",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -1650,6 +1196,50 @@
     ]
   },
   {
+    "@id": "https://www.naccnt.ca/genid/11e13c34ab96d922",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.naccnt.ca/wp-content/uploads/2023/07/seating-plan.png"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.naccnt.ca/venue/northern-arts-and-cultural-centre-nacc/"
+      }
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://www.naccnt.ca/genid/e51d4e237eecac50"
+      }
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://www.naccnt.ca"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Northern Arts and Cultural Centre (NACC)"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "<p>The Northern Arts and Cultural Centre is located in Yellowknife, Northwest Territories, Canada. It is the only performing arts centre in the NWT. The 313 seat Centre opened May 3, 1984.</p>\\n"
+      }
+    ],
+    "http://schema.org/telephone": [
+      {
+        "@language": "en",
+        "@value": "(867) 766-6101"
+      }
+    ]
+  },
+  {
     "@id": "https://www.naccnt.ca/genid/8b65d4e2ddca7d4e",
     "@type": [
       "http://schema.org/Offer"
@@ -1691,7 +1281,149 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/cd49a5f5d7d67dbf",
+    "@id": "https://www.naccnt.ca/genid/e51d4e237eecac50",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@language": "en",
+        "@value": "4701 52nd Ave"
+      }
+    ],
+    "http://schema.org/addressLocality": [
+      {
+        "@language": "en",
+        "@value": "Yellowknife"
+      }
+    ],
+    "http://schema.org/addressRegion": [
+      {
+        "@language": "en",
+        "@value": "NT"
+      }
+    ],
+    "http://schema.org/postalCode": [
+      {
+        "@language": "en",
+        "@value": "X1A 2N7"
+      }
+    ],
+    "http://schema.org/addressCountry": [
+      {
+        "@language": "en",
+        "@value": "Canada"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/7dbce269732f695b",
+    "@type": [
+      "https://schema.org/Blog"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-3/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/ginalina/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/la-passe-des-geants/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/next-zone-dance-workshop/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/next-zone/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/4cc54e3d6d83528a",
+    "@type": [
+      "https://schema.org/WPHeader"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.naccnt.ca/event/fly-rigging-workshop/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/stellas-burly-q-revue-3/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/ginalina/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/la-passe-des-geants/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/next-zone-dance-workshop/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/next-zone/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/veda-hille-and-friends/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/from-the-mill-to-the-mic-2/"
+      },
+      {
+        "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/0f090226a497a82e",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -1826,7 +1558,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/63d354533a3b8896",
+    "@id": "https://www.naccnt.ca/genid/c6fe321cb0d98f46",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -1943,7 +1675,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/aa0fd2c611c4c80a",
+    "@id": "https://www.naccnt.ca/genid/42f53372e8e285e3",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -2060,7 +1792,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/ceaa20800513987d",
+    "@id": "https://www.naccnt.ca/genid/d09c15aa28526159",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -2172,7 +1904,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/303f11a5d17892e2",
+    "@id": "https://www.naccnt.ca/genid/9e6052f3617b7d15",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -2284,7 +2016,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/e40999ee45e2433b",
+    "@id": "https://www.naccnt.ca/genid/dbed22843d350857",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -2418,7 +2150,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/0620cd90019a718b",
+    "@id": "https://www.naccnt.ca/genid/1de274b8d2313f15",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -2530,7 +2262,253 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/cdb7511ab9f13f91",
+    "@id": "https://www.naccnt.ca/genid/d9bfd3056791e9df",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.naccnt.ca/wp-content/uploads/2026/12/BAMSpektrix.jpg"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-12T19:30:00-06:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-12T19:30:00-06:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://www.naccnt.ca/genid/11e13c34ab96d922"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://www.naccnt.ca/genid/95e67b4b59e1d0b9"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.naccnt.ca/genid/1fa4714511f9c40d"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "An Unusual Encounter"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "<p>Get ready for a show that\\'s out of this world!The Borderless Art Movement! presents An Unusual Encounter at NACC on February 12 & 13, 2027. What happens when local orchestra,...</p>\\n"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@language": "en",
+        "@value": "Organization"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/95e67b4b59e1d0b9",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Borderless Art Movement!"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/1fa4714511f9c40d",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter-2/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-18T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "25"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "en",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "en",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/fd566763c8b07fa8",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.naccnt.ca/wp-content/uploads/2026/12/BAMSpektrix.jpg"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-13T15:00:00-06:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-13T15:00:00-06:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://www.naccnt.ca/genid/11e13c34ab96d922"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://www.naccnt.ca/genid/95e67b4b59e1d0b9"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.naccnt.ca/genid/e79184a6edd7e73e"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "An Unusual Encounter"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "<p>Get ready for a show that\\'s out of this world!The Borderless Art Movement! presents An Unusual Encounter at NACC on February 12 & 13, 2027. What happens when local orchestra,...</p>\\n"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@language": "en",
+        "@value": "Organization"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/e79184a6edd7e73e",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.naccnt.ca/event/an-unusual-encounter/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-18T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "25"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "en",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "en",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/e893b9453377ed7f",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -2642,7 +2620,158 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/8b9a4182ab91d85e",
+    "@id": "https://www.naccnt.ca/genid/10f954881ad27ae6",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.naccnt.ca/wp-content/uploads/2026/12/JonDoreSpektrix.jpg"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-13T19:30:00-06:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-13T19:30:00-06:00"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://www.naccnt.ca/genid/11e13c34ab96d922"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://www.naccnt.ca/genid/82de8b127f4e8b4a"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.naccnt.ca/genid/962efb3772a0f5cf"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Jon Dore Live in Yellowknife"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "<p>JON DORE LIVE IN YELLOWKNIFE! Saturday, March 13, 2027 | Northern Arts and Cultural Centre One of Canada\\'s funniest and most original comedians is coming to Yellowknife for one night...</p>\\n"
+      }
+    ],
+    "http://schema.org/performer": [
+      {
+        "@language": "en",
+        "@value": "Organization"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/82de8b127f4e8b4a",
+    "@type": [
+      "http://schema.org/Person"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://eclproductions.com"
+      }
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "https://eclproductions.com"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "ECL Productions"
+      }
+    ],
+    "http://schema.org/telephone": [
+      {
+        "@language": "en",
+        "@value": "(778) 890-0980"
+      }
+    ],
+    "http://schema.org/email": [
+      {
+        "@language": "en",
+        "@value": "info@eclproductions.com"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/962efb3772a0f5cf",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.naccnt.ca/event/jon-dore-live-in-yellowknife/"
+      }
+    ],
+    "http://schema.org/validFrom": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2026-12-18T00:00:00+00:00"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "42"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/category": [
+      {
+        "@language": "en",
+        "@value": "primary"
+      }
+    ],
+    "http://schema.org/availability": [
+      {
+        "@language": "en",
+        "@value": "inStock"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.naccnt.ca/genid/82bb7d07a0e9f866",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -2718,40 +2847,6 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/82de8b127f4e8b4a",
-    "@type": [
-      "http://schema.org/Person"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://eclproductions.com"
-      }
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "https://eclproductions.com"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "ECL Productions"
-      }
-    ],
-    "http://schema.org/telephone": [
-      {
-        "@language": "en",
-        "@value": "(778) 890-0980"
-      }
-    ],
-    "http://schema.org/email": [
-      {
-        "@language": "en",
-        "@value": "info@eclproductions.com"
-      }
-    ]
-  },
-  {
     "@id": "https://www.naccnt.ca/genid/d28e50a0ca7ce53a",
     "@type": [
       "http://schema.org/Offer"
@@ -2793,7 +2888,7 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/450576b73b6b9ad7",
+    "@id": "https://www.naccnt.ca/genid/86793838d40ee349",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -2910,30 +3005,30 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/ccf90df7f126d392",
+    "@id": "https://www.naccnt.ca/genid/8d1f41709d353c83",
     "@type": [
       "http://schema.org/Event"
     ],
     "http://schema.org/image": [
       {
-        "@id": "https://www.naccnt.ca/wp-content/uploads/2026/08/sursautworkshop.jpg"
+        "@id": "https://www.naccnt.ca/wp-content/uploads/2026/12/ComedyPotluckSpektrix.jpg"
       }
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
+        "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
       }
     ],
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-09T19:00:00-06:00"
+        "@value": "2027-04-02T20:00:00-06:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-04-09T19:00:00-06:00"
+        "@value": "2027-04-02T20:00:00-06:00"
       }
     ],
     "http://schema.org/location": [
@@ -2943,24 +3038,24 @@
     ],
     "http://schema.org/offers": [
       {
-        "@id": "https://www.naccnt.ca/genid/518f74b6917da65b"
+        "@id": "https://www.naccnt.ca/genid/5ef3dff8dd16a7de"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
-        "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
+        "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
       }
     ],
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": "Sursaut Dance Workshop"
+        "@value": "Potluck Comedy LIVE in Yellowknife"
       }
     ],
     "http://schema.org/description": [
       {
         "@language": "en",
-        "@value": "<p>Sursaut Dance Company is dedicated to the creation, production and presentation of contemporary dance performances. Philosophical, dynamic and joyful, with a touch of absurdity, the company’s choreographic works bear witness...</p>\\n"
+        "@value": "<p>Comedians Abbas Wahab, Bonggun Kim, and Jordan Policicchio hit Yellowknife for TWO NIGHTS, April 2 and 3, on their Canadian Potluck Comedy Tour! You may have seen them on Just...</p>\\n"
       }
     ],
     "http://schema.org/performer": [
@@ -2981,137 +3076,25 @@
     ]
   },
   {
-    "@id": "https://www.naccnt.ca/genid/518f74b6917da65b",
+    "@id": "https://www.naccnt.ca/genid/5ef3dff8dd16a7de",
     "@type": [
       "http://schema.org/Offer"
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.naccnt.ca/event/sursaut-dance-workshop/"
+        "@id": "https://www.naccnt.ca/event/potluck-comedy-live-in-yellowknife/"
       }
     ],
     "http://schema.org/validFrom": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-08-14T00:00:00+00:00"
+        "@value": "2026-12-18T00:00:00+00:00"
       }
     ],
     "http://schema.org/price": [
       {
         "@language": "en",
-        "@value": "0"
-      }
-    ],
-    "http://schema.org/priceCurrency": [
-      {
-        "@language": "en",
-        "@value": "CAD"
-      }
-    ],
-    "http://schema.org/category": [
-      {
-        "@language": "en",
-        "@value": "primary"
-      }
-    ],
-    "http://schema.org/availability": [
-      {
-        "@language": "en",
-        "@value": "inStock"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/7057b1c91db60d27",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://www.naccnt.ca/wp-content/uploads/2026/08/springmarmalade.jpg"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.naccnt.ca/event/spring-marmalade/"
-      }
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-04-10T19:30:00-06:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-04-10T19:30:00-06:00"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://www.naccnt.ca/genid/11e13c34ab96d922"
-      }
-    ],
-    "http://schema.org/offers": [
-      {
-        "@id": "https://www.naccnt.ca/genid/eee72c74e7a5a06b"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.naccnt.ca/event/spring-marmalade/"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Spring Marmalade"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "<p>Spring Marmalade reimagines Botticelli’s masterpiece in a jubilant collision of Renaissance poetry and raw punk energy. On stage, elegance rubs shoulders with rebellion, delicacy flirts with the absurd, and humour...</p>\\n"
-      }
-    ],
-    "http://schema.org/performer": [
-      {
-        "@language": "en",
-        "@value": "Organization"
-      }
-    ],
-    "http://schema.org/eventAttendanceMode": [
-      {
-        "@id": "http://schema.org/OfflineEventAttendanceMode"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.naccnt.ca/genid/eee72c74e7a5a06b",
-    "@type": [
-      "http://schema.org/Offer"
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.naccnt.ca/event/spring-marmalade/"
-      }
-    ],
-    "http://schema.org/validFrom": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-08-14T00:00:00+00:00"
-      }
-    ],
-    "http://schema.org/price": [
-      {
-        "@language": "en",
-        "@value": "45"
+        "@value": "49"
       }
     ],
     "http://schema.org/priceCurrency": [
