@@ -3952,6 +3952,256 @@
     ]
   },
   {
+    "@id": "https://www.porttheatre.com/events/if-music-be-the-food-of-love-play-on-2027/",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "If Music be the Food of Love, Play On"
+      }
+    ],
+    "http://ogp.me/ns#description": [
+      {
+        "@language": "en",
+        "@value": ""
+      }
+    ],
+    "http://ogp.me/ns#url": [
+      {
+        "@language": "en",
+        "@value": "https://www.porttheatre.com/events/if-music-be-the-food-of-love-play-on-2027/"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#site_name": [
+      {
+        "@language": "en",
+        "@value": "The Port Theatre"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/if-music-be-the-food-of-love-play-on-2027/#performance-106001AGTGDBPRPKDPLBLVJRQCRMTLGSC",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/events/if-music-be-the-food-of-love-play-on-2027/"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://www.porttheatre.com/events/if-music-be-the-food-of-love-play-on-2027/port2390"
+      }
+    ],
+    "http://schema.org/organizer": [
+      {
+        "@id": "https://kg.artsdata.ca/resource/K14-116"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://www.porttheatre.com/genid/3d13280fafadc516"
+      }
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-07T15:00:00-08:00"
+      }
+    ],
+    "http://schema.org/offers": [
+      {
+        "@id": "https://www.porttheatre.com/genid/93392267dc36dfe1"
+      },
+      {
+        "@id": "https://www.porttheatre.com/genid/65c4783924d06802"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.porttheatre.com/events/if-music-be-the-food-of-love-play-on-2027/"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "If Music be the Food of Love, Play On"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Opera Nanaimo presents a heartwarming concert for your Valentine's enjoyment! Tenor Adam Dyjach and collaborative pianist Jillian Foster Fair are sure to delight you with music by such composers as Robert Burns, Noel Coward, Ivor Novello, Franz"
+      }
+    ],
+    "http://schema.org/inLanguage": [
+      {
+        "@language": "en",
+        "@value": "en"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/eventAttendanceMode": [
+      {
+        "@id": "http://schema.org/OfflineEventAttendanceMode"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/events/if-music-be-the-food-of-love-play-on-2027/port2390",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://www.porttheatre.com/genid/4e86535f20d2b806"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "St. Andrew's United Church"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/3d13280fafadc516",
+    "@type": [
+      "http://schema.org/ImageObject"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/site/assets/files/4417/2235697e-ff49-4d49-a4d8-b63dddc68ed5.jpg"
+      }
+    ],
+    "http://schema.org/width": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "1056"
+      }
+    ],
+    "http://schema.org/height": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": "479"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/93392267dc36dfe1",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=106001"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "*General Admission — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "40.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/65c4783924d06802",
+    "@type": [
+      "http://schema.org/Offer"
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.porttheatre.com/choose-seats/?id=106001"
+      }
+    ],
+    "http://schema.org/seller": [
+      {
+        "@id": "https://www.porttheatre.com/#ticket-seller"
+      }
+    ],
+    "http://schema.org/priceCurrency": [
+      {
+        "@language": "en",
+        "@value": "CAD"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "*Student — Price Band: 1"
+      }
+    ],
+    "http://schema.org/price": [
+      {
+        "@language": "en",
+        "@value": "30.00"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.porttheatre.com/genid/4e86535f20d2b806",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@language": "en",
+        "@value": "315 Fitzwilliam Street"
+      }
+    ],
+    "http://schema.org/addressLocality": [
+      {
+        "@language": "en",
+        "@value": "Nanaimo"
+      }
+    ],
+    "http://schema.org/addressRegion": [
+      {
+        "@language": "en",
+        "@value": "BC"
+      }
+    ],
+    "http://schema.org/postalCode": [
+      {
+        "@language": "en",
+        "@value": "V9R 3A6"
+      }
+    ],
+    "http://schema.org/addressCountry": [
+      {
+        "@language": "en",
+        "@value": "CA"
+      }
+    ]
+  },
+  {
     "@id": "https://www.porttheatre.com/events/spotlight-teatro-la-plazas-hamlet-2027/",
     "http://ogp.me/ns#title": [
       {
