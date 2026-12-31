@@ -1,196 +1,5 @@
 [
   {
-    "@id": "https://www.venuepilot.co/en/events/207492/orders/new",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Get CINEMA STAR Tickets • Casa Del Popolo, Montreal, QC • Sat, Dec 26"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87758-d1d9aa48caf8ea8fb459f2e9b0a7671c1ced1ebfb7255306fdcdcb7b4efa5b02.jpg"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/207492/orders/new"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/en/events/209346/orders/new",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Get ABOUT LOVE BAND Tickets • La Sala Rossa , Montreal, QC • Sat, Dec 26"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87930-a681b8652a7c737a7ad70911d958009766915db9b66b085e8665ac55c048aada.png"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/209346/orders/new"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/genid/16e34d9f5cf99df6",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-26T20:00:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2026-12-27T00:30:00-05:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/209346/orders/new"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/209346/orders/new"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "ABOUT LOVE BAND - BIGGEST ROCK PARTY IN MONTREAL!"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/about-love-band-biggest-rock-party-in-montreal-2026-12-26-la-sala-rossa-montreal-14e43a"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "04:30"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-la-sala-rossa"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87930-a681b8652a7c737a7ad70911d958009766915db9b66b085e8665ac55c048aada.png"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
-      }
-    ]
-  },
-  {
-    "@id": "https://casadelpopolo.com/#place-la-sala-rossa",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/name": [
-      {
-        "@value": "La Sala Rossa"
-      }
-    ],
-    "http://schema.org/sameAs": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/K5-1024"
-      }
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://casadelpopolo.com/#address-la-sala-rossa"
-      }
-    ]
-  },
-  {
-    "@id": "https://casadelpopolo.com/#address-la-sala-rossa",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@value": "4848 boul. Saint-Laurent"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@value": "Montréal"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@value": "QC"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@value": "CA"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/en/events/192854/orders/new",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Get P'tit Gros Bison Tickets • La Sala Rossa , Montreal, QC • Sun, Dec 27"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_be0f08bb33e1ee74696c703badb87f42d6ed918449a54954346ea2a3b148e59b.jpg"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/192854/orders/new"
-      }
-    ]
-  },
-  {
     "@id": "https://www.venuepilot.co/en/events/201442/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -217,48 +26,74 @@
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/genid/80ccf9b10f884081",
+    "@id": "https://www.venuepilot.co/en/events/210756/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Le Hard Watch Tickets • Casa Del Popolo, Montreal, QC • Mon, Jan 4"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88009-67243f0832fd84c5dedfc892df6682379e75c18df711112418536e2050ef40c9.png"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/210756/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/f31b6eb6d2e52b28",
     "@type": [
       "http://schema.org/Event"
     ],
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2026-12-31T22:00:00-05:00"
+        "@value": "2027-01-04T19:00:00-05:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-01-01T05:00:00-05:00"
+        "@value": "2027-01-04T21:00:00-05:00"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
-        "@id": "https://www.venuepilot.co/en/events/201442/orders/new"
+        "@id": "https://www.venuepilot.co/en/events/210756/orders/new"
       }
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.venuepilot.co/en/events/201442/orders/new"
+        "@id": "https://www.venuepilot.co/en/events/210756/orders/new"
       }
     ],
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": " A SayPlus NYE Party"
+        "@value": "Le Hard Watch"
       }
     ],
     "http://schema.org/description": [
       {
         "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/a-sayplus-nye-party-2026-12-31-casa-del-popolo-montreal-f0a60c"
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/le-hard-watch-2027-01-04-casa-del-popolo-montreal-22abf7"
       }
     ],
     "http://schema.org/duration": [
       {
         "@language": "en",
-        "@value": "07:00"
+        "@value": "02:00"
       }
     ],
     "http://schema.org/eventStatus": [
@@ -273,7 +108,7 @@
     ],
     "http://schema.org/image": [
       {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_26d5ce84748b240f5e98dfe48908caeb2742e8679cbd587317d3b294c82f4ef1.jpg"
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88009-67243f0832fd84c5dedfc892df6682379e75c18df711112418536e2050ef40c9.png"
       }
     ],
     "http://schema.org/additionalType": [
@@ -352,114 +187,6 @@
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
         "@id": "https://www.venuepilot.co/en/events/205842/orders/new"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/genid/af6a93d7893e32c6",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-05T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-05T23:00:00-05:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/205842/orders/new"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/205842/orders/new"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Ryosuke Kiyasu [performance solo au snare drum]"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/ryosuke-kiyasu-performance-solo-au-snare-drum-2027-01-05-la-sotterenea-montreal-bd888e"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "03:30"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-la-sotterenea"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_9f5e052f85bbbd5d93d6360fb0a657e2d3074e03b474f05e5ac18c96521c8196.jpg"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
-      }
-    ]
-  },
-  {
-    "@id": "https://casadelpopolo.com/#place-la-sotterenea",
-    "@type": [
-      "http://schema.org/Place"
-    ],
-    "http://schema.org/name": [
-      {
-        "@value": "La Sotterenea"
-      }
-    ],
-    "http://schema.org/address": [
-      {
-        "@id": "https://casadelpopolo.com/#address-la-sotterenea"
-      }
-    ]
-  },
-  {
-    "@id": "https://casadelpopolo.com/#address-la-sotterenea",
-    "@type": [
-      "http://schema.org/PostalAddress"
-    ],
-    "http://schema.org/streetAddress": [
-      {
-        "@value": "4848 boul. Saint-Laurent"
-      }
-    ],
-    "http://schema.org/addressLocality": [
-      {
-        "@value": "Montréal"
-      }
-    ],
-    "http://schema.org/addressRegion": [
-      {
-        "@value": "QC"
-      }
-    ],
-    "http://schema.org/addressCountry": [
-      {
-        "@value": "CA"
       }
     ]
   },
@@ -582,6 +309,119 @@
     ]
   },
   {
+    "@id": "https://www.venuepilot.co/genid/4f878e111e7f1520",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-07T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-08T11:00:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/203419/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/203419/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Zoë Aqua & her Transylvanian String Band"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/zoe-aqua-her-transylvanian-string-band-2027-01-07-la-sala-rossa-montreal-c195f2"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "15:30"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-la-sala-rossa"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_0c120029f70359b5d1a7206eb10670d84a4469b81fc091afbfa5be7f396ba8fd.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
+    "@id": "https://casadelpopolo.com/#place-la-sala-rossa",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/name": [
+      {
+        "@value": "La Sala Rossa"
+      }
+    ],
+    "http://schema.org/sameAs": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/K5-1024"
+      }
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://casadelpopolo.com/#address-la-sala-rossa"
+      }
+    ]
+  },
+  {
+    "@id": "https://casadelpopolo.com/#address-la-sala-rossa",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@value": "4848 boul. Saint-Laurent"
+      }
+    ],
+    "http://schema.org/addressLocality": [
+      {
+        "@value": "Montréal"
+      }
+    ],
+    "http://schema.org/addressRegion": [
+      {
+        "@value": "QC"
+      }
+    ],
+    "http://schema.org/addressCountry": [
+      {
+        "@value": "CA"
+      }
+    ]
+  },
+  {
     "@id": "https://www.venuepilot.co/en/events/208948/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -604,72 +444,6 @@
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
         "@id": "https://www.venuepilot.co/en/events/208948/orders/new"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/genid/1c7be7edf6ab583b",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-07T20:00:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-08T00:30:00-05:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/208948/orders/new"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/208948/orders/new"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "6ODEM3+ Joseph Lorange"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/6odem3-joseph-lorange-2027-01-07-casa-del-popolo-montreal-ad0c27"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "04:30"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-casa-del-popolo"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_6e19ea7acec82d783a0c3c390c4aab80b1160764dfb215282657f771f2706833.jpg"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
       }
     ]
   },
@@ -824,7 +598,7 @@
     "http://ogp.me/ns#image": [
       {
         "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87756-2f74322bf9b445098a217f92e4a0bf022f3ace92f7c55c05d2318c51615b75a9.jpg"
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88260-ec6be12a600df1d360b47c36b06bba29e68baee94899ca93a35f0ad32949dd8f.png"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
@@ -834,7 +608,7 @@
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/genid/b73ba053603d1131",
+    "@id": "https://www.venuepilot.co/genid/a7b294e494eaeba0",
     "@type": [
       "http://schema.org/Event"
     ],
@@ -890,7 +664,7 @@
     ],
     "http://schema.org/image": [
       {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87756-2f74322bf9b445098a217f92e4a0bf022f3ace92f7c55c05d2318c51615b75a9.jpg"
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88260-ec6be12a600df1d360b47c36b06bba29e68baee94899ca93a35f0ad32949dd8f.png"
       }
     ],
     "http://schema.org/additionalType": [
@@ -1039,6 +813,140 @@
     ]
   },
   {
+    "@id": "https://www.venuepilot.co/en/events/208756/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get A Castle to Hold Tickets • La Sotterenea, Montreal, QC • Sat, Jan 9"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_4a72305aeace175e49e25e2a64df4fdf326ca6e2d2e952ec81fef0c6880435b0.png"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/208756/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/b8466f95ccb50bf8",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-09T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-10T00:00:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/208756/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/208756/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": " Thank God for the Rain : A Castle to Hold Album Release Show"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/thank-god-for-the-rain-a-castle-to-hold-album-release-show-2027-01-09-la-sotterenea-montreal-2731c1"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "05:00"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-la-sotterenea"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_4a72305aeace175e49e25e2a64df4fdf326ca6e2d2e952ec81fef0c6880435b0.png"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
+    "@id": "https://casadelpopolo.com/#place-la-sotterenea",
+    "@type": [
+      "http://schema.org/Place"
+    ],
+    "http://schema.org/name": [
+      {
+        "@value": "La Sotterenea"
+      }
+    ],
+    "http://schema.org/address": [
+      {
+        "@id": "https://casadelpopolo.com/#address-la-sotterenea"
+      }
+    ]
+  },
+  {
+    "@id": "https://casadelpopolo.com/#address-la-sotterenea",
+    "@type": [
+      "http://schema.org/PostalAddress"
+    ],
+    "http://schema.org/streetAddress": [
+      {
+        "@value": "4848 boul. Saint-Laurent"
+      }
+    ],
+    "http://schema.org/addressLocality": [
+      {
+        "@value": "Montréal"
+      }
+    ],
+    "http://schema.org/addressRegion": [
+      {
+        "@value": "QC"
+      }
+    ],
+    "http://schema.org/addressCountry": [
+      {
+        "@value": "CA"
+      }
+    ]
+  },
+  {
     "@id": "https://www.venuepilot.co/en/events/189723/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -1131,11 +1039,11 @@
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/en/events/208756/orders/new",
+    "@id": "https://www.venuepilot.co/en/events/205381/orders/new",
     "http://ogp.me/ns#title": [
       {
         "@language": "en",
-        "@value": "Get A Castle to Hold Tickets • La Sotterenea, Montreal, QC • Sat, Jan 9"
+        "@value": "Get Oiseau de Proie Tickets • Casa Del Popolo, Montreal, QC • Sat, Jan 9"
       }
     ],
     "http://ogp.me/ns#type": [
@@ -1147,52 +1055,52 @@
     "http://ogp.me/ns#image": [
       {
         "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_4a72305aeace175e49e25e2a64df4fdf326ca6e2d2e952ec81fef0c6880435b0.png"
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88262-243135a361a89c446472998b679760e0c6f59ed7a5ef5d8550fcddcfccd5efea.jpg"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
-        "@id": "https://www.venuepilot.co/en/events/208756/orders/new"
+        "@id": "https://www.venuepilot.co/en/events/205381/orders/new"
       }
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/genid/b8466f95ccb50bf8",
+    "@id": "https://www.venuepilot.co/genid/33d3543bdc5cbce0",
     "@type": [
       "http://schema.org/Event"
     ],
     "http://schema.org/startDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-01-09T19:00:00-05:00"
+        "@value": "2027-01-09T19:30:00-05:00"
       }
     ],
     "http://schema.org/endDate": [
       {
         "@type": "http://schema.org/Date",
-        "@value": "2027-01-10T00:00:00-05:00"
+        "@value": "2027-01-10T00:30:00-05:00"
       }
     ],
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
-        "@id": "https://www.venuepilot.co/en/events/208756/orders/new"
+        "@id": "https://www.venuepilot.co/en/events/205381/orders/new"
       }
     ],
     "http://schema.org/url": [
       {
-        "@id": "https://www.venuepilot.co/en/events/208756/orders/new"
+        "@id": "https://www.venuepilot.co/en/events/205381/orders/new"
       }
     ],
     "http://schema.org/name": [
       {
         "@language": "en",
-        "@value": " Thank God for the Rain : A Castle to Hold Album Release Show"
+        "@value": "Oiseau de Proie, Tall Shadows, Widdershins"
       }
     ],
     "http://schema.org/description": [
       {
         "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/thank-god-for-the-rain-a-castle-to-hold-album-release-show-2027-01-09-la-sotterenea-montreal-2731c1"
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/oiseau-de-proie-tall-shadows-widdershins-2027-01-09-casa-del-popolo-montreal-7b1996"
       }
     ],
     "http://schema.org/duration": [
@@ -1208,12 +1116,12 @@
     ],
     "http://schema.org/location": [
       {
-        "@id": "https://casadelpopolo.com/#place-la-sotterenea"
+        "@id": "https://casadelpopolo.com/#place-casa-del-popolo"
       }
     ],
     "http://schema.org/image": [
       {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_4a72305aeace175e49e25e2a64df4fdf326ca6e2d2e952ec81fef0c6880435b0.png"
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88262-243135a361a89c446472998b679760e0c6f59ed7a5ef5d8550fcddcfccd5efea.jpg"
       }
     ],
     "http://schema.org/additionalType": [
@@ -1341,72 +1249,6 @@
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/genid/d043a00d7e79e313",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-10T19:00:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-10T23:00:00-05:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://tickets.venuepilot.com/e/keenan-trevon-make-it-make-sense-tour-2026-11-05-la-sotterenea-montreal-bcc1f9"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://tickets.venuepilot.com/e/keenan-trevon-make-it-make-sense-tour-2026-11-05-la-sotterenea-montreal-bcc1f9"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Keenan Trevon: Flowers After Dark Tour"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/keenan-trevon-flowers-after-dark-tour-2027-01-10-la-sotterenea-montreal-bcc1f9"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "04:00"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-la-sotterenea"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_9b55b6b288fddc4050dbe62dfb3efbeb46c45407b558eaa26eadb9dc2408a428.png"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
-      }
-    ]
-  },
-  {
     "@id": "https://tickets.venuepilot.com/e/caro-casadelpopolo-com-2027-01-13-p-tit-ours-montreal-d381d0",
     "http://ogp.me/ns#title": [
       {
@@ -1429,6 +1271,72 @@
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
         "@id": "https://tickets.venuepilot.com/e/caro-casadelpopolo-com-2027-01-13-p-tit-ours-montreal-d381d0"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/8c5d6b35bfd9525f",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-13T18:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-13T23:00:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://tickets.venuepilot.com/e/caro-casadelpopolo-com-2027-01-13-p-tit-ours-montreal-d381d0"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://tickets.venuepilot.com/e/caro-casadelpopolo-com-2027-01-13-p-tit-ours-montreal-d381d0"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Les soirées SONOTUBE (1 de 3)"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/les-soirees-sonotube-1-de-3-2027-01-13-p-tit-ours-montreal-d381d0"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "04:30"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-ptit-ours"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_94fdcbebd44f4f04ca43b26f183c1fb405d1a6731f6844f7ad81e7f1f93bf70d.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
       }
     ]
   },
@@ -2011,72 +1919,6 @@
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/genid/66311b9fffc6f7d3",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-16T20:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-17T03:00:00-05:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/199216/orders/new"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/199216/orders/new"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "ROOK MUSIQUE"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/rook-musique-2027-01-16-la-sotterenea-montreal-9a3504"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "06:30"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-la-sotterenea"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_9b2e803df5693770862ddbc48462c6ea732ec1b7cf504583ea7959ff93b429da.jpg"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
-      }
-    ]
-  },
-  {
     "@id": "https://www.venuepilot.co/en/events/205051/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -2099,6 +1941,72 @@
     "http://www.w3.org/ns/prov#wasDerivedFrom": [
       {
         "@id": "https://www.venuepilot.co/en/events/205051/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/2e89939ec19736ac",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-17T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-18T00:30:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/205051/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/205051/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "H ii Regions +  ⛈🛰⛈  (weather Satellite) + Lily Finnegan ( drums ) + Sam Shalabi ( guitar )"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/h-ii-regions-weather-satellite-lily-finnegan-drums-sam-shalabi-guitar-2027-01-17-casa-del-popolo-mont-136830"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "05:00"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-casa-del-popolo"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_0418e4b5557878a877d4f3284cf560d06fde25e48d1fa7001e82d14f21d6c802.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
       }
     ]
   },
@@ -2370,6 +2278,98 @@
     "http://schema.org/image": [
       {
         "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_f296f9f89ef9da4d6508331aa3cecbc1fa87432b4b537d3f30e63bbeaa8cc3dd.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/en/events/207279/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Madior & Friends 2.0 Tickets • La Sala Rossa , Montreal, QC • Fri, Jan 22"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88261-01a598a9836cff697fc12ff0543e98aa01104332d96816016f4312086b842259.jpg"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/207279/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/06ff214c5763d195",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-22T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-23T00:30:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/207279/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/207279/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Madior and Friends PT.2"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/madior-and-friends-pt-2-2027-01-22-la-sala-rossa-montreal-2f485b"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "05:00"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-la-sala-rossa"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88261-01a598a9836cff697fc12ff0543e98aa01104332d96816016f4312086b842259.jpg"
       }
     ],
     "http://schema.org/additionalType": [
@@ -2655,6 +2655,98 @@
     ]
   },
   {
+    "@id": "https://www.venuepilot.co/en/events/194356/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Fionavair Tickets • La Sotterenea, Montreal, QC • Thu, Jan 28"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87839-2c9c25e0affd4527c317f5d2e17b62c49f4ed677feef006daf70f31d9a7b145a.jpg"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/194356/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/34544b6aad237e85",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-28T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-29T00:30:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/194356/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/194356/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Fionavair + Boxing! + Tantrum + Best Fish Forever"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/fionavair-boxing-tantrum-best-fish-forever-2027-01-28-la-sotterenea-montreal-ea7ed2"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "05:00"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-la-sotterenea"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87839-2c9c25e0affd4527c317f5d2e17b62c49f4ed677feef006daf70f31d9a7b145a.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
     "@id": "https://www.venuepilot.co/en/events/199780/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -2839,98 +2931,6 @@
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/en/events/205033/orders/new",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Get Bog Wench + Kingdom of Birds + The Shoppe Tickets • Casa Del Popolo, Montreal, QC • Fri, Jan 29"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88100-01ca0c4d79f22dfc9afc2429f81c98caeeed4352fa586efe334137c2eb4ea2a0.jpg"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/205033/orders/new"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/genid/1a8bdc9506affcec",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-29T19:00:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-01-30T00:30:00-05:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/205033/orders/new"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/205033/orders/new"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Bog Wench + Kingdom of Birds + The Shoppe"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/bog-wench-kingdom-of-birds-the-shoppe-2027-01-29-casa-del-popolo-montreal-2e6e83"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "05:30"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-casa-del-popolo"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88100-01ca0c4d79f22dfc9afc2429f81c98caeeed4352fa586efe334137c2eb4ea2a0.jpg"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
-      }
-    ]
-  },
-  {
     "@id": "https://www.venuepilot.co/en/events/199191/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -3014,6 +3014,98 @@
     "http://schema.org/image": [
       {
         "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_b8cca142846dab0175066c316a08c645713b46fa4061d4599bd6c44602cf9539.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/en/events/205033/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Bog Wench + Kingdom of Birds + The Shoppe Tickets • Casa Del Popolo, Montreal, QC • Fri, Jan 29"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88100-01ca0c4d79f22dfc9afc2429f81c98caeeed4352fa586efe334137c2eb4ea2a0.jpg"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/205033/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/1a8bdc9506affcec",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-29T19:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-01-30T00:30:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/205033/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/205033/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Bog Wench + Kingdom of Birds + The Shoppe"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/bog-wench-kingdom-of-birds-the-shoppe-2027-01-29-casa-del-popolo-montreal-2e6e83"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "05:30"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-casa-del-popolo"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88100-01ca0c4d79f22dfc9afc2429f81c98caeeed4352fa586efe334137c2eb4ea2a0.jpg"
       }
     ],
     "http://schema.org/additionalType": [
@@ -3566,6 +3658,98 @@
     "http://schema.org/image": [
       {
         "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_8c159c64e644b35d07deddc3103aafc14fb991363169b8700f7f5b6295359a7a.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/en/events/208949/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Rafael Dies Tickets • P'tit Ours, Montreal, QC • Sun, Feb 7"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_2e14962c11d2a50da2aea027aedd3d2e87344a27ceb934169472f5a8859e79b4.png"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/208949/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/2b3e96c64482b887",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-07T18:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-08T00:30:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/208949/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/208949/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "US AGAINST THE WORLD "
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/us-against-the-world-2027-02-07-p-tit-ours-montreal-3ff31a"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "06:00"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-ptit-ours"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_2e14962c11d2a50da2aea027aedd3d2e87344a27ceb934169472f5a8859e79b4.png"
       }
     ],
     "http://schema.org/additionalType": [
@@ -4495,98 +4679,6 @@
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/en/events/207747/orders/new",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Get Toody Cole & Her Band + Retail Simps + Lemongrab Tickets • La Sala Rossa , Montreal, QC • Sat, Feb 13"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_835ca3ce0351cc6c162a3e34fe76d65a15daf1b96522851f75ef6bd23761ee31.jpg"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/207747/orders/new"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/genid/6a5f9149f3d4afd5",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-13T19:30:00-05:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-02-14T00:30:00-05:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/207747/orders/new"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/207747/orders/new"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Toody Cole & Her Band + Retail Simps + Lemongrab"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/toody-cole-her-band-retail-simps-lemongrab-2027-02-13-la-sala-rossa-montreal-c79d66"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "05:00"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-la-sala-rossa"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_835ca3ce0351cc6c162a3e34fe76d65a15daf1b96522851f75ef6bd23761ee31.jpg"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
-      }
-    ]
-  },
-  {
     "@id": "https://www.venuepilot.co/en/events/173248/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -4670,6 +4762,98 @@
     "http://schema.org/image": [
       {
         "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_26f82c42331a678403e9b044f38450b2c14fa3da47bad679779b1734cbf0b986.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/en/events/207747/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Toody Cole & Her Band + Retail Simps + Lemongrab Tickets • La Sala Rossa , Montreal, QC • Sat, Feb 13"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_835ca3ce0351cc6c162a3e34fe76d65a15daf1b96522851f75ef6bd23761ee31.jpg"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/207747/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/6a5f9149f3d4afd5",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-13T19:30:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-14T00:30:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/207747/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/207747/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Toody Cole & Her Band + Retail Simps + Lemongrab"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/toody-cole-her-band-retail-simps-lemongrab-2027-02-13-la-sala-rossa-montreal-c79d66"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "05:00"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-la-sala-rossa"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_835ca3ce0351cc6c162a3e34fe76d65a15daf1b96522851f75ef6bd23761ee31.jpg"
       }
     ],
     "http://schema.org/additionalType": [
@@ -5691,6 +5875,98 @@
     ]
   },
   {
+    "@id": "https://www.venuepilot.co/en/events/203361/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Tarikuna Tickets • Casa Del Popolo, Montreal, QC • Sun, Feb 28"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_fc930cfabd6f95051e5b7365f943836b03d03aba07db72f87d57054dbec167cf.png"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/203361/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/21a97a6080c2c4fc",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-02-28T20:00:00-05:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-01T00:30:00-05:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/203361/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/203361/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Tarikuna"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/tarikuna-2027-02-28-casa-del-popolo-montreal-59c1f2"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "04:30"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-casa-del-popolo"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_fc930cfabd6f95051e5b7365f943836b03d03aba07db72f87d57054dbec167cf.png"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
     "@id": "https://www.venuepilot.co/en/events/209141/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -6335,98 +6611,6 @@
     ]
   },
   {
-    "@id": "https://www.venuepilot.co/en/events/195662/orders/new",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Get Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #1 Tickets • Casa Del Popolo, Montreal, QC • Wed, Mar 17"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_0d49e9ba2f9386a9dc46e34fcbdcd0a368d4e324e3c6fa2e6c3d0999411d3626.png"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/195662/orders/new"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/genid/76bdd9cbbf015d4e",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-17T19:00:00-04:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-18T00:30:00-04:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/195662/orders/new"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://www.venuepilot.co/en/events/195662/orders/new"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #1"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-1-2027-03-17-casa-del-popolo-montrea-f3bee2"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "05:30"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-casa-del-popolo"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_0d49e9ba2f9386a9dc46e34fcbdcd0a368d4e324e3c6fa2e6c3d0999411d3626.png"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
-      }
-    ]
-  },
-  {
     "@id": "https://www.venuepilot.co/en/events/202797/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -6510,6 +6694,98 @@
     "http://schema.org/image": [
       {
         "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_fc8dfd51ea7120d8299e09683046c0c8bd71d52fecb1b7a6556dff06f351ce7e.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/en/events/195662/orders/new",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #1 Tickets • Casa Del Popolo, Montreal, QC • Wed, Mar 17"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_0d49e9ba2f9386a9dc46e34fcbdcd0a368d4e324e3c6fa2e6c3d0999411d3626.png"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/195662/orders/new"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/76bdd9cbbf015d4e",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-17T19:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-18T00:30:00-04:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/195662/orders/new"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://www.venuepilot.co/en/events/195662/orders/new"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Efrim Manuel Menuck and Tashi Dorji Present BLOOM AND RUIN - Night #1"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/efrim-manuel-menuck-and-tashi-dorji-present-bloom-and-ruin-night-1-2027-03-17-casa-del-popolo-montrea-f3bee2"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "05:30"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-casa-del-popolo"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_0d49e9ba2f9386a9dc46e34fcbdcd0a368d4e324e3c6fa2e6c3d0999411d3626.png"
       }
     ],
     "http://schema.org/additionalType": [
@@ -6979,6 +7255,98 @@
     ]
   },
   {
+    "@id": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301",
+    "http://ogp.me/ns#title": [
+      {
+        "@language": "en",
+        "@value": "Get Anthony Prégent Tickets • La Toscadura, Montreal, QC • Wed, Mar 24"
+      }
+    ],
+    "http://ogp.me/ns#type": [
+      {
+        "@language": "en",
+        "@value": "website"
+      }
+    ],
+    "http://ogp.me/ns#image": [
+      {
+        "@language": "en",
+        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_7c581323405ddd5a310cfa3545e58a865d4d62dd1b8e330d9e64e4690fbfe128.jpg"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301"
+      }
+    ]
+  },
+  {
+    "@id": "https://www.venuepilot.co/genid/0336c5d04c31a07a",
+    "@type": [
+      "http://schema.org/Event"
+    ],
+    "http://schema.org/startDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-24T19:00:00-04:00"
+      }
+    ],
+    "http://schema.org/endDate": [
+      {
+        "@type": "http://schema.org/Date",
+        "@value": "2027-03-24T23:00:00-04:00"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301"
+      }
+    ],
+    "http://schema.org/url": [
+      {
+        "@id": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301"
+      }
+    ],
+    "http://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Anthony Prégent"
+      }
+    ],
+    "http://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301"
+      }
+    ],
+    "http://schema.org/duration": [
+      {
+        "@language": "en",
+        "@value": "04:00"
+      }
+    ],
+    "http://schema.org/eventStatus": [
+      {
+        "@id": "http://schema.org/EventScheduled"
+      }
+    ],
+    "http://schema.org/location": [
+      {
+        "@id": "https://casadelpopolo.com/#place-la-toscadura"
+      }
+    ],
+    "http://schema.org/image": [
+      {
+        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_7c581323405ddd5a310cfa3545e58a865d4d62dd1b8e330d9e64e4690fbfe128.jpg"
+      }
+    ],
+    "http://schema.org/additionalType": [
+      {
+        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
+      }
+    ]
+  },
+  {
     "@id": "https://www.venuepilot.co/en/events/208589/orders/new",
     "http://ogp.me/ns#title": [
       {
@@ -7154,98 +7522,6 @@
     "http://schema.org/image": [
       {
         "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87842-c74adcb14fa1340d3039cce150c252f51e6af300e085ec9bf0b7e4fccd896357.jpg"
-      }
-    ],
-    "http://schema.org/additionalType": [
-      {
-        "@id": "http://kg.artsdata.ca/resource/PerformingArtsEvent"
-      }
-    ]
-  },
-  {
-    "@id": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301",
-    "http://ogp.me/ns#title": [
-      {
-        "@language": "en",
-        "@value": "Get Anthony Prégent Tickets • La Toscadura, Montreal, QC • Wed, Mar 24"
-      }
-    ],
-    "http://ogp.me/ns#type": [
-      {
-        "@language": "en",
-        "@value": "website"
-      }
-    ],
-    "http://ogp.me/ns#image": [
-      {
-        "@language": "en",
-        "@value": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_7c581323405ddd5a310cfa3545e58a865d4d62dd1b8e330d9e64e4690fbfe128.jpg"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.venuepilot.co/genid/0336c5d04c31a07a",
-    "@type": [
-      "http://schema.org/Event"
-    ],
-    "http://schema.org/startDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-24T19:00:00-04:00"
-      }
-    ],
-    "http://schema.org/endDate": [
-      {
-        "@type": "http://schema.org/Date",
-        "@value": "2027-03-24T23:00:00-04:00"
-      }
-    ],
-    "http://www.w3.org/ns/prov#wasDerivedFrom": [
-      {
-        "@id": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301"
-      }
-    ],
-    "http://schema.org/url": [
-      {
-        "@id": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301"
-      }
-    ],
-    "http://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Anthony Prégent"
-      }
-    ],
-    "http://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "Achetez vos billets ou consultez les détails de l'événement ici : https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301"
-      }
-    ],
-    "http://schema.org/duration": [
-      {
-        "@language": "en",
-        "@value": "04:00"
-      }
-    ],
-    "http://schema.org/eventStatus": [
-      {
-        "@id": "http://schema.org/EventScheduled"
-      }
-    ],
-    "http://schema.org/location": [
-      {
-        "@id": "https://casadelpopolo.com/#place-la-toscadura"
-      }
-    ],
-    "http://schema.org/image": [
-      {
-        "@id": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_7c581323405ddd5a310cfa3545e58a865d4d62dd1b8e330d9e64e4690fbfe128.jpg"
       }
     ],
     "http://schema.org/additionalType": [
